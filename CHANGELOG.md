@@ -1,3 +1,10 @@
+## 2026-11-30 -- JP and Global update, sync repair
+- New JP stories: Air Messiah and Air Shakur's Christmas event (8 scenes), new Air Messiah and Durandal training scenes, Believe's scenes, and three new support card stories for Believe, Dantsu Flame and Air Shakur.
+- Translated 338 new strings (new outfits for Air Messiah and Durandal, 19 new skills, support cards, missions and titles) and 123 new voice lines.
+- Adopted the latest official Global wording for 65 strings and 428 voice lines, keeping our trainer nicknames and screen-fit sizes.
+- The automatic UmaTL sync on Nov 23 had overwritten about 26,000 official Global strings on the main branch. Those are back, along with 100 lost text-size fixes, and the sync can no longer overwrite existing curated lines. Useful UmaTL improvements (about 670 strings and 125 UI labels, including several Festa screens) were kept.
+- Win Marilyn now has a voice entry and calls you Tore-chan.
+
 ## 2026-11-20 -- lock in character trainer nicknames
 - Added a CI guard and sync protection so future Global imports or UmaTL syncs never overwrite character-specific trainer nicknames (`Tore-san`, `Tore-pi`, `Tore-chan`, `Tore-cchi`, etc.) back to plain "Trainer" or "T-Rain".
 - Swept the last remaining "T-Rain" and hyphenated legacy nickname variants across 152 story files, 14 voice lines, and 10 text strings.
