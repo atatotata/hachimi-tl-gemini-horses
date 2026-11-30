@@ -128,6 +128,7 @@ BIBLE_SENTINELS: dict[str, str] = {
     "1074": "Tore-sama",
     "1080": "Tore-chan",
     "1091": "Tore-cchi",
+    "1153": "Tore-chan",
     "9052": "my lord",
 }
 
