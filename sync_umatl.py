@@ -357,12 +357,20 @@ def fetch_url(url: str, timeout: int = 45) -> bytes:
         return resp.read()
 
 def _current_branch() -> str:
+    # GitHub Actions checks out a detached HEAD, so `git branch --show-current`
+    # / `git rev-parse --abbrev-ref HEAD` both return "" (or "HEAD") in CI.
+    # The workflow sets SYNC_BRANCH from github.ref_name; use it first.
+    for key in ("SYNC_BRANCH", "GITHUB_REF_NAME", "GITHUB_HEAD_REF"):
+        value = os.environ.get(key, "").strip()
+        if value and value != "HEAD":
+            return value
     try:
-        return subprocess.check_output(
+        branch = subprocess.check_output(
             ["git", "rev-parse", "--abbrev-ref", "HEAD"],
             cwd=pathlib.Path(__file__).resolve().parent,
             text=True,
         ).strip()
+        return "" if branch == "HEAD" else branch
     except Exception:
         return ""
 
@@ -407,6 +415,13 @@ def _strip_scale(text: str) -> str:
     return re.sub(r"^\$\(scale \d+\)\s*", "", str(text))
 
 
+_PROTECTED_VALUE_RE = re.compile(r"\$\(scale\s+\d+\)|Tore-", re.IGNORECASE)
+
+
+def _is_protected_value(text: object) -> bool:
+    return bool(text and _PROTECTED_VALUE_RE.search(str(text)))
+
+
 def _cat47_matches(local_data: dict, global_text: dict) -> tuple[int, int, int]:
     local = local_data.get("47", {})
     glob = global_text.get("47", {})
@@ -417,11 +432,15 @@ def _cat47_matches(local_data: dict, global_text: dict) -> tuple[int, int, int]:
 
 def merge_text_data_dict(local_data: dict, upstream_data: dict,
                          protect_global: bool = False,
-                         global_text: dict | None = None) -> tuple[int, int]:
-    """Merge upstream text_data, optionally protecting Global-backed keys.
+                         global_text: dict | None = None,
+                         preserve_existing: bool = False) -> tuple[int, int]:
+    """Merge upstream text_data, protecting Global/curated rows on Flagship.
 
-    On Flagship branches, an existing value is never replaced by UmaTL when
-    Global has that key. Empty/Japanese local values are filled from Global.
+    On Flagship branches, existing local values are never overwritten by
+    UmaTL. This is the safe fallback in CI, where the Global master is not
+    checked out: the repo already contains Global-adopted rows, $(scale) pins,
+    Tore-* honorifics and house-confirmed wording. Empty/Japanese local
+    values are still filled from Global when that master is available.
     cat48 is skipped entirely so SD skill descriptions keep their numbers.
     """
     updated = 0
@@ -447,6 +466,13 @@ def merge_text_data_dict(local_data: dict, upstream_data: dict,
                         updated += 1
                 # Never add or overwrite upstream rows for Global-backed keys.
                 continue
+            if preserve_existing and idx_str in local_data[cat_str]:
+                # Flagship fallback (no Global master): the committed value is
+                # curated (Global, scale-tagged, Tore-*, house convention).
+                continue
+            if protect_global and idx_str in local_data[cat_str] and _is_protected_value(local_data[cat_str][idx_str]):
+                # Never overwrite $(scale ...) or Tore-* rows even if absent from Global.
+                continue
             if idx_str in local_data[cat_str]:
                 if local_data[cat_str][idx_str] != text:
                     local_data[cat_str][idx_str] = text
@@ -458,12 +484,13 @@ def merge_text_data_dict(local_data: dict, upstream_data: dict,
 
 def merge_cst_dict(local_data: dict, upstream_data: dict,
                    protect_global: bool = False,
-                   global_keys: set[tuple[str, str]] | None = None) -> tuple[int, int]:
-    """Merge upstream voice lines, optionally protecting Global-backed keys.
+                   global_keys: set[tuple[str, str]] | None = None,
+                   preserve_existing: bool = False) -> tuple[int, int]:
+    """Merge upstream voice lines, protecting Global/curated rows on Flagship.
 
     On Flagship, the repo already carries Global wording with our own line
-    wrapping. UmaTL must not replace those rows, so any key with a non-empty
-    Global voice line is skipped.
+    wrapping. Existing rows are never replaced (Global master may be absent in
+    CI); only new keys are added.
     """
     updated = 0
     added = 0
@@ -477,6 +504,8 @@ def merge_cst_dict(local_data: dict, upstream_data: dict,
             if not text or not str(text).strip():
                 continue
             if protect_global and (char_str, v_str) in global_keys:
+                continue
+            if preserve_existing and v_str in local_data[char_str]:
                 continue
             if v_str in local_data[char_str]:
                 if local_data[char_str][v_str] != text:
@@ -535,8 +564,13 @@ def merge_flat_dict(
     local_data: dict,
     upstream_data: dict,
     exclude_keys: set[str] | None = None,
+    preserve_existing: bool = False,
 ) -> tuple[int, int]:
-    """Overwrites flat string dictionaries, skipping excluded keys."""
+    """Merge flat string dictionaries; skip excluded and (on Flagship) existing keys.
+
+    localize_dict and similar files carry $(scale) pins and curated wording that
+    the CI runner cannot verify against Global master, so preserve them.
+    """
     excluded = exclude_keys or set()
     updated = 0
     added = 0
@@ -545,6 +579,8 @@ def merge_flat_dict(
             continue
         if v and str(v).strip():
             if k in local_data:
+                if preserve_existing or _is_protected_value(local_data[k]):
+                    continue
                 if local_data[k] != v:
                     local_data[k] = v
                     updated += 1
@@ -704,7 +740,9 @@ def main():
               f"{len(global_text.get('47', {}))} cat47 names, "
               f"{len(global_cst):,} cst keys)", flush=True)
         if not global_text:
-            print("  WARNING: Global master not found; guard has no data", file=sys.stderr)
+            print("  WARNING: Global master unavailable on this runner; "
+                  "using preserve-existing fallback for Flagship dictionaries",
+                  file=sys.stderr)
 
     print("=" * 60)
     print("UmaTL Upstream Synchronization & Overlay")
@@ -798,12 +836,14 @@ def main():
                         local_json, up_json,
                         protect_global=protect_global,
                         global_text=global_text,
+                        preserve_existing=protect_global and not global_text,
                     )
                 elif rel_path == "character_system_text_dict.json":
                     upd, add = merge_cst_dict(
                         local_json, up_json,
                         protect_global=protect_global,
                         global_keys=global_cst,
+                        preserve_existing=protect_global and not global_cst,
                     )
                 else:
                     exclude = (
@@ -811,7 +851,10 @@ def main():
                         if rel_path == "localize_dict.json"
                         else None
                     )
-                    upd, add = merge_flat_dict(local_json, up_json, exclude)
+                    upd, add = merge_flat_dict(
+                        local_json, up_json, exclude,
+                        preserve_existing=protect_global,
+                    )
 
                 dict_stats[rel_path] = (upd, add)
                 pinned = apply_pinned_overrides(rel_path, local_json)

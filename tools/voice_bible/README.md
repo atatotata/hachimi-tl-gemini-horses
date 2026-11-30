@@ -49,6 +49,8 @@ intend to keep the current archetypes.
   - **Vivlos (`1091`)**: `トレっち` → `Tore-cchi` (`Tore-cchi-poo`).
   - **Durandal (`1121`)**: `我が王` → `my King`, `我が君` → `my liege`,
     `主`/`主君` → `my lord`, `トレーナー殿` → `Tore-dono`.
+  - **Win Marilyn (`1153`)**: `トレちゃん` → `Tore-chan` (plain `トレーナーさん` stays `Tore-san`).
+  - **Azuma (`9052`)**: `貴方様` → `my lord` (never a `Tore-*` form).
   - **Other established terms**: Rice Shower `お兄さま` → `Big Brother`,
     Curren Chan `お兄ちゃん` → `Big Bro`, Agnes Tachyon `モルモット` → `guinea pig`,
     Hishi Amazon `トレ公` → `Teach`, Tokai Teio `カイチョー` → `Prez`,
