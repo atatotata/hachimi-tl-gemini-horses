@@ -34,6 +34,8 @@ jobs:
           pip install blake3
 
       - name: Run upstream sync & overlay
+        env:
+          SYNC_BRANCH: ${{ github.ref_name }}
         run: |
           EXTRA_ARGS=""
           if [ "${{ github.event.inputs.force }}" = "true" ]; then

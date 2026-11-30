@@ -80,6 +80,12 @@ TRAINER_TERMS = {
     "1080": {"term": "Tore-chan"},
     # 1091 Vivlos -- トレっち -> "Tore-cchi" ("Tore-cchi-poo").
     "1091": {"term": "Tore-cchi"},
+    # 1153 Win Marilyn -- cat232/1153 トレちゃん ("Tore-chan") in her race line.
+    # Her story dialogue also uses plain トレーナーさん -> "Tore-san" there; the
+    # nickname is the canonical bible term (guard TEXT_DATA_SENTINELS 232/1153).
+    "1153": {"term": "Tore-chan"},
+    # 9052 Azuma -- 貴方様 -> "my lord" (archaic shrine-maiden register; no Tore- stem).
+    "9052": {"term": "my lord"},
     # 1121 Durandal -- knight register carried by "my liege" / "my King".
     #   我が王   -> "my King"   (36 lines; chapter titles already say My King)
     #   我が君   -> "my liege"  (64 lines; dominant existing form)
