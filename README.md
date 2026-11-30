@@ -26,6 +26,7 @@ https://raw.githubusercontent.com/atatotata/hachimi-tl-gemini-horses/main/meta.j
 - **Condition names and text** (`cat142` / `cat143`): Global > UmaTL > Gemini on Flagship; Community and Lore keep UmaTL.
 - **Trainer honorifics & nicknames**: Preserved across all branches on the literal romaji `Tore-` stem (`Tore-san`, `Tore-kun`, `Tore-chan`, `Tore-sama`, `Tore-dono`, `Tore-senpai`, Helios `Tore-pi`, Transcend `Tore-chan`, Vivlos `Tore-cchi`) plus character-specific terms (`Big Brother`, `Big Bro`, `guinea pig`, `Teach`, `my liege`, `my King`). Enforced in CI by `tools/master_translate/guard_trainer_honorifics.py`.
 - **Everything else**: Global > UmaTL > Gemini.
+- **Automatic UmaTL sync** (`sync_umatl.py`, scheduled workflow): on Flagship branches (main, full, full-slim) it only adds new keys and never rewrites existing lines when the Global master is not available (as on the CI runner). Lines carrying `$(scale NN)` or `Tore-*` are never overwritten on any branch's dictionaries.
 
 ## Quick Tips
 
