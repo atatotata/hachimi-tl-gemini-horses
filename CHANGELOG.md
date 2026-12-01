@@ -1,7 +1,7 @@
 ## 2026-12-01 -- dynamic resizing for tutorial boxes
-- Switched all 395 tutorial guide popups (`cat63`) to Hachimi runtime auto-fit (`$(afit 2 12)$(ho 0)$(vo 0)`), letting the game size text dynamically to fit each card without overflowing into pagination dots or shrinking too small.
-- Unwrapped mid-sentence line breaks across tutorial prose while keeping intentional bullet lists and footnote breaks, merged split color tags, and cleaned up the trailing `---` on the Christmas event synopsis (`63/61`).
-- Updated Global/UmaTL sync protection so future updates keep `$(afit ...)` and other display tags intact.
+- Resized overflowing tutorial guide popups (`cat63`, 267 entries) using per-entry `$(scale NN)` prefixes calibrated to each popup's box dimensions (`52 cols x 4.9 lines` for standard popups, `58 x 6.0` for wide overlays), replacing an earlier `$(afit)` test whose prefab rect extended past the visible card.
+- Unwrapped mid-sentence line breaks on the Christmas Story Event tutorial (`63/61` at 72% with `---` cleaned to `...`, and `63/63` at 88%) so both pages fit clearly above the pagination dots, while keeping the remaining 128 already-fitting entries untouched.
+- Updated Global/UmaTL sync protection so future updates preserve `$(scale ...)` and other Hachimi display tags intact.
 
 ## 2026-11-30 -- JP and Global update, sync repair
 - New JP stories: Air Messiah and Air Shakur's Christmas event (8 scenes), new Air Messiah and Durandal training scenes, Believe's scenes, and three new support card stories for Believe, Dantsu Flame and Air Shakur.
