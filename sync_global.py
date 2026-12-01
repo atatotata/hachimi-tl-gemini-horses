@@ -34,10 +34,10 @@ PINNED_CST = {
 }
 PIN_KEYS = {(str(c), str(v)) for (c, v) in PINNED_CST}
 
-# Slot-fit rule for text_data: when our value carries a manual $(scale NN) tag and
-# the official Global string does not, the official string would overflow the JP
-# frame (it was scaled precisely because the box is too narrow). Keep ours.
-SCALE_RE = re.compile(r"\$\(scale\s+\d+\)")
+# Slot-fit rule for text_data: when our value carries a manual $(scale NN) or
+# $(afit ...) dynamic-fit tag and the official Global string does not, the
+# official string would overflow the JP frame. Keep ours.
+SCALE_RE = re.compile(r"\$\((?:scale|afit|ho|vo|ls|nb|anchor|ub|minw|minh)\b[^)]*\)")
 
 # Character-specific trainer honorifics ("Tore-san", "Tore-pi", "Tore-chan",
 # "Tore-cchi", "Tore-kun", "Tore-sama", "Tore-dono", "Tore-senpai", etc.) must
