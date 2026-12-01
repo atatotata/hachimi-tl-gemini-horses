@@ -412,10 +412,13 @@ def load_global_cst_keys() -> set[tuple[str, str]]:
 
 
 def _strip_scale(text: str) -> str:
-    return re.sub(r"^\$\(scale \d+\)\s*", "", str(text))
+    return re.sub(r"^(?:\$\([^)]+\)\s*)+", "", str(text))
 
 
-_PROTECTED_VALUE_RE = re.compile(r"\$\(scale\s+\d+\)|Tore-", re.IGNORECASE)
+_PROTECTED_VALUE_RE = re.compile(
+    r"\$\((?:scale|afit|ho|vo|ls|nb|anchor|ub|minw|minh)\b[^)]*\)|Tore-",
+    re.IGNORECASE,
+)
 
 
 def _is_protected_value(text: object) -> bool:
@@ -470,8 +473,8 @@ def merge_text_data_dict(local_data: dict, upstream_data: dict,
                 # Flagship fallback (no Global master): the committed value is
                 # curated (Global, scale-tagged, Tore-*, house convention).
                 continue
-            if protect_global and idx_str in local_data[cat_str] and _is_protected_value(local_data[cat_str][idx_str]):
-                # Never overwrite $(scale ...) or Tore-* rows even if absent from Global.
+            if idx_str in local_data[cat_str] and _is_protected_value(local_data[cat_str][idx_str]):
+                # Never overwrite $(scale ...), $(afit ...), or Tore-* rows even if absent from Global.
                 continue
             if idx_str in local_data[cat_str]:
                 if local_data[cat_str][idx_str] != text:
