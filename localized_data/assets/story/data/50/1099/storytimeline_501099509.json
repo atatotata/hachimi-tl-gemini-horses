@@ -2,18 +2,18 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "\"Going to the cafeteria to take a \nbreather, I spotted Hokko Tarumae.\"",
+      "name": "Monologue",
+      "text": "After heading to the cafeteria for a short \nbreak, I \nrun into Hokko Tarumae.",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "*sigh*... These haskap berries are \ndelicious... ...It might have been a while \nsince I've just leisurely savored \nsomething...",
+      "text": "<i>Sigh...</i> Haskap berries sure are \ndelicious... It's \nbeen a long time since \nI've been able to sit down \nand really \nsavor them like this...",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I miss the harvest festivals... Everyone \neating until their bellies were full... \nBasking in the sun together... *sigh*...",
+      "text": "Gosh, this is making me miss our harvest \nfestivals, \nwhere we'd all eat till our \nstomachs were \nbursting... and bask in the \nsun together... <i>Siiigh...</i>",
       "choice_data_list": [
         "Are you feeling tired, by any chance?"
       ]
@@ -24,12 +24,12 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "N-No! I'm full of energy! I'm just feeling \na little nostalgic, that's all!",
+      "text": "N-not at all! I'm perfectly fine! I'm just \ntaking a \nmoment to reminisce about the \ngood ol' days, \nthat's all!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Though she says that, her expression \nremains gloomy. Fatigue from running in \nconsecutive races seems to have caught up \nwith her, so I should reconsider our \nupcoming schedule...",
+      "name": "Monologue",
+      "text": "Despite her vehement denial, I can tell \nfrom her \nface she's fatigued. The cause is \nlikely her \nconsecutive races, so I should \nprobably adjust her \nschedule...",
       "choice_data_list": []
     }
   ]

@@ -2,87 +2,87 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "On our way back from an outing with Shinko \nWindy, we passed through the shopping \ndistrict in the evening...",
+      "name": "Monologue",
+      "text": "One evening, while on our way back to \nthe \nacademy, Shinko Windy and I pass \nthrough the \nshopping district...",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Hm? There's a crowd gathering, nanoda. \nWhat are they doing...?",
+      "text": "Mgh? That's a big crowd. What's going \non?",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Step right up, the New Year's Grand Raffle \nis underway~! The grand prize is an \nall-expenses-paid hot springs trip!",
+      "name": "Raffle Clerk",
+      "text": "Step right up and try your luck with our \nNew \nYear's raffle! This year's grand prize \nis a hot \nspring vacation for two!",
       "choice_data_list": [],
       "color_text_info_list": [
         "Hot Spring Ticket"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "1st prize is the \"Special Carrot Hamburg \nSteak\"! 2nd prize is \"Mountain of \nCarrots\"! 3rd prize is \"Single Carrot\"!",
+      "name": "Raffle Clerk",
+      "text": "First-prize winners get a deluxe carrot \nhamburger \nsteak! Second-prize winners \nget a bushel of \ncarrots! And third-prize \nwinners can take home a \nsingle carrot!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "\"Step right up, step right up, it's the \nfun, fun lottery! Anyone and everyone, \ncome on over!\"",
-      "choice_data_list": []
-    },
-    {
-      "name": "Shinko Windy",
-      "text": "Ooooh?! Look, minion! It's a lottery \nraffle!",
+      "name": "Raffle Clerk",
+      "text": "Don't let this opportunity pass you by! \nGet a \nticket now and spin for your \nchance to win!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "\"Mister, mister! Let Windy-chan draw one \ntoo, dammit!\"",
-      "choice_data_list": []
-    },
-    {
-      "name": "Shopping District Local",
-      "text": "Hahaha, full of energy, aren't we? Do you \nhave a raffle ticket?",
+      "text": "Ya hear that, lackey?! It's a raffle!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "You can't get in without a ticket? \nGrrrr...!",
+      "text": "Hey, raffle man! I wanna try!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Raffle Clerk",
+      "text": "Hahaha! That's the spirit! Have you got a \nticket?",
+      "choice_data_list": []
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "What? I gotta have a ticket first? Grrrr!",
       "choice_data_list": [
         "Looks like you get one if you buy \nsomething."
       ]
     },
     {
       "name": "Shinko Windy",
-      "text": "Is that true?! You should've said so \nsooner, nanoda—!"
+      "text": "Really? Why didn't you say so sooner?!"
     },
     {
       "name": "Shinko Windy",
-      "text": "All right! Then we gotta hurry and buy \nsomething!",
+      "text": "C'mon! Let's go shopping!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Hehehe~~! The good prize is gonna be won \nby Windy-chan~!",
+      "text": "Hehehe! I'm gonna win something good!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "And so, with the lottery ticket in hand, \nShinko Windy triumphantly turned the crank \nof the raffle drum!",
+      "name": "Monologue",
+      "text": "With our newly acquired ticket in hand, \nShinko \nWindy strides right up to the \nraffle machine and \nspins the lever!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "And the result was—",
+      "name": "Monologue",
+      "text": "A small plastic ball drops from the \ntumbler's \nopening...",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Incredible! Congraaaatulations!! The Grand \nPrize, 'Hot Springs Trip Ticket', has been \nwon~~~~!!",
+      "name": "Raffle Clerk",
+      "text": "Holy mackerel! We've got ourselves a \ngrand-prize \nwinner! Come and get the \ncoupon for your hot \nspring vacation! \nCongratulations!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -90,74 +90,74 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "—Kh!",
+      "text": "...!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Whoaaa!",
+      "text": "Ohhhhh yeah!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Yay, yay! I did ittt! Did I just pull the \nabsolute best one!?",
+      "text": "Yes! Yes! Yes! I did it! I won the best \nprize on \noffer!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Which means, that means...! We get to go \non a hot springs trip?!",
+      "text": "Which means we get to go to a hot \nspring, right?!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "We did it! A spacious hot spring, \ndelicious food, and fluffy futons all to \nthe two of us♪",
+      "text": "Sweet! Huge baths, scrumptious grub, \nand comfy \nfutons will all be ours for the \ntaking! ♪",
       "choice_data_list": [
         "All to the two of you?"
       ]
     },
     {
       "name": "Shinko Windy",
-      "text": "? Windy-chan and you..."
+      "text": "Yeah, for you and me..."
     },
     {
       "name": "Shinko Windy",
-      "text": "…………。",
+      "text": "...",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Ngh!! B-B-B-But! It says \"Pairs\" right \nhere! You can't do it alone!",
+      "text": "C-c'mon, just look! It's got \"pair\" written \non it \nright here! I can't go alone!",
       "choice_data_list": [
         "Is there anyone else you want to \ninvite...?"
       ]
     },
     {
       "name": "Shinko Windy",
-      "text": "S-Shut up, nano~! Windy-chan needs someone \nto carry her luggage, nano!"
+      "text": "What's the matter with you?! I need a \npersonal \nporter to carry my suitcases!"
     },
     {
       "name": "Shinko Windy",
-      "text": "\"Windy-chan doesn't just go around \ninviting people! But she does need someone \nto carry her bags!\"",
+      "text": "The dastardly Windy doesn't go around \nhanding \nout free vacations! A lackey to \ndo my bidding is \nall I need!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "I'm gonna make you do the prep, the \nguiding, AND the cleanup after we get \nback, all of ittttt! So you'd better brace \nyourself, nanoda~!",
+      "text": "So, you better prepare yourself. You'll \nhave to \nprep my bags, navigate, then \nput everything \naway once we've \nreturned! Capisce?!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Saying that, Shinko Windy thrust the hot \nsprings trip ticket upon me.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Shinko Windy",
-      "text": "If you lose it, you get a 'CHOMP!' got it?",
+      "name": "Monologue",
+      "text": "With that, Shinko Windy shoves the hot \nspring \nticket into my hand.",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "\"Take Windy-chan there once her schedule \nclears up a bit! Got it?\"",
+      "text": "Lose it and ya get chomped!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "We're going once my schedule opens up! \nGot \nthat?!",
       "choice_data_list": [
         "Are you really sure you want to go with \nme?",
         "Are you sure I'm the one you want?"
@@ -165,11 +165,11 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "Ugh......"
+      "text": "Ngh..."
     },
     {
       "name": "Shinko Windy",
-      "text": "A \"No\", huh...?",
+      "text": "Are you asking 'cause you don't wanna?",
       "choice_data_list": [
         "I don't hate it at all—I'm thrilled!"
       ]
@@ -180,22 +180,22 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "Fufun~♪ Then it's settled!",
+      "text": "Heheeeh! ♪ Then we're going!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "And so, I ended up holding onto the travel \nvoucher. Once she achieves a big goal, \nI'll take her on a trip to celebrate...!",
+      "name": "Monologue",
+      "text": "And so, I end up holding onto the ticket \nfor the \nhot spring vacation. This could \nbe a nice reward \nfor her after she \nreaches that lofty goal of hers!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Congratulations, you won 1st prize~! The \nprize is a \"Special Carrot Hamburg Steak\"!",
+      "name": "Raffle Clerk",
+      "text": "Looks like we have another first-prize \nwinner! \nCongratulations! You get one \ndeluxe carrot \nhamburger steak!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -203,69 +203,69 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "Ooooh! It looks so yummy! It's so huge~! \n*drool*...",
+      "text": "Ooooh! Now that's a tasty looking piece \nof meat \nright there! <i>Drool...</i>",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "\"Just watching that made me hungry! Let's \nhurry back and eat!\"",
+      "text": "I'm starting to feel hungry just lookin' at \nit! Let's \nrace back to the academy so I \ncan eat it!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "We bought salads, onigiri, and even \ndesserts at the shopping street, and \ndecided to eat together back in the \nTrainer's Room.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Shinko Windy",
-      "text": "Mmmgh, smells so good... Where's the \nknife? Hurry, hurry! Let's split it in \nhalf~!",
+      "name": "Monologue",
+      "text": "We visit another shop to buy salad, \nsome rice \nballs, and dessert, then return \nto my office to eat \ntogether.",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Thanks for the food!",
+      "text": "Wow, this smells amazing! Where's the \nknife? \nHurry up and slice it in half \nalready!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Chomp, gulp... Mmmph! Th-This is...!",
+      "text": "Come to Windy!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "\"It's the kind Windy-chan loves! A \n'hard-packed hamburger steak'!\"",
+      "text": "<i>CHOMP! Munch, munch...</i> Mmmm! \nTh-this is...",
+      "choice_data_list": []
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Just how I like it! Tough and chewy!",
       "choice_data_list": [
         "What was that?"
       ]
     },
     {
       "name": "Shinko Windy",
-      "text": "Like I saaaid! It was chewy and super \nmeaty. Tasted like there barely weren't \nany binders!"
+      "text": "You know! It's real thick and meaty, so \nyour jaw's \ngotta do some work. And the \ntaste is pure and \nsimple."
     },
     {
       "name": "Shinko Windy",
-      "text": "The carrots aren't overboiled either, and \nthey have just the right amount of \nsweetness... Heheh♪",
+      "text": "The carrots weren't overboiled either, \nleavin' \nthem with just the right amount of \nsweetness \nwhile still stayin' firm. It's \nperfect! Hehe! ♪",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "It tasted just like the one Mom makes! \nThough Mom's is definitely way tastier!",
+      "text": "Reminds me of how Mom makes 'em! \nHers are \nmuch tastier, though!",
       "choice_data_list": [
         "I see."
       ]
     },
     {
-      "name": "Narrator",
-      "text": "While learning about Shinko Windy's food \npreferences, we enjoyed a pleasant dinner \ntogether..."
+      "name": "Monologue",
+      "text": "I make a mental note of Shinko Windy's \nculinary \npreferences while the two of us \nenjoy a laid-back \ndinner together."
     },
     {
-      "name": "Shopping District Local",
-      "text": "Second prize~!! The prize is a \"Mountain \nof Carrots\"!",
+      "name": "Raffle Clerk",
+      "text": "We got a second-prize winner! It's your \nlucky day! \nYou're going home with a \nbushel of carrots!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -273,7 +273,7 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "Ooh, so many carrots...! Second prize is \npretty good too.",
+      "text": "Whoa, just look at 'em all! That's a \npretty \ngenerous second prize if you ask \nme.",
       "choice_data_list": [
         "It's all-you-can-eat, huh?",
         "It's all-you-can-eat, isn't it?"
@@ -281,110 +281,110 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "Yeah, yeah, eat as much as you like..."
+      "text": "Yeah, I can eat my heart out..."
     },
     {
       "name": "Shinko Windy",
-      "text": "No! It would be such a waste to just eat \nthis mountain of carrots normally!",
+      "text": "Wait, no! There's too many to just eat \n'em all. \nThat would be wasteful!",
       "choice_data_list": [
         "Huh?"
       ]
     },
     {
       "name": "Shinko Windy",
-      "text": "Ghehehe~~!! I'm totally using this for \npranks~~~!!!",
+      "text": "Mwahahaha! Oh, the pranks I can pull \nwith these!",
       "choice_data_list": [
         "Wh-What are you planning on doing...!?",
         "Wh-What are you planning to do...!?"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "(—*knock knock*)"
+      "name": "Monologue",
+      "text": "<i>Knock, knock.</i>"
     },
     {
       "name": "Mejiro Dober",
-      "text": "Comiiing... Huh, nobody's here...? That's \nweird... Wait, what's this...?",
+      "text": "Coming... \nThere's no one here? That's \nodd... Huh? What's \nthis?",
       "choice_data_list": []
     },
     {
       "name": "Taiki Shuttle",
-      "text": "What!? There's a carrot on the ground! Is \nthis a surprise?",
+      "text": "What?! Well I'll be! A carrot! Who's the \nangel that \nleft me such a sweet \nsurprise?!",
       "choice_data_list": []
     },
     {
       "name": "Hishi Amazon",
-      "text": "“—Hey, Windy! It's you, isn't it?! You've \nbeen leaving carrots in front of \neveryone's rooms and playing ding-dong \nditch lately!”",
+      "text": "Ugh! Windy! I know it's you! The \ncarrot-dropping \nding-dong ditcher!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Hmph, Windy-chan doesn't know anything \nabout that! It wasn't Windy-chan, no way!",
+      "text": "Hmph! I don't have a clue what you're \ntalking \nabout. I'm innocent!",
       "choice_data_list": []
     },
     {
       "name": "Symboli Rudolf",
-      "text": "Hahaha, mine was in my shoe locker. It was \ntruly earth-shattering.",
+      "text": "Hahaha! I discovered one in my locker as \nwell. It \nwas a truly incarrotable moment.",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "\"Ah, what do you know! So the President \nnoticed it properly after all, huh?!\"",
+      "text": "Huh? Whoooa! President, ya actually \nnoticed?!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "You didn't say anything, so I thought you \nwent in the back and didn't notice me...",
+      "text": "You hadn't said anything so I thought \nyou missed \nit since I put it waaaay in \nthe—",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Blllllleeeeeeeeh! I don't know anything \nabout that~~~~~!!!",
+      "text": "Bleeeegh! I'm just pullin' your leg!",
       "choice_data_list": []
     },
     {
       "name": "Symboli Rudolf",
-      "text": "Fufu, normally I would take proper \nmeasures to deal with pranks, but...",
+      "text": "Hehe, normally this mischievous \nbehavior of yours \nwould warrant a terse \nreprimanding.",
       "choice_data_list": []
     },
     {
       "name": "Grass Wonder",
-      "text": "Fufufu, everyone is so pleased~. Thank you \nfor sharing your treats, Windy-senpai.",
+      "text": "Hehehe, but this time, you're \nbrightening \neveryone's day. Thank you \nso much for sharing, \nWindy.",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Hmphhh! I'm not Windy-chan, noddaaa~~!",
+      "text": "Nuh-uh! Whatcha thankin' me for?! I told \nyou, I \ndunno what you're talkin' about!",
       "choice_data_list": []
     },
     {
       "name": "Mejiro Dober",
-      "text": "Geez... So stubborn... Was sharing a piece \nof it really that embarrassing for her...?",
+      "text": "Sheesh... she's so stubborn. Is sharing \nwith others \nreally so embarrassing?",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "—And that's the kind of prank I went and \npulled!",
+      "text": "How 'bout that?! I got 'em all real good, \ndidn't I?!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Heh-heh-heh! The Miho dorm is buzzing with \ntalk about the mysterious 'Phantom Carrot \nDropper'!",
+      "text": "Hehehe! Everybody's talking about the \nmysterious \nCarrot Phantom of Miho \nDormitory!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Shinko Windy wore a smug look. I'm so glad \nit was a prank that made everyone \nhappy...! I breathed a silent sigh of \nrelief.",
+      "name": "Monologue",
+      "text": "Shinko Windy is absolutely beaming. \nSeeing that \nher prank made everyone \nhappy this time, I \nbreathe a small sigh of \nrelief.",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "3rd prize~! The prize is \"one carrot\"!",
+      "name": "Raffle Clerk",
+      "text": "Would you lookie here! You've won the \nthird \nprize! Here's your carrot!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -392,68 +392,68 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "A carrot... Just one, is it...?",
+      "text": "A carrot... Just a carrot?",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Hmmmmmm.",
+      "text": "Hmmmm.",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "I'll take it, I guess... but after I went \nout of my way to go shopping and all...",
+      "text": "I'll take it... but only to make up for the \nshopping \nwe had to do.",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Even though I did...",
+      "text": "This... makes things... even... I guess...",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Uuu... Ugaaaahhhhhh!!!",
+      "text": "Ugh... Graaagh!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Shinko Windy suddenly started chomping \ndown on a carrot head-first!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Shinko Windy",
-      "text": "—Gasp!",
+      "name": "Monologue",
+      "text": "Shinko Windy suddenly sinks her teeth \ninto the \ncarrot's head and ferociously \nchomps away!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Humph! I ate it all in one go!",
+      "text": "Phew!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Hmph! Serves you right, carrot!",
       "choice_data_list": [
         "That was some impressive eating..."
       ]
     },
     {
       "name": "Shinko Windy",
-      "text": "Windy-chan is a villain after all! I went \nall wild on them!"
+      "text": "A wild animal's what I am! What you saw \nwere my \nferal instincts takin' over!"
     },
     {
       "name": "Shinko Windy",
-      "text": "This is punishment for disappointing \nWindy-chan! Become nourishment for an evil \nUmamusume~!",
+      "text": "Plus, that carrot had to pay the price for \ndisappointin' me! It had the unfortunate \nfate of \nbecomin' my prey!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Shinko Windy looks satisfied after having \na light snack. I hope she eats plenty and \ngrows big and strong.",
+      "name": "Monologue",
+      "text": "She nods to herself in satisfaction. I \nhope she can \nkeep up the appetite \nmoving forward and grow \nhealthy and \nstrong.",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Too bad, you lost! Your consolation prize \nis a pack of tissues~",
+      "name": "Raffle Clerk",
+      "text": "Ohhh, tough luck! Looks like you pulled \na blank \none! Take this pack of tissues as \na consolation \nprize.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -461,27 +461,27 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "Tissues... it is...",
+      "text": "Ya gotta be kiddin'... Tissues?",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Gugigi, this is so boringgg...!",
+      "text": "Grrrr! This sucks!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "\"I wanted to land it more like... with a \nbigger 'BAM!'...\"",
+      "text": "I wanted somethin' I could actually \ncelebrate \nabout!",
       "choice_data_list": []
     },
     {
       "name": "Shinko Windy",
-      "text": "Mmh! That's it, I'm going home!",
+      "text": "Hrrrrngh! It's time to ditch this sorry \nspot!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Shinko Windy began stomping off toward the \nacademy, looking visibly irritated.",
+      "name": "Monologue",
+      "text": "Shinko Windy drags her feet in the \ndirection of \nthe academy.",
       "choice_data_list": []
     }
   ]
