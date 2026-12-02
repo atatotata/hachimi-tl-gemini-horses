@@ -17,7 +17,7 @@ sys.path.insert(0, str(ROOT / "tools/voice_bible"))
 from canonical_voice import VOICE_NOTES, TRAINER_TERMS
 
 URL = "http://127.0.0.1:20128/v1/chat/completions"
-MODEL = "antigravity/gemini-3.8-flash-tiered"
+MODEL = "antigravity/gemini-4-hydrogen-low"
 BATCH = 16
 ENV_CANDIDATES = [
     pathlib.Path(os.path.expanduser("~/.omniroute/.env")),
