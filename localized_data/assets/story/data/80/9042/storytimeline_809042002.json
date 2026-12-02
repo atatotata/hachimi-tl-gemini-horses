@@ -2,39 +2,39 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "Upon entering VR space, pass by horse \ngirl. Seeing what look like tears in \neyes—stopped her instinctively.",
+      "name": "Monologue",
+      "text": "As soon as I enter the VR space, I pass \nby a \nstudent with tears in her eyes.",
       "choice_data_list": [
         "What happened?",
         "What's wrong?"
       ]
     },
     {
-      "name": "Horse Girl A",
-      "text": "Fault is mine for being too weak...! To \nreceive Byerley Turk-san's guidance, lack \nability as I am now... gh."
+      "name": "Student A",
+      "text": "I... I'm too weak! I don't have what it \ntakes to \ntrain with Byerley Turk..."
     },
     {
-      "name": "Narrator",
-      "text": "...She left. Time to ask Byerley Turk for \nmore details."
-    },
-    {
-      "name": "Byerley Turk",
-      "text": "...Ah. Referring to that weakling who fled \nwhile I oversaw training?"
+      "name": "Monologue",
+      "text": "She runs off before I can ask any more \nquestions. \nI head to Byerley Turk to find \nout what's going \non."
     },
     {
       "name": "Byerley Turk",
-      "text": "Evidently, the regimen was far harder than \nshe anticipated.",
+      "text": "Oh, you mean the weakling who ran \naway while I \nwas coaching her?"
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Training must have proven tougher than \nshe \nthought.",
       "choice_data_list": [
         "Shouldn't we go after her?"
       ]
     },
     {
       "name": "Byerley Turk",
-      "text": "Leave her be."
+      "text": "Yes."
     },
     {
       "name": "Byerley Turk",
-      "text": "...She chose to retreat. If my instruction \ndoes not suit her, there is no need to \nforce it.",
+      "text": "...She chose retreat. If my coaching does \nnot suit \nher, I have no reason to force \nher.",
       "choice_data_list": [
         "You shouldn't give up until the very end",
         "You're really tough, Byerley-san"
@@ -42,53 +42,53 @@
     },
     {
       "name": "Byerley Turk",
-      "text": "...Hmph. Cheering on a support AI? Such \nthought process is typical of a novice."
+      "text": "Hmph. Are you trying to motivate an AI? \nYour \nnaivety is showing."
     },
     {
       "name": "Byerley Turk",
-      "text": "Naturally, I have not given up. As horse \ngirls, they must face their weakness in \nevery way and remain strong."
+      "text": "It goes without saying that I have not \ngiven up. A \nrunner must always remain \nstrong and face her \nweaknesses."
     },
     {
-      "name": "Narrator",
-      "text": "If my own student ran away, I might lose \nconfidence as an instructor and struggle—"
+      "name": "Monologue",
+      "text": "If one of my students ran out on me, I'd \nlose all \nmy confidence as an instructor."
     },
     {
-      "name": "Narrator",
-      "text": "I conveyed those exact thoughts to Byerley \nTurk."
-    },
-    {
-      "name": "Byerley Turk",
-      "text": "Stop moping, novice!"
+      "name": "Monologue",
+      "text": "When I tell Byerley Turk that..."
     },
     {
       "name": "Byerley Turk",
-      "text": "What good comes from getting depressed \nover this? With such weak mindset, you \ncannot serve as guide for horse girls with \na future."
-    },
-    {
-      "name": "Narrator",
-      "text": "If so, all the more reason to chase her— \nPerhaps sensing my lingering doubt, \nByerley Turk let out a slight smile."
+      "text": "A rookie mindset!"
     },
     {
       "name": "Byerley Turk",
-      "text": "Do not rush. It merely means compatibility \ndiffers for everyone."
+      "text": "You would let something so insignificant \nget to \nyou? Such weakness does not \nbefit one meant to \nguide promising \nstudents."
+    },
+    {
+      "name": "Monologue",
+      "text": "If anything, she's only strengthened my \nopinion \nthat she should chase after the \nstudent. Sensing \nmy doubts, Byerley \nTurk flashes a grin."
     },
     {
       "name": "Byerley Turk",
-      "text": "And I am not the only support AI. Find \nsomeone better suited for that student.",
+      "text": "Don't get ahead of yourself. Not \neveryone is \nmeant to get along."
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "Remember, I am not the only support AI. \nYou can \nfind a more suitable mentor for \nher.",
       "choice_data_list": [
         "...I see. Leave it to me!"
       ]
     },
     {
       "name": "Byerley Turk",
-      "text": "...Now then, I have free time. If any \nstudent seeks strength, they are always \nwelcome.",
+      "text": "Well, that leaves me with nothing to do. \nIf there \nare any students who seek \nstrength, I welcome \nthem with open \narms.",
       "choice_data_list": [
         "You're raring to go already, I see."
       ]
     },
     {
       "name": "Byerley Turk",
-      "text": "Naturally. A single day sooner, one more \nstudent... These horse girls must become \nstrong."
+      "text": "Of course. I desire only to strengthen as \nmany \nrunners as possible, and as soon as \npossible."
     }
   ]
 }

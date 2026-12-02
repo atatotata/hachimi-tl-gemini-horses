@@ -2,34 +2,34 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "",
-      "text": "One day, feeling thirsty, I walked into a \ncafe and found Zenno Rob Roy there.",
+      "name": "Monologue",
+      "text": "One day, I walk into a cafe in search of \nsomething \nto drink when I find Zenno \nRob Roy inside.",
       "choice_data_list": []
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "Ah, Tore-san...! Hello there.",
+      "text": "Oh, Tore-san! Hi there!",
       "choice_data_list": [
         "Sorry, was I bothering you?"
       ]
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "N-No...! It's a long piece, so I was just \nabout to take a break anyway."
+      "text": "Ah, not at all! I'm reading a long story, \nso I was \njust thinking about taking a \nbreak."
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "...Ah, it's already this late.",
+      "text": "...Wow, is it this late already?",
       "choice_data_list": []
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "...This shop has such a nice atmosphere, \nit's really easy to focus here.",
+      "text": "This cafe has a nice atmosphere, so I can \nreally \nimmerse myself in a book.",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "They must have been at the restaurant for \nquite a while. The table was lined with \nempty plates...",
+      "name": "Monologue",
+      "text": "Judging from all the empty dishes \nstacked on her \ntable, I'm guessing she \nmust've been in here for a \nwhile.",
       "choice_data_list": [
         "Did all that reading make you hungry?",
         "Did reading make you hungry?"
@@ -37,36 +37,36 @@
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "N-No...! I just thought it'd be rude to \nthe restaurant if I didn't order \nanything..."
+      "text": "N-no! I just figured it would be rude to \nstay here \nfor so long without ordering \nsomething every so \noften..."
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "I knew it was asking too much, but I just \nreally wanted to read it here...",
+      "text": "Maybe I ended up ordering a bit too \nmuch, but I \nreally wanted to keep \nreading here...",
       "choice_data_list": []
     },
     {
-      "name": "Clerk",
-      "text": "Thank you for waiting. Here is your \nafternoon tea set. Please, enjoy your \ntime.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Zenno Rob Roy",
-      "text": "Huh... Th-Thank you very much...",
+      "name": "Staff",
+      "text": "Sorry for the wait. Here's your afternoon \nspecial. \nPlease enjoy!",
       "choice_data_list": []
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "\"...I was planning to keep reading, so I \ncompletely forgot that I'd ordered it...!\"",
+      "text": "Oh... Um, thank you...",
       "choice_data_list": []
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "T-To be honest, I'm already pretty full... \n...B-But it'd be rude not to eat it...",
+      "text": "I completely forgot I'd ordered more \nfood! I was \ngoing to keep reading, you \nsee...",
       "choice_data_list": []
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "...Huh, that smell. It's a flavor I \nlove...! Maybe I can eat it? No, but—",
+      "text": "I'm already so stuffed... but it'd be rude \nto waste \nthe food.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Oh! This smell... I love the seasoning \nthey used on \nthis dish! Maybe I can \nhandle a bit more? Hm, but \nmaybe I \nshouldn't...",
       "choice_data_list": [
         "Shall we eat something else instead?",
         "I think you'll be fine if you just eat at \nyour own pace!"
@@ -74,7 +74,7 @@
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "A-Are you sure...? I was truly at my \nlimit, so that's a lifesaver...!"
+      "text": "Ah, would you? You're a lifesaver. I \nreally can't \neat any more."
     },
     {
       "name": "Zenno Rob Roy",
@@ -82,23 +82,23 @@
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "I paid for the meal and ended up eating \nthe food in Zenno Rob Roy's place. As a \nresult, I managed to keep her from \novereating.",
+      "name": "Monologue",
+      "text": "I pay for the meal and take care of the \nextra food \nZenno Rob Roy ordered, thus \nsaving her from \novereating.",
       "choice_data_list": []
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "Y-Yes...! If I eat between reading \nsessions, I think I can finish it...!",
+      "text": "Uh, o-okay! If I eat whenever I take a \nbreak from \nreading, I should be able to \nfinish everything!",
       "choice_data_list": []
     },
     {
       "name": "Zenno Rob Roy",
-      "text": "What is this feeling... It's like I'm \nheading into battle...!",
+      "text": "I don't know why... but it feels like I'm \nabout to \nenter a battle!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Zenno Rob Roy somehow managed to finish \nall the food she ordered.",
+      "name": "Monologue",
+      "text": "Zenno Rob Roy somehow manages to \nfinish \neverything she ordered.",
       "choice_data_list": []
     }
   ]
