@@ -28,6 +28,26 @@ https://raw.githubusercontent.com/atatotata/hachimi-tl-gemini-horses/main/meta.j
 - **Everything else**: Global > UmaTL > Gemini.
 - **Automatic UmaTL sync** (`sync_umatl.py`, scheduled workflow): on Flagship branches (main, full, full-slim) it only adds new keys and never rewrites existing lines when the Global master is not available (as on the CI runner). Lines carrying `$(scale NN)` or `Tore-*` are never overwritten on any branch's dictionaries.
 
+## Global update workflow
+
+Maintainer notes for pulling in a Global patch without breaking the rules above. Run from `tools/` (local only; Global files are not on the CI runner).
+
+1. **Diff the masters.** Compare the live `UmamusumePrettyDerby\UmamusumePrettyDerby_Data\Persistent\master\master.mdb` with the snapshot `tools/umamusu-utils/storage/master_global.mdb`. Adopt only rows that are new or reworded in Global and differ from ours.
+2. **Never overwrite:**
+   - `cat48` skill descriptions.
+   - Rolling event-tutorial slots (`cat63`, `cat61`-`66`, `cat90`), except targeted term changes.
+   - Rows where ours carries trainer honorifics (`Tore-*`, `Teach`, `Big Brother`, `Big Bro`, `guinea pig`, `Prez`, `my liege` / `King` / `lord`). Global flattens them.
+3. **Keep the formatting.** Existing `$(scale NN)` / Hachimi display tags stay as the prefix. `cst` lines wrap to 3 lines max at 42 columns, with `$(scale NN)` down to 70.
+4. **Normalise newlines.** Global SQLite text can contain a literal `\n`; turn it into a real newline.
+5. **Stories need care.** Do **not** run `tools/umamusu-utils/scripts/sync_global_story.py` as a blanket overlay: it rewrites ~10k timelines, drops `choice_data_list` / `color_text_info_list`, breaks spacing and flattens `Tore-*`. Instead:
+   - Copy the live `Persistent\meta` over `storage/meta_global`, then run `decrypt_global_meta.py` to refresh `meta_global_plain.db`.
+   - Harvest only the timelines that changed and apply them with JP-aligned `Tore-*` restoration.
+   - Keep the choices/plates policy and collapse stray blank wrap lines.
+6. **Guard and index.** Run `guard_literal_newlines.py`, `guard_excluded_keys.py --ci` and `guard_trainer_honorifics.py --ci` (all in `tools/master_translate/`), then `py -3.12 sync_umatl.py --regen-index`. Use Python 3.12: 3.13 has no `blake3`, so the hashes come out wrong.
+7. **Ship.** Commit `main`, propagate to `full`, `full-slim`, `community` and `lore` (the last two keep UmaTL `cat47` names), mirror to `hachimi\localized_data_1` with `robocopy`, and check CI.
+
+Batch translation (`translate_newstories.py`, `translate_master.py`, `enrich_voice_bible.py`) runs on `antigravity/gemini-4-hydrogen-low` at low effort. Reasoning tokens count against `max_tokens`, so a tiny limit (e.g. 64) can come back empty; the batch scripts use large limits.
+
 ## Quick Tips
 
 - **Upgrading & text/UI looks weird?** Delete `assets/textures`, `assets/atlas`, and `assets/movies` in your `hachimi/localized_data_N` folder (keep `includes_*`) and re-update.
