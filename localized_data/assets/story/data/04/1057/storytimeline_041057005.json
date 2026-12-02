@@ -1,13 +1,14 @@
 {
   "title": "Clear Skies, Silence, and the Director",
+  "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "While walking through the academy grounds, I spotted a familiar figure.\n...Class should still be in session, though..."
+      "name": "Monologue",
+      "text": "I come across a familiar face while \nwandering around campus. Classes \nshould \nbe in session right now..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Oh, hey there. \nFancy meeting you here.",
+      "text": "Oh, hey. Fancy seeing you here.",
       "choice_data_list": [
         "What are you doing...?",
         "What are you doing...?"
@@ -15,26 +16,26 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Vocal lessons. \nThough being cooped up in a classroom just wasn't doing it for me."
+      "text": "Singing lessons. I just couldn't get into the \nmood in the classroom."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Got permission from the teacher, \nso now I'm looking for a spot with better vibes."
+      "text": "So the teacher let me find a lesson spot \nthat worked for me."
     },
     {
-      "name": "Narrator",
-      "text": "Mr. C.B. is always true to herself. \nI wonder what kind of place lifts her spirits...",
+      "name": "Monologue",
+      "text": "Well, if nothing else, you can always count \non her to follow her \nfeelings. I wonder \nwhat kind of spot she would prefer...",
       "choice_data_list": [
         "Mind if I tag along on your search?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Don't mind at all... but you sure take an interest in the weirdest things, huh?"
+      "text": "Go ahead. You take interest in the \nweirdest things, don't you?"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Cutting through the wind, breaking into a run~♪\nMy beating heart won't ever stoooop~♪",
+      "text": "I feel the breeze against my skin. ♪ And \nmy heart beat from within. ♪",
       "choice_data_list": [
         "Your voice carries really well here.",
         "Your voice carries really well here."
@@ -42,70 +43,70 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah, singing in a wide-open space feels good, but..."
+      "text": "Yeah. It does feel nice to sing in a big \nroom like this, but..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Hmm, guess this isn't quite the spot!"
+      "text": "Meh, this isn't the spot."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Hrmmm, not here either, I guess. \nDoesn't feel any different from singing in the classroom.",
+      "text": "Hrmm, not here either. Feels about the \nsame as singing in the \nclassroom.",
       "choice_data_list": [
         "Even a real stage isn't cutting it?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Asking me won't help much. \nEven I don't really know what I'm looking for."
+      "text": "I wish you wouldn't ask me—I don't know \nthe right answer myself."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Just something more... mmph! \nOh well. On to the next one!"
+      "text": "I just want something more... Hmm... Well, \nwhatever. On to the next!"
     },
     {
-      "name": "Narrator",
-      "text": "Is what she's searching for really that elusive...? \nUnable to fathom what went on inside her head, all I could do was follow along."
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Mmm~ the breeze feels so good."
+      "name": "Monologue",
+      "text": "I guess she really doesn't know what she \nwants. Needless to say, I \nhave no idea \neither, so all I can do is follow."
     },
     {
       "name": "Mr. C.B.",
-      "text": "And... yeah, this view!"
+      "text": "Ahh, the wind feels nice."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Racing through at the speed of light, this impulse is—..."
+      "text": "Plus... Mm, this scenery!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "A resolve of strength I'll make real, no matter what it costs!"
+      "text": "Powering ahead to my dreams, pulse \nrunning at blinding speed..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah, this is it! Right here!"
-    },
-    {
-      "name": "Narrator",
-      "text": "The rooftop... It offered an open sky and a sense of freedom, \nbut surrounded by wire fences, it hardly looked like a stage—"
+      "text": "Don't care what I leave behind 'cause I'm \ngonna win and nothing's \never stoppin' me!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Take a look over there yourself. \nA vast stage stretching as far as the eye can see."
+      "text": "Yeah, I like it! This is the spot!"
+    },
+    {
+      "name": "Monologue",
+      "text": "We're on the roof. It does feel liberating, \nwith the sky all around us, \nbut unlike on \nany stage, we're fenced in."
     },
     {
       "name": "Mr. C.B.",
-      "text": "And look at the buildings reflecting the blue sky. \nEvery single one looks just like an audience waving penlights!"
+      "text": "Go on, look out at the horizon. Most \nstages don't let you see this far \naway."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Plus, it comes with a spotlight courtesy of the sun! \nSee? It's the ultimate stage!"
+      "text": "Look at all the buildings reflecting the sky. \nThey look like fans waving \ntheir light \nsticks!"
     },
     {
-      "name": "Narrator",
-      "text": "Her words made it feel as though a stage had manifested right before my eyes. \nThe carefree way she sang up there seemed to prove her point—",
+      "name": "Mr. C.B.",
+      "text": "And you even have the sun for a spotlight! \nSo? Best stage ever, right?"
+    },
+    {
+      "name": "Monologue",
+      "text": "Her words seem to make a stage appear \nbefore my eyes, and \nwatching her belt out \na song makes it seem all the more real.",
       "choice_data_list": [
         "You're right, it really is a stage.",
         "You're right, it really is a stage."
@@ -113,46 +114,45 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Hehe, right?\n...Yup, alright. Think this will answer it?",
+      "text": "Heh, knew you'd get it. All right. Now... I \nthink I might have it in me.",
       "choice_data_list": [
         "Answer what?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Their true feelings, of course."
+      "text": "Sincerity, that's what."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Our vocal coach puts their heart and soul into teaching us, after all. \nYou've gotta answer feelings with feelings."
+      "text": "My vocal coach is serious about teaching, \nsee. And sincerity deserves \nsincerity in \nreturn."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Sure, it's not like I couldn't sing in a classroom, but... \nI just really hated the idea. It felt dishonest."
+      "text": "Obviously, it's not like I <i>can't</i> sing in the \nclassroom, but... Well, I \ndidn't want to. It'd \nbe insincere."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Now I think I can finally head back—"
+      "text": "Now, I think I can finally head back."
     },
     {
       "name": "Teacher",
-      "text": "Hey, you! Who's up on the roof during class time?!"
+      "text": "You there! What's a student doing on the \nroof during class?!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Uh-oh, it's the hall monitor teacher... \nSorry! Explain things for me, will ya?!",
+      "text": "Ah, that would be the guidance counselor. \nSorry, can you cover for \nme?",
       "choice_data_list": [
         "W-Wait, what?!"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "Sticking out her tongue, Mr. C.B. slipped \nnimbly past the hall monitor teacher."
+      "name": "Monologue",
+      "text": "With a playful wink, Mr. C.B. slips right \npast the fuming teacher."
     },
     {
-      "name": "Narrator",
-      "text": "She stayed true to herself just to give her absolute best performance. \nI couldn't help but feel that was quintessential Mr. C.B."
+      "name": "Monologue",
+      "text": "To give her best performance, she needed \nto stay true to her feelings. \nThis has been \na very C.B. adventure."
     }
-  ],
-  "no_wrap": true
+  ]
 }

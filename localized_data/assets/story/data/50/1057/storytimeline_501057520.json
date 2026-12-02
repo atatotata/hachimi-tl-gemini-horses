@@ -2,18 +2,18 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "",
-      "text": "I spotted Mr. C.B. and Gold City having a \ncasual chat.",
+      "name": "Monologue",
+      "text": "I spot Mr. C.B. and Gold City talking in \nthe \nhallway.",
       "choice_data_list": []
     },
     {
       "name": "Gold City",
-      "text": "—So if you leave that alone, I'm sure \npeople will misunderstand CB-senpai as \nwell.",
+      "text": "Yeah, so if you don't do something \nabout it, \npeople are going to start \ngetting the wrong idea.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Really?",
+      "text": "You think so?",
       "choice_data_list": [
         "What's the matter?",
         "What's wrong?"
@@ -21,26 +21,26 @@
     },
     {
       "name": "Gold City",
-      "text": "...Huh."
+      "text": "That."
     },
     {
-      "name": "",
-      "text": "Looking at where Gold City was staring— a \ngroup of a dozen or so students were \nhanging out for some reason.",
+      "name": "Monologue",
+      "text": "Gold City directs my attention to a small \ncrowd \nof students standing around.",
       "choice_data_list": []
     },
     {
-      "name": "Free-spirited Umamusume",
-      "text": "Fufu. Today I ate my bento before class \neven startedâ that's freedom for ya.",
+      "name": "Free-Spirited Student",
+      "text": "Teehee, I ate my lunch before classes \neven \nstarted. Just free spirit things.",
       "choice_data_list": []
     },
     {
-      "name": "Carefree Umamusume",
-      "text": "Fufu. As for me, I ended up doing my \nmorning run in sandals—I'm free like that, \nafter all.",
+      "name": "Freedom-Loving Student",
+      "text": "Hehe, and I did my morning run in \nsandals—now \nthat's what I call freedom.",
       "choice_data_list": []
     },
     {
-      "name": "Untamed Umamusume",
-      "text": "Weak. I got so caught up in the momentum \nthat I ran all the way to the next town \nand ended up late. Talk about the \nultimate... freedom.",
+      "name": "Nonconformist Student",
+      "text": "That's cute. But I'm the freest of them \nall. I ran all \nthe way to the next town \nover and ended up \nbeing late for school.",
       "choice_data_list": [
         "...What is that?",
         "...What is that?"
@@ -48,71 +48,71 @@
     },
     {
       "name": "Gold City",
-      "text": "\"Kids who look up to CB-senpai and try to \ncopy her... or think they are, at least. \nSeems like there are quite a few, mostly \nunderclassmen.\""
+      "text": "Wannabe C.B.'s. There's a... concerning \nnumber of \nthem in the lower years."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Your hairstyle and earrings kinda look \nlike mine, too. Heheh.",
+      "text": "They're even trying to copy my hair and \near \naccessories, heh.",
       "choice_data_list": []
     },
     {
-      "name": "Free-spirited Umamusume",
-      "text": "...Ah!? It's C.B.-senpai!? Good mor――",
+      "name": "Free-Spirited Student",
+      "text": "Wait, it's C.B.! Good morn—",
       "choice_data_list": []
     },
     {
-      "name": "Carefree Umamusume",
-      "text": "...No, not like that! If you're a senpai, \nyou should be more refreshing, with a \nlighter vibe—",
+      "name": "Freedom-Loving Student",
+      "text": "Stop! Please, she wouldn't give such an \nuptight \ngreeting. You have to be more \ncasual.",
       "choice_data_list": []
     },
     {
-      "name": "C.B. Alliance",
-      "text": "――Hey there, CB!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Hey there! Good morning!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Gold City",
-      "text": "...Isn't her attitude a bit much?",
-      "choice_data_list": []
-    },
-    {
-      "name": "",
-      "text": "More than looking up to someone... isn't \nthis just being an impressionist comedian? \nJust as I thought that—",
-      "choice_data_list": []
-    },
-    {
-      "name": "Carefree Umamusume",
-      "text": "Ah, it's raining! Speaking of C.B.-senpai, \nshe's famous for freely enjoying walks \nwithout minding the rain at all!",
-      "choice_data_list": []
-    },
-    {
-      "name": "C.B. Alliance",
-      "text": "This is worth a ton of Freedom Points! \nHurry~!",
-      "choice_data_list": []
-    },
-    {
-      "name": "",
-      "text": "“—All of them dashed out onto the \nrain-soaked field at once.”",
+      "name": "C.B. Coalition",
+      "text": "Hiya, C.B.!",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ahaha. Everyone looks like they're having \nfun.",
+      "text": "Hiya! Morning, everyone.",
       "choice_data_list": []
     },
     {
       "name": "Gold City",
-      "text": "—Senpai, I really think you should give \nthem a firm warning at least once.",
+      "text": "Don't encourage them.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "I understand that they must look up to \nC.B., but \nthis is verging on caricature...",
+      "choice_data_list": []
+    },
+    {
+      "name": "Freedom-Loving Student",
+      "text": "Oh, it's raining! You know what C.B. \nwould \ndo—go on a fun walk!",
+      "choice_data_list": []
+    },
+    {
+      "name": "C.B. Coalition",
+      "text": "A walk in the rain is worth so many \nfreedom \npoints! Let's go!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "The group dash out onto the muddy \ntrack.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ahaha, looks like they're enjoying \nthemselves.",
       "choice_data_list": []
     },
     {
       "name": "Gold City",
-      "text": "Right now, people just see them as an odd \ngroup, but if we leave them alone, strange \nrumors might start spreading about \nCB-senpai too.",
+      "text": "I really think you should confront them, \nat least \nonce.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Gold City",
+      "text": "Right now they're just a bunch of \nweirdos, but if \nthings get out of hand, \nrumors about you could \nstart flying.",
       "choice_data_list": [
         "So what do you think about it yourself?",
         "How do you feel about it yourself?"
@@ -120,48 +120,48 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Huh? Sounds totally fine to me."
+      "text": "Uh, I mean, I think it's fine."
     },
     {
       "name": "Gold City",
-      "text": "...Aren't you being a bit too optimistic?",
+      "text": "...You're being way too carefree about \nthis.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "You think so? Still, those kids are free \nto imitate me if they want.",
+      "text": "Yeah? But they're free to imitate me, \naren't they?",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "I'm free to act however I want too. Isn't \nit as simple as that?",
+      "text": "Just like I'm free to behave how I want. \nThat's all \nthere is to it.",
       "choice_data_list": [
         "I wonder... if that's really true?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah, that's totally fine. Unless it ends \nup causing trouble for someone else, that \nis."
+      "text": "Yep. It's not like they're causing anyone \nany \ntrouble."
     },
     {
       "name": "Mr. C.B.",
-      "text": "—Welp, alright then. Guess I'll head on \nover for a bit too?",
+      "text": "Now then, I think I'll head out too.",
       "choice_data_list": [
         "Where to?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "The track! Now I wanna run too!"
+      "text": "The track! All this talking makes me \nwant to run!"
     },
     {
       "name": "Gold City",
-      "text": "\"...She never wavers. That's precisely why \nthere are girls who look up to her and \nwant to copy her, though.\"",
+      "text": "She sticks to her guns, I'll give her that. \nNo \nwonder she has so many admirers.",
       "choice_data_list": []
     },
     {
       "name": "Gold City",
-      "text": "Even so, those girls... Just how much \nfurther are they planning to copy their \nsenior?",
+      "text": "I am a bit worried, though... Just how far \nare they \ngoing to take this?",
       "choice_data_list": [
         "Are you planning to copy my training \ntoo...?",
         "Wouldn't that running technique be \nimpossible to copy?"
@@ -169,81 +169,81 @@
     },
     {
       "name": "Gold City",
-      "text": "...Wait a minute. Could it be... If \nCB-senpai hits the gym right now, those \nkids will copy her and follow along—"
+      "text": "Wait a second, if they try to imitate her \nin the \ngym, that could be bad..."
     },
     {
-      "name": "",
-      "text": "—A few days later. Those concerns became \nreality... and the gym ended up completely \noverrun with Mr. C.B.s.",
+      "name": "Monologue",
+      "text": "A few days later, the gym is filled with \nMr. C.B. \nimposters, just like Gold City \nfeared.",
       "choice_data_list": []
     },
     {
-      "name": "Free-spirited Umamusume",
-      "text": "Mmmgh... In this case, what would give me \nthe highest freedom points? Leg dumbbell \ncurls, maybe...?",
-      "choice_data_list": []
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Ah, watch out! If you don't use the \nequipment properly, you'll get hurt.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Free-spirited Umamusume",
-      "text": "Eh, ah, yes! Thank y—no, I mean, I'm so \nsorry!",
+      "name": "Free-Spirited Student",
+      "text": "Hmm, how would one score freedom \npoints here... \nDumbbell curls with my \nlegs?",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "\"—Phew! That was a good workout!\"",
+      "text": "Whoa there! Let's use the equipment \nhow it's \nsupposed to be used so no one \ngets hurt.",
       "choice_data_list": []
     },
     {
-      "name": "C.B. Alliance",
-      "text": "*pant*... *gasp*...! That was brutal...! \nI... I sweated so much...!",
+      "name": "Free-Spirited Student",
+      "text": "Ah, r-right! Thank... I mean, sorry!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "\"...They're free to imitate her. That \nsaid, the day these kids truly close the \ngap with their idol still seemed far, far \naway.\"",
+      "name": "Mr. C.B.",
+      "text": "Whew! That was a good workout!",
+      "choice_data_list": []
+    },
+    {
+      "name": "C.B. Coalition",
+      "text": "<i>Huff, wheeze...</i> I'm dying! \nI... I think I just \nsweat my body weight!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "They may be free to imitate C.B., but it'll \nbe a \nlong time before they get anywhere \nclose to her \nlevel.",
       "choice_data_list": []
     },
     {
       "name": "Gold City",
-      "text": "\"Well, I guess so, but... Shouldn't that \nbe the very first thing you try to copy in \nthe first place?\"",
+      "text": "I mean, true, but isn't that like the one \nthing they \n<i>should</i> imitate?",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "And then—during training a few days later.",
+      "name": "Monologue",
+      "text": "A few days later during training...",
       "choice_data_list": []
     },
     {
-      "name": "C.B. Alliance",
-      "text": "*gasp*, *wheeze*... *pant*...!",
+      "name": "C.B. Coalition",
+      "text": "<i>Huff, puff...</i>",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Although several students tried to emulate \nMr. C.B. and run after her... one by one, \nthey dropped out.",
+      "name": "Monologue",
+      "text": "A squad of C.B. fangirls tries to keep up \nwith their \nidol on the track, only to drop \nout one by one.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "――Alright, time to start picking up the \npace!",
+      "text": "Time to up the pace!",
       "choice_data_list": []
     },
     {
-      "name": "Free-spirited Umamusume",
-      "text": "T-They really are amazing... I guess just \ncopying the surface is totally \npointless...!",
+      "name": "Free-Spirited Student",
+      "text": "Sh-she's too fast... I guess copying the \nsurface-level stuff doesn't get you \nanywhere...",
       "choice_data_list": []
     },
     {
-      "name": "Carefree Umamusume",
-      "text": "Still... CB-senpai really is so cool, \nafter all...!",
+      "name": "Freedom-Loving Student",
+      "text": "Yeah... but she's so cool!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "From that day on, although the copycat \nantics died down, Mr. C.B.'s fanbase only \nseemed to grow larger and larger.",
+      "name": "Monologue",
+      "text": "While the imitations slowly start to peter \nout, \nC.B.'s fanbase only grows.",
       "choice_data_list": []
     }
   ]

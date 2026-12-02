@@ -3,17 +3,17 @@
   "text_block_list": [
     {
       "name": "Mr. C.B.",
-      "text": "\"You don't need to worry that much. Sure, \nwe can't be overly optimistic, but it's \nnot like she won't be able to run \nanymore.\"",
+      "text": "It's not that bad. I mean, it's not <i>great,</i>\nbut I can \nstill run.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "No one can take this world from me. No \nmatter who it is, or what it is.",
+      "text": "You can't take my world from me. \nDoesn't matter \nwho you are, or what \nyour reason is.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Shall we go prove that right now?",
+      "text": "How about we go prove that right now?",
       "choice_data_list": [
         "...I think that's impossible.",
         "I bet you could do it, though...",
@@ -22,7 +22,7 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Shall we go prove that right now?",
+      "text": "How about we go prove that right now?",
       "choice_data_list": [
         "...I think it's impossible.",
         "It sounds like you could do it, but...",
@@ -31,11 +31,11 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "...You're certainly very blunt, aren't \nyou?"
+      "text": "...Didn't think you'd be so against it."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Still, you aren't me. Only I can truly \nunderstand myself.",
+      "text": "But you're not me. Only I know what I'm \nfeeling.",
       "choice_data_list": [
         "Still, there's a side of you that only I \ncan see.",
         "Still, there's a side of you only I get to \nsee."
@@ -43,11 +43,11 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "That is—"
+      "text": "What do you—"
     },
     {
       "name": "Mr. C.B.",
-      "text": "—Ghk!",
+      "text": "Agh!",
       "choice_data_list": [
         "I can't right now, Mr. C.B.",
         "I can't right now, Mr. C.B."
@@ -55,73 +55,73 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "\"...Haha, looks like it. I suppose the \nproof will have to wait.\""
+      "text": "...Haha, guess you're right. Proving \nanything will \nhave to wait."
     },
     {
-      "name": "Narrator",
-      "text": "And so, Mr. C.B. took some time off to \nrest until her injury healed.",
+      "name": "Monologue",
+      "text": "And so, C.B. rests until her injury heals.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "I make sure to tell Mr. C.B. at least this \nmuch: \"If anything happens, stop \nimmediately.\"",
-      "choice_data_list": []
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Thank you, Trainer. Well, shall we go?",
+      "name": "Monologue",
+      "text": "I add on that I'm going to step in as soon \nas \nsomething seems off.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "(—I can't run.)",
+      "text": "Thanks, Trainer. Okay, let's go.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "(My body is heavy, it hurts. I can't step \nforward, I can't dig in...)",
+      "text": "(...I can't run.)",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "—Was the turf always this far away?",
+      "text": "(My body feels heavy. It hurts. My legs \nwon't \nlisten.)",
+      "choice_data_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "The turf has never felt so far away...",
       "choice_data_list": [
         "Mr. C.B...!!!"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "I rushed over to her as she stood \nparalyzed with shock. Though she \nimmediately took time off to rest... it \nwould take a long time before she could \nreturn."
+      "name": "Monologue",
+      "text": "I run over to her as she stands still in a \ndaze. She \nstarts resting right away, but it \ntakes a while for \nher to recover."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Alright, time to grab some grub. What \nshould I eat?",
+      "text": "First order of business: filling my \nstomach. What \nto eat...",
       "choice_data_list": [
         "Um, CB... what about proof?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "? We're in the middle of getting ready \nright now, aren't we? Come help me pick \none out."
+      "text": "What do you think I'm getting ready to \ndo? Now \nhelp me pick."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Dishes packed with the vital nutrients \nneeded to recover from an injury, you see.",
+      "text": "I need food with all the right nutrients to \nhelp my \ninjury heal.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Now, let's heal this injury right up. And \nthen we'll prove it.",
+      "text": "C'mon, I need to get better fast. Then \ncomes the \nproof.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "I'm not the type to let an injury like \nthis stop me... right?",
+      "text": "Proof that a little injury can't stop me.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "And so, Mr. C.B. returned from her injury \nat an unprecedented speed, proving her \nconvictions to the world!",
+      "name": "Monologue",
+      "text": "Her injury heals at a pace that defies all \ncommon \nsense, and she successfully \nproves her creed!",
       "choice_data_list": []
     }
   ]

@@ -2,23 +2,24 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "text": "Summer Training Camp had begun. \nNormally, it was time to focus purely on training, but—"
+      "name": "Monologue",
+      "text": "We're at summer camp, normally the \nperfect time to focus on training. \nBut..."
     },
     {
       "name": "Shinko Windy",
-      "text": "Haah, haah! How's Windy-chan's running?! \nEvery single pair of eyes on this beach should be on me—"
+      "text": "<i>Pant, pant...</i> So, howdja like Windy's \nrunning? All eyes on the beach \nare..."
     },
     {
-      "name": "Horsegirl A",
-      "text": "Biko-chan, you're on fire! \nAlright, I'm not gonna lose either!"
+      "name": "Student A",
+      "text": "Biko's so fired up! Okay, I gotta kick my \nbutt into high gear too!"
     },
     {
-      "name": "Horsegirl B",
-      "text": "Let's do our best! Just like those three... \nI'm definitely going to master the dirt track!"
+      "name": "Student B",
+      "text": "Let's do this! I'm gonna be just like those \nthree. No one is gonna beat \nme on dirt!"
     },
     {
       "name": "Shinko Windy",
-      "text": "They're not looking at all! \nUuuuugh... if that's how it's gonna be~!",
+      "text": "Not on me! Guhhh... This leaves me with no \nchoice!",
       "choice_data_list": [
         "No pranks!",
         "No pranks!"
@@ -26,143 +27,151 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "So annoying! \nSo frustrating--! Summer Training Camp is stuuupid!"
+      "text": "Graahhh! Now I'm angry! Screw you, \nsummer camp!"
     },
     {
-      "text": "The lack of attention was draining her motivation, along with \nthe focus required for practice... This summer was shaping up to be tough."
+      "name": "Monologue",
+      "text": "The lack of attention is tanking her \nmotivation and focus. We're in for \na rough \nsummer."
     },
     {
-      "text": "Or so I thought, until—"
-    },
-    {
-      "name": "Shinko Windy",
-      "text": "Huh? The summer festival got cancelled?!"
-    },
-    {
-      "name": "Horsegirl A",
-      "text": "Yeah... Apparently it overlaps with the big \nsummer festival in the neighboring town."
-    },
-    {
-      "name": "Horsegirl A",
-      "text": "If they held it at the same time, everyone would \njust flock over there anyway, so they decided \nto call it off this year..."
-    },
-    {
-      "name": "Horsegirl B",
-      "text": "Going to the next town would make curfew tricky too... \nHaaah~ Guess no summer festival for us this year."
+      "name": "Monologue",
+      "text": "Or so I thought..."
     },
     {
       "name": "Shinko Windy",
-      "text": "............Hmmmmm."
+      "text": "Huh? The summer festival's canceled?"
     },
     {
-      "text": "I had planned on taking Shinko Windy to the festival \nas a reward for her hard work... but it couldn't be helped.",
+      "name": "Student A",
+      "text": "Yeah... Apparently it like clashed with the \nfestival in the next town \nover or \nsomething."
+    },
+    {
+      "name": "Student A",
+      "text": "They said if they're at the same time, \npeople will just go to the other \nfestival, so \nthey just won't do it this year."
+    },
+    {
+      "name": "Student B",
+      "text": "But we'd probably miss curfew if we tried \nheading out there... <i>Sigh.</i>\nNo summer \nfestival this year, I guess."
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "Hmm..."
+    },
+    {
+      "name": "Monologue",
+      "text": "I was planning on taking Windy to the \nfestival as a post-training treat, \nbut oh \nwell...",
       "choice_data_list": [
         "Wait, Windy?"
       ]
     },
     {
-      "text": "Even after night fell, Shinko \nWindy hadn't returned to the lodge."
+      "name": "Monologue",
+      "text": "I wait around until after sundown, but \nWindy still hasn't returned to \nthe dorms."
     },
     {
-      "text": "I searched for her along an unlit pathway. \nAnd then—"
+      "name": "Monologue",
+      "text": "Determined to find her, I venture out \nalong the narrow, unlit roads. \nBut just \nthen..."
     },
     {
       "name": "???",
-      "text": "Kyaaa?!",
+      "text": "AHHH!",
       "choice_data_list": [
         "Was that……a scream?"
       ]
     },
     {
       "name": "???",
-      "text": "Gyaaaa! H-Have mercy-!"
+      "text": "GYAHH! P-please, have mercy!"
     },
     {
-      "text": "Screams echoed from the other side of the grove. \nDid something happen? She didn't get caught up in trouble, did she?"
+      "name": "Monologue",
+      "text": "I hear scream after scream coming from the \nwoods. What's going on? \nWhat if \nsomething's happened to Windy?"
     },
     {
-      "name": "Village Chief",
-      "text": "Whoooooa~~~~! This is thrilling! \nMy mind is completely blown!",
+      "name": "Village Leader",
+      "text": "Ohoho! Now that has a kick to it! I can feel \nit tickling my brain!",
       "choice_data_list": [
         "……Huh?"
       ]
     },
     {
       "name": "Shinko Windy",
-      "text": "Wah-ha-ha-ha! \nCome on, step right up! There's plenty more fun where that came from!"
+      "text": "Wahahaha! Go on, go on—gimme more! \nAnd let's get some fun goin' \non over there \ntoo!"
     },
     {
-      "text": "Following the lively commotion, I came upon rows of lantern lights \nand handmade banners—it was an impromptu little festival."
-    },
-    {
-      "name": "Shinko Windy",
-      "text": "Hm? Ah, Trainer! \nHow do ya like Windy-chan's festival? Packed and buzzing, isn't it?!"
+      "name": "Monologue",
+      "text": "Following the lively noises, I find a \nclearing lined with rows of lanterns \nand \nhandmade banners—a small festival."
     },
     {
       "name": "Shinko Windy",
-      "text": "Wasabi-stuffed Takoyaki! A raffle where every ticket wins the exact \nsame prize! And our main stage event: a Mystery Box Tournament!"
+      "text": "Hm? Oh, Trainer! So, whaddya think of \nWindy's festival? Looks like a \nsuper fun \ntime, doesn't it?"
     },
     {
       "name": "Shinko Windy",
-      "text": "With Windy-chan's prank power on our side, \nthere's no way our festival's losing~!",
+      "text": "Some of the takoyaki are laced with \nmustard! All raffle draws are \ngrand prizes! \nAnd on stage, you can try yer hand at the \nmystery box \nchallenge!"
+    },
+    {
+      "name": "Shinko Windy",
+      "text": "With a dash of Windy mischief, we can \nblow the neighboring town's \nfestival out of \nthe water!",
       "choice_data_list": [
         "Then, those screams――"
       ]
     },
     {
       "name": "Villager A",
-      "text": "Gyaaaaaa--! \nAhhh, I hit the wasabi takoyaki jackpot!"
+      "text": "GYAHHH! Aghh, I got one of the mustard \ntakoyaki."
     },
     {
       "name": "Villager B",
-      "text": "Eeeeeek?! \nWhat's inside this box?! It's all slimy and ice-cold~!"
+      "text": "Eeek! Wh-what the heck is in this box?! It's \nall slimy and cold!"
     },
     {
       "name": "Shinko Windy",
-      "text": "C'mon, c'mon, take a guess~♪ \nWindy-chan's special prank props are waiting inside~!"
+      "text": "C'mon now, do your best and make a \nguess. ♪ Ya don't want to miss \nout on \nWindy's special prank goods!"
     },
     {
       "name": "Villager C",
-      "text": "I've never seen a festival like this! It's so wildly creative!"
+      "text": "I've never been to a festival like this! \nThere's so much variety!"
     },
     {
       "name": "Villager D",
-      "text": "Right?! At this rate, we won't even have to worry about competing \nwith the next town! It's a completely unique experience!"
+      "text": "I know, right? Hey, don't you agree this \nwouldn't overlap with the \nother festival at \nall? It's nothing like what we had before!"
     },
     {
-      "name": "Village Chief",
-      "text": "With the brilliant ideas this Tracen Academy student gave us, \nwe'd be fools not to put on the show! Right, everyone?!"
+      "name": "Village Leader",
+      "text": "If it's a student of Tracen Academy giving \nus all these ideas, we've \ngot to put them \ninto practice, don't we, folks?"
     },
     {
       "name": "Villagers",
-      "text": "Yeaaaaah!"
+      "text": "Woo!"
     },
     {
-      "text": "Word quickly spread back to the training camp, \nand Uma Musume began arriving in droves."
+      "name": "Monologue",
+      "text": "Word of the event reaches camp in no \ntime, and students start \nstreaming over."
     },
     {
-      "name": "Horsegirl A",
-      "text": "Thanks, Windy-chan! \nThis is so much fun!"
+      "name": "Student A",
+      "text": "Thanks, Windy! This has been nonstop \nexcitement!"
     },
     {
-      "name": "Horsegirl B",
-      "text": "Wasabi takoyaki... \nThat was Windy-chan's idea? Incredible!"
+      "name": "Student B",
+      "text": "So, the mustard takoyaki—was that your \nidea?! It's amazing!"
     },
     {
       "name": "Villager A",
-      "text": "We never could've come up with these ideas on our own. \nWe'll definitely look forward to next year too, thank you!"
+      "text": "We never would've thought of anything \nlike this. We'll use some of \nthese ideas \nnext year too. Thanks!"
     },
     {
       "name": "Shinko Windy",
-      "text": "...Ni-shi-shi♪"
+      "text": "Neeheehee. ♪"
     },
     {
       "name": "Shinko Windy",
-      "text": "Phew, it's finally all done~!"
+      "text": "Phew... Mission accomplished!"
     },
     {
       "name": "Shinko Windy",
-      "text": "Cleaning up is such a drag though...",
+      "text": "Cleanin' up was a pain, though...",
       "choice_data_list": [
         "But, it was well received!",
         "But, it was well received!"
@@ -170,34 +179,34 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "Well, duh! When it comes to pranks, \nWindy-chan is a certified genius! You knew that already, right?",
+      "text": "Of course they did! I'm a prankster genius! \nDon't you know?",
       "choice_data_list": [
         "Yeah, I've experienced it myself"
       ]
     },
     {
       "name": "Shinko Windy",
-      "text": "...You said it before, after all. \nThat Windy-chan's creativity is amazing."
+      "text": "...Remember what you told me before? \nThat I'm super-duper creative?"
     },
     {
       "name": "Shinko Windy",
-      "text": "Being the Lord of Darkness, \nof course brilliant ideas keep welling up inside me."
+      "text": "Well, that's 'cause I'm a big bad. Evil \nneeds a steady stream of ideas."
     },
     {
       "name": "Shinko Windy",
-      "text": "Still, y'know... \nIf Windy-chan kept all her genius locked up..."
+      "text": "So, you know... I have all these ideas at my \ncommand..."
     },
     {
       "name": "Shinko Windy",
-      "text": "It'd be... well, yeah! \nAll those wicked ideas would go to waste!"
+      "text": "And... well, the thing is... they're goin' to \nwaste! I've got more ideas \nthan I can use!"
     },
     {
       "name": "Shinko Windy",
-      "text": "So, I decided sharing a few \nlittle pranks wouldn't be the worst thing ever."
+      "text": "So I got to thinkin', maybe it wouldn't be a \nbad idea to share some of \n'em."
     },
     {
       "name": "Shinko Windy",
-      "text": "...In short! Distribute prank ideas to those in need! \nMake everyone rely on Windy-chan and turn them into my loyal minions!",
+      "text": "In other words, I could give pranks to \nthose in need! I'll make \neveryone \ndependent on me, and then they'll all be \nmy lackeys!",
       "choice_data_list": [
         "There will probably be more now, huh",
         "There will probably be more now, huh"
@@ -205,18 +214,19 @@
     },
     {
       "name": "Shinko Windy",
-      "text": "Yeah! Now everyone in the world \nwill crave Windy-chan's pranks!"
+      "text": "Yep! Pretty soon <i>everyone</i> will want a \npiece of my pranks!"
     },
     {
       "name": "Shinko Windy",
-      "text": "Which means I'll be short on hands, so \nI'm officially appointing you as my permanent minion assistant!"
+      "text": "And when that happens, I'll be too busy to \ndeal with them all, so I'll \nappoint you as \nmy eternal assistant!"
     },
     {
       "name": "Shinko Windy",
-      "text": "...Aren't you super thrilled?"
+      "text": "And wouldn't ya like that?"
     },
     {
-      "text": "Her face was brimming with smug anticipation. \nI nodded in agreement without a moment's hesitation."
+      "name": "Monologue",
+      "text": "Seeing the smug look on her face \nbrimming with excitement, I don't \nhave to \nthink twice before giving a hearty nod."
     }
   ]
 }
