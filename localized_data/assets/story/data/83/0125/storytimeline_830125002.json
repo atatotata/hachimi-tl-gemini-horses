@@ -2,23 +2,24 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "text": "While coaching <chrname>, I accidentally twisted my \nleg and ended up at the hospital, but——"
+      "name": "Monologue",
+      "text": "After twisting my ankle during training \nwith \n<chrname>, I find myself \nin the \nhospital for a checkup..."
     },
     {
-      "name": "Orthopedic Doctor",
-      "text": "This is a mild sprain. You should avoid \nunnecessary movement for two or three \ndays, and have your trainee do independent \npractice for now."
+      "name": "Orthopedist",
+      "text": "I'm afraid you have a light sprain. I \nrecommend \nyou pause physical activity \nfor the next two or \nthree days so you \ncan recover. In the meantime, \nyou can \nassign your trainee some independent \ntraining."
     },
     {
       "name": "???",
-      "text": "——Um, are you all right?"
+      "text": "...Um, are you okay?"
     },
     {
       "name": "Sakura Laurel",
-      "text": "Sorry for suddenly interrupting. You \nlooked a bit down, so... if you'd like, \nwould you care to walk back together while \nwe chat?"
+      "text": "Sorry to barge in. I was walking by and \nnoticed \nhow down you looked... If it'll \nhelp, do you want \nto talk about it on \nyour way back? I'm all ears."
     },
     {
       "name": "Sakura Laurel",
-      "text": "I see——you feel anxious because of the \nperiod where you can't train them. That's \ntrue... as a Trainer, that must be a \nreally painful situation.",
+      "text": "I see, so you're worried about your \ntrainee while \nyou recover. Makes sense... \nit's definitely not an \neasy situation for a \ntrainer like yourself to be in.",
       "choice_data_list": [
         "...Maybe I could move around just a little \nbit?"
       ]
@@ -29,14 +30,15 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "Right now, let your body rest properly... \nand during that time, keep your spirit \nmoving forward."
+      "text": "What you need is rest. In the meantime, \njust stay \npositive and start drafting up a \ntraining regimen \nfor when you fully \nrecover."
     },
     {
       "name": "Sakura Laurel",
-      "text": "If you do, your body is sure to catch up \nto your feelings!"
+      "text": "As long as you keep your spirits up, your \nbody \nwill catch up in no time—you have \nmy guarantee!"
     },
     {
-      "text": "I recall hearing that Sakura Laurel had \nweak legs since childhood and had fallen \nbehind her peers, but clawed her way up \nthrough sheer hard work.",
+      "name": "Monologue",
+      "text": "I've heard that Sakura Laurel had weak \nlegs when \nshe was younger. As a result, \nshe started running \nlater than her peers, \nbut was able to work her way \nup to \nTracen Academy through hard work and \ndetermination.",
       "choice_data_list": [
         "Hearing you say it really makes it \nconvincing.",
         "Hearing that from you makes it truly \nconvincing."
@@ -44,56 +46,56 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "Yes, because I learned it firsthand. The \nanxiety of falling behind, the frustration \nof enduring it, and... the fact that with \nhard work, you can always rise back up."
+      "text": "Exactly. I went through something similar \nmyself, \nso I know your feelings all too \nwell—the fear of \nbeing left behind and \nfrustration over your own \nhelplessness. \nBut I also know that hard work can \nbridge the gap."
     },
     {
       "name": "Sakura Laurel",
-      "text": "Even when I felt like coming to a halt... \nsong gave me courage.",
+      "text": "And when my determination wavered, \nmusic gave \nme the courage to go on.",
       "choice_data_list": [
         "A song...?"
       ]
     },
     {
       "name": "Sakura Laurel",
-      "text": "A song of happiness that we used to sing \nin our club. Maybe it will give you some \nenergy too."
+      "text": "Well, more specifically, a song. We used \nto sing it \nat my old running club. It's a \nhappy, uplifting \nsong, and it might just \nwork on you too."
     },
     {
       "name": "Sakura Laurel",
-      "text": "『——The cherry blossoms will surely bloom \nin our future~♪』",
+      "text": "\"I know the cherry blossoms will \nbloom... ♪\"",
       "choice_data_list": [
         "(What a voice... it resonates straight \ninto my heart...)"
       ]
     },
     {
       "name": "???",
-      "text": "Oh, my, my! I thought I recognized that \nsong, and it really was you, Laurel-san!!"
+      "text": "Ohoho! I thought I heard a familiar song, \nand who \ndo I find but Laurel herself?!"
     },
     {
       "name": "Sakura Laurel",
-      "text": "Baku-chan, Chiyo-chan!"
+      "text": "Baku, Chiyo, it's nice to see you two!"
     },
     {
       "name": "Sakura Chiyono O",
-      "text": "Hearing that song takes me right back to \nour club days! Singing together, running \nall around together..."
+      "text": "That song takes me back to our days at \nthe \nrunning club! We used to run around \nand sing \ntogether all the time..."
     },
     {
       "name": "Sakura Bakushin O",
-      "text": "Indeed! Whenever I hum this tune, I can \ndash forward with even more bakushin than \nusual! It is truly a magnificent bakushin \nsong!!"
+      "text": "Indeed! I myself hum this tune whenever \nI need to \nBakushin like I've never \nBakushined before! Nice \nBakushin!"
     },
     {
-      "name": "Both",
-      "text": "『March on to victory~ Full of cheerful \nblooming energy~♪ Aim for victory~ With an \nindomitable spirit~♪』",
+      "name": "In Unison",
+      "text": "\"Onward to victory! Always keep your \nchin up! ♪\nAim for victory! With \ndetermination and fortitude!\n ♪\"",
       "choice_data_list": [
         "...I really do feel like I've received \nenergy from everyone."
       ]
     },
     {
       "name": "Sakura Laurel",
-      "text": "Fufu, I'm glad to hear that. ...Back when \nI had no choice but to watch over \neveryone, those two would always come over \nand sing by my side——"
+      "text": "Hehe, I'm glad to hear it. Back when I \ncould only \nwatch as others ran, these \ntwo would come and \nsing with me."
     },
     {
       "name": "Sakura Laurel",
-      "text": "I truly love singing together with my \nclubmates. Both back then, and now, \nalways.",
+      "text": "I loved singing with everyone in the \nVictory Club. \nAnd I still do.",
       "choice_data_list": [
         "What a great club.",
         "That sounds like a wonderful club.",
@@ -102,7 +104,7 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "I truly love singing together with my \nclubmates. Both back then, and now, \nalways.",
+      "text": "I loved singing with everyone in the \nVictory Club. \nAnd I still do.",
       "choice_data_list": [
         "This is a great club.",
         "This is a great club.",
@@ -111,43 +113,43 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "Yes, it really is. Every day was so \nlively, and we got along so well——"
+      "text": "Yeah, it sure is. We were thick as \nthieves, and got \nup to all kinds of \nhijinks..."
     },
     {
       "name": "Club Members",
-      "text": "On your mark! Get set, go!"
+      "text": "On your marks! Get set, go!"
     },
     {
       "name": "Young Laurel",
-      "text": "......"
+      "text": "..."
     },
     {
       "name": "Young Chiyono O",
-      "text": "Ah, there you are, Laurel-san! I came up \nwith a new motto, won't you listen to it?!"
+      "text": "Ah! There you are, Laurel! I thought up a \nnew \nsaying! Wanna hear it?"
     },
     {
       "name": "Young Bakushin O",
-      "text": "I, too, have come up with a \nbakushin-style——no! A super ultra \nbakushin-level famous quote! Behold!!"
+      "text": "I also came up with a new saying—no, a \nsuper-duper ultra Bakushin saying! Yup!"
     },
     {
       "name": "Young Laurel",
-      "text": "...Fufu, I'm curious about both~. Tell me, \ntell me♪"
+      "text": "...Hehe, you two are as excited as ever. I \nwanna \nhear them both! ♪"
     },
     {
       "name": "Sakura Laurel",
-      "text": "——Because Baku-chan, Chiyo-chan, and the \nothers cheerfully stayed by my side, I \nbarely had time to feel down."
+      "text": "Thanks to Baku and Chiyo always being \nthere for \nme, I never really felt down in \nthe dumps."
     },
     {
       "name": "Sakura Chiyono O",
-      "text": "It's the other way around! Seeing you move \nforward without ever giving up no matter \nwhat, Laurel-san, always gave me \ncourage...!"
+      "text": "That's my line! Watching you push \nthrough your \ntroubles, no matter how \ntough, always inspired \nme to work hard \ntoo!"
     },
     {
       "name": "Sakura Bakushin O",
-      "text": "Dashing forward with positivity and \nfulfilling your wish brilliantly—— \nLaurel-san, you are the pride of the \n'Victory Club'! I hold my head \nexceptionally high with pride as well!!"
+      "text": "Laurel, you Bakushined past every \nobstacle with a \npositive attitude! You're \nthe pride of the Victory \nClub! Of course, \nI'm proud of you as well!"
     },
     {
       "name": "Sakura Laurel",
-      "text": "I wanted to run like everyone else as soon \nas possible. Being able to run alongside \nthem like this now makes me so incredibly \nhappy.",
+      "text": "Back then, I wanted to run like you two \nas fast as \nI could. That's why I feel so \nlucky to be able to \nrun together with \neveryone now.",
       "choice_data_list": [
         "I'm truly glad for you.",
         "I'm so glad that worked out."
@@ -155,30 +157,31 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "Yes. So Tore-san, as long as you keep \nmoving forward without losing heart, the \nresults are bound to follow."
+      "text": "Thank you. So Tore-san, there's no need \nto rush \nthings—as long as you don't lose \nheart and keep \nmoving forward, I'm sure \nthe results will naturally \nfollow."
     },
     {
       "name": "Sakura Laurel",
-      "text": "The cherry blossoms of you and your \ntrainee will surely bloom."
+      "text": "Both you and your trainee will blossom \nbeautifully \none day."
     },
     {
-      "text": "Nodding at Sakura Laurel's words, I headed \non my way back with a positive mindset."
+      "name": "Monologue",
+      "text": "With Sakura Laurel's reassuring words \nfresh in my \nmind, I return to the \nacademy feeling positive and \nrecharged."
     },
     {
       "name": "Sakura Laurel",
-      "text": "Then I'll win lots of races and show you \nplenty of wonderful Winning Lives♪"
+      "text": "I guess I'll have to win plenty of races \nand show \nyou a whole bunch of winning \nconcerts! ♪"
     },
     {
       "name": "Sakura Chiyono O",
-      "text": "Wah, I can't wait! We'll definitely rush \nover to cheer for your races!"
+      "text": "Wow, really? I can't wait! I'll come to \ncheer you \non at every race!"
     },
     {
       "name": "Sakura Bakushin O",
-      "text": "Yes! We will inject Laurel-san with energy \nusing the 'Victory Club' fight song!!"
+      "text": "Count me in! We'll bring the Victory \nClub's cheer \nsong to your races!"
     },
     {
-      "name": "Both",
-      "text": "『Overcome all hardships~ Seize the glory~ \nThat's right, we are Victrooo-y~♪』",
+      "name": "In Unison",
+      "text": "\"Overcome adversity and grasp glory! \nThat's \nright—we are Victory! ♪\"",
       "choice_data_list": [
         "That's a nice song.",
         "What a lovely song."
@@ -186,17 +189,18 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "Yes. It's a deeply memorable, precious \nsong."
+      "text": "Isn't it? It's a song dear to my heart, and \nfull of \nmemories."
     },
     {
       "name": "Sakura Laurel",
-      "text": "Oh, I know! If you'd like, Tore-san, \nwould you like to sing along with us? \nIt'll cheer you up even more, you know?",
+      "text": "That reminds me! Tore-san, want to learn \nhow to \nsing it with me? You know, it \nmight just put a new \nspring in your step!",
       "choice_data_list": [
         "Well, don't mind if I do."
       ]
     },
     {
-      "text": "Humming the song together with Sakura \nLaurel and the others, I returned to the \nacademy with a bright, refreshed feeling."
+      "name": "Monologue",
+      "text": "I hum along with them for a while, \nbefore heading \nback to the academy in \nhigh spirits."
     }
   ]
 }

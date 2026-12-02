@@ -2,28 +2,28 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "Passing by the movie theater inside the \nshopping complex, I ran into Maruzensky.",
+      "name": "Monologue",
+      "text": "As we pass by a movie theater in a mall, \nwe run \ninto Maruzensky.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Hey, Maruzen. Heading to a movie now?",
+      "text": "Hey, Maruzen. Are you seeing a movie?",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "Yes. I'm going to watch a super trendy \nlove story right now♪",
+      "text": "Sure am. I'm here to see the trendiest \nlove story \nat the moment. ♪",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "It's a story about an ordinary boy and a \nhigh-born lady who fall in love and elope \ntogether. You really can't beat the \nclassics, can you?♪",
+      "text": "It's about an average boy and a young \nlady from \na prominent family who fall in \nlove and run away \ntogether. A \ntried-and-true plot. ♪",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Huh... An elopement, is it?",
+      "text": "Ooh, an elopement.",
       "choice_data_list": [
         "Interested?",
         "Are you interested?"
@@ -31,133 +31,133 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "—Yeah. A little bit."
+      "text": "Yeah, a little."
     },
     {
-      "name": "Narrator",
-      "text": "Mr. C.B. showed a surprising amount of \ninterest. So, the three of us decided to \nwatch it together—",
+      "name": "Monologue",
+      "text": "She seems more interested than I \nwould've \nexpected. The three of us end \nup watching the \nmovie together.",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "Mmm~~...♪ That was such a lovely story.",
+      "text": "Mmm, that was so romantic. ♪",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah! It was fun! Maybe I'll recommend it \nto my parents sometime.",
+      "text": "Yeah, I liked it! Maybe I'll recommend it \nto my \nparents.",
       "choice_data_list": [
         "Why not give them a movie gift card?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Oh, nice! Maybe I'll make that my souvenir \nthis time."
+      "text": "Oh, good idea! That'll be my present for \nthis \nouting."
     },
     {
       "name": "Maruzensky",
-      "text": "Fufu... Casting aside all obligations to \nchoose love. It really is the kind of \nsituation one dreams of.",
+      "text": "Hehe... Casting off all restraints and \nchoosing \nlove. Who doesn't dream of a \nsituation like that?",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "...Still, it kinda makes you think. Do you \nthink those two were able to find \nhappiness after that?",
+      "text": "But it really makes you wonder... Do you \nthink \nthey ended up happy?",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "You're happy, aren't you?",
+      "text": "Yeah.",
       "choice_data_list": [
         "Instant answer!?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Because the people closest to me have \nfound happiness, you see."
+      "text": "I mean, I've seen proof firsthand."
     },
     {
       "name": "Mr. C.B.",
-      "text": "—My parents eloped, you see.",
+      "text": "My parents ran away from home to get \nmarried.",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "Ufufu, what a wonderful story♪ And they're \nstill head over heels for each other even \nnow, aren't they?",
+      "text": "Hehe, how romantic. ♪ And they're still \ngoing \nstrong, aren't they?",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "However... not everyone can walk the same \npath, can they?",
+      "text": "But... not all stories can end the same \nway.",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "I'm sure every couple is happy the moment \nthey elope. But—",
+      "text": "I'm sure all couples are happy when they \nelope.",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "Passion always cools down eventually. \nThings like money, or each other's \nflaws... The reality of it all starts \ncreeping in—",
+      "text": "But eventually, passions begin to cool, \nand reality \nstarts to set it. You have to \nthink about money, \nand settling \ndifferences...",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "—Ah! My bad, my bad! We just watched such \na wonderful story, so getting into serious \ntalk is a liiittle uncalled for, huh?",
-      "choice_data_list": []
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Ahaha. But still, I think it's only \nnatural that things take hard work.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Maruzensky",
-      "text": "\"...I wonder if your parents also overcame \na story full of ups and downs together?\"",
+      "text": "Ahh, sorry, I totally ruined the mood! I \ndidn't \nmean to be such a buzzkill.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah. —I actually asked once. When it was \njust me and Mom together.",
+      "text": "Ahaha, you're right, though. It's always \ngoing to \nbe a struggle.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Maruzensky",
+      "text": "So your parents have been through their \nfair \nshare of ups and downs too?",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Hey, Mom. When you eloped with Dad— was \nthere ever a time you felt it was tough?",
+      "text": "Mhm. I actually asked my mom about \nthis once, \nwhen my dad wasn't around.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Hey, Mom? After you ran away with \nDad, were \nthere ever times when it was \nrough?",
       "choice_data_list": []
     },
     {
       "name": "C.B.'s Mother",
-      "text": "Ahaha, of course. My mom and dad went \nthrough continuous hardships, and they \nwere even cut off from their families back \nhome.",
+      "text": "Ahaha, of course. It was a constant \nstruggle, for \nboth of us. I mean, we were \ntotally cut off from \nour families.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "………… Then, have you ever had any regrets?",
+      "text": "...So did you ever regret it?",
       "choice_data_list": []
     },
     {
       "name": "C.B.'s Mother",
-      "text": "\"...I don't think so. Because it was a \npath I freely chose in the truest sense.\"",
+      "text": "...No, I don't think I ever did. I made my \nchoice \nfreely, in the truest sense of the \nword.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "In the truest sense? What do you mean by \nthat?",
+      "text": "The truest sense? What do you mean?",
       "choice_data_list": []
     },
     {
       "name": "C.B.'s Mother",
-      "text": "Bound by nothing, making no compromises. \nShe chose what her heart truly desired \nmost —that is what it means.",
+      "text": "I mean that I made the choice that my \nheart \ndesired most of all, with no \ncompromises, and \nnothing tying me \ndown.",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "—Maybe whether you have regrets or not \njust comes down to whether you can pursue \nthe answer you truly desire to the very \nend.",
+      "text": "I guess whether you end up regretting it \nor not \ndepends on how deeply you \nreally know what you \nwant.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Whether you can stay happy or not, too.",
+      "text": "And whether you end up happy or not \ntoo, \nmaybe.",
       "choice_data_list": [
         "...I see. Are you happy right now?",
         "...I see. Are you happy right now?"
@@ -165,21 +165,21 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ahaha! Of course! How could I not be \nhappy?"
+      "text": "Ahaha, of course I am! As happy as can \nbe."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Choosing to run. Coming to this academy. \nAnd choosing you as my Trainer.",
+      "text": "I chose to run. I chose to come to \nTracen. And I \nchose you as my trainer.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "It's everything I ever wanted. I just \nfollowed my heart and chose without \nhesitation, after all.",
+      "text": "All those choices were what I wanted. I \nfollowed \nmy heart, with no hesitation.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "I've stayed true to real freedom all \nalong. There's no way I have any regrets.",
+      "text": "I've always chosen freedom, in the truest \nsense of \nthe word. Why would I have any \nregrets?",
       "choice_data_list": [
         "I'd love to stay free from now on too.",
         "We should both keep being free from now \non.",
@@ -190,7 +190,7 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "I've stayed true to real freedom all \nalong. There's no way I have any regrets.",
+      "text": "I've always chosen freedom, in the truest \nsense of \nthe word. Why would I have any \nregrets?",
       "choice_data_list": [
         "I'd love to keep on being free.",
         "It'd be nice to keep on being free.",
@@ -201,11 +201,11 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah. But we shouldn't have to worry for a \nwhile."
+      "text": "Yeah, well, I don't think you'll have \nanything to \nworry about for the time \nbeing."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Because my heart yearns to keep running on \nand on.",
+      "text": "Because right now, all my heart wants is \nto keep \nrunning and running.",
       "choice_data_list": [
         "My heart wishes to keep supporting you.",
         "My heart wishes to keep supporting you."
@@ -213,21 +213,21 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ahaha! That'd be awesome, then."
+      "text": "Ahaha! Perfect."
     },
     {
       "name": "Mr. C.B.",
-      "text": "What lies beyond the pursuit of absolute \nfreedom? —Shall the two of us go find out?",
+      "text": "When you take freedom as far as it can \ngo, what \nlies beyond? I guess we'll find \nout together.",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "Hmm. That's a bit tough. Sometimes you \ncan't even figure out your own heart or \nwhat you really want, you know?",
+      "text": "Hmm, it can be hard, though. Sometimes \nI can't \ntell what I really want deep down.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Really? I, for one, feel totally \nclearheaded right now.",
+      "text": "Really? Right now, I know exactly what I \nwant.",
       "choice_data_list": [
         "So, what do you want to do right now?",
         "So, what do you want to do right now?"
@@ -235,31 +235,31 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "You want to chat more and play together \nwith all three of us, right? Is that all \nright?"
+      "text": "I want to chat and hang out more with \nthe three \nof us. Is that what you want \ntoo?"
     },
     {
       "name": "Maruzensky",
-      "text": "Ahaha! Abso-lutely♪ Bring it on!",
+      "text": "Ahaha, no duh! Let's rock and roll!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "\"And so, the three of us enjoyed walking \naround and sharing a meal while talking \nabout our thoughts on the movie.\"",
+      "name": "Monologue",
+      "text": "We walk around and grab a bite to eat \nwhile \ndiscussing the movie.",
       "choice_data_list": []
     },
     {
       "name": "Maruzensky",
-      "text": "Ah! I want to hear that too! Is it okay, \nCB-chan?",
+      "text": "Oh, me too! Can you tell us another \nstory?",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah, of course! I'll give you plenty to \nlisten to.",
+      "text": "Sure, of course! I can tell you lots more.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "A story of those who chose freedom—and \nremained happy no matter what happened.",
+      "text": "This is the story of two lovers who \nchoose \nfreedom and, despite all the \nchallenges, found \nlasting happiness.",
       "choice_data_list": []
     }
   ]

@@ -1,3 +1,8 @@
+## 2026-12-02 -- Global update import
+- Adopted official Global wording for 384 interface strings (mostly story titles and missions) and 383 voice lines (mostly Nice Nature and Matikanefukukitaru's new lines), and renamed "Recollection Bookmark" to Global's "Memory Marker".
+- Refreshed 1,185 story and home scenes with Global's latest English text, while keeping each character's own nickname for you (Tore-san, Tore-pi and friends), our player choices and our name spellings.
+- Kept our wording where Global flattens a character's trainer nickname, plus the calibrated Christmas event tutorial layout and the skill descriptions.
+
 ## 2026-12-01 -- dynamic resizing for tutorial boxes
 - Resized overflowing tutorial guide popups (`cat63`, 267 entries) using per-entry `$(scale NN)` prefixes calibrated to each popup's box dimensions (`52 cols x 4.9 lines` for standard popups, `58 x 6.0` for wide overlays), replacing an earlier `$(afit)` test whose prefab rect extended past the visible card.
 - Unwrapped mid-sentence line breaks on the Christmas Story Event tutorial (`63/61` at 72% with `---` cleaned to `...`, and `63/63` at 88%) so both pages fit clearly above the pagination dots, while keeping the remaining 128 already-fitting entries untouched.
