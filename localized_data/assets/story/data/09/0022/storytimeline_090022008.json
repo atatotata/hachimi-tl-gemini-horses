@@ -1,141 +1,143 @@
 {
-    "no_wrap": true,
-    "text_block_list": [
-        {
-            "name": "Customer A",
-            "text": "…… Excuse me, <i>Master</i>?"
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "……? How can I help you?"
-        },
-        {
-            "name": "Customer A",
-            "text": "Could I ask for your advice? \nUmm… there's someone I want to give chocolate to…"
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "…! Of course. I'm here to listen."
-        },
-        {
-            "name": "Ines Fujin",
-            "text": "Eheh. You're doing great. I can tell you're acting \nmuch more like yourself than the first day."
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "Ahaha, you think? That would be good."
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "Hey, Ines. Do you think I got closer to my ideal?"
-        },
-        {
-            "name": "Ines Fujin",
-            "text": "… Yeah. For sure. You're very much like <i>SweeTea's Master</i>."
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "Ehehe, I see… \nHey, Ines."
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "…… Thanks for watching over me."
-        },
-        {
-            "name": "Ines Fujin",
-            "text": "<i>Ehh</i>…? That's……?"
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "Chocolates, of course. For everything you've done for me."
-        },
-        {
-            "name": "Ines Fujin",
-            "text": "<i>Hwaaah</i>! Thank you!! For real～? \nI'll be sure to enjoy these with my little sisters!"
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "Aaah, well…… umm."
-        },
-        {
-            "name": "Ines Fujin",
-            "text": "Hmm? Change your mind?"
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "…… Sorry. If you don't mind me being frank…"
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "…… I'd like you to have them all. \nFor always being by my side."
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "So just this once… could you keep \nthese chocolates all to yourself?"
-        },
-        {
-            "name": "Ines Fujin",
-            "text": "……! …… Maan, I can't say no to that～"
-        },
-        {
-            "name": "Ines Fujin",
-            "text": "―― I'll savour them on my own then."
-        },
-        {
-            "text": "Apparently there's a special limited-time café \nsomewhere near Tracen Academy."
-        },
-        {
-            "name": "Horsegirl A",
-            "text": "Hey, hey, have you heard of that one café? \nWord has it everyone comes out feeling refreshed!"
-        },
-        {
-            "name": "Young Woman A",
-            "text": "Of course I've heard! It's said— \nThat they serve up that precious courage you need."
-        },
-        {
-            "name": "Young Woman B",
-            "text": "That's right — I've been served my courage there already. \nI'm sure, anyone that goes there……"
-        },
-        {
-            "name": "Biko Pegasus",
-            "text": "Welcome!"
-        },
-        {
-            "name": "Marvelous Sunday",
-            "text": "To our café! Hehen, this way, this way☆"
-        },
-        {
-            "name": "Ines Fujin",
-            "text": "Ohh, welcome! The sun's out and shining today so the \nwindow seats feel great♪ I'll bring you the menu."
-        },
-        {
-            "name": "Hishi Akebono",
-            "text": "Bono♪ We just finished a new parfait, would you like to try it?"
-        },
-        {
-            "text": "Led by the floor staff, I entered a café where I was \nwelcomed by friendly staff and a kind pâtissier.",
-            "choice_data_list": [
-                "(What a nice place…)"
-            ]
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "…… Are you looking for a sweet memory? \nOr do you need a little encouragement?"
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "Ehehee. Please take a chocolate first. \nThey're our pride and joy.",
-            "choice_data_list": [
-                "……! Thank you."
-            ]
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "Please take your time. Until your heart finds \npeace, until your heart finds its strength."
-        },
-        {
-            "name": "Mejiro Ryan",
-            "text": "―― Such is our café."
-        }
-    ]
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Customer A",
+      "text": "Um, excuse me?"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Hm? How can I help you?"
+    },
+    {
+      "name": "Customer A",
+      "text": "Would you... be willing to hear me out? I, \num... Well, I want to give \nchocolates to my \ncrush, and..."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Of course! Please, I'm all ears."
+    },
+    {
+      "name": "Ines Fujin",
+      "text": "Hehe, looking good. You've grown into \nthe role a lot since our first \nday."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Ahaha, you think? I sure hope so..."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Hey, Ines? Do you think I'm getting closer \nto my dream?"
+    },
+    {
+      "name": "Ines Fujin",
+      "text": "...Yeah. Much closer. You're just like the \nowner from <i>Sweemories.</i>"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Hehe, yeah? Hey, Ines?"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Thanks for looking out for me."
+    },
+    {
+      "name": "Ines Fujin",
+      "text": "Hm? What's this?"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Well, it's chocolate. Stuffed full of my \ngratitude."
+    },
+    {
+      "name": "Ines Fujin",
+      "text": "Wow, thank you! Are you sure? I'll share it \nwith my little sisters!"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Oh, err, I thought..."
+    },
+    {
+      "name": "Ines Fujin",
+      "text": "Huh? I can't have them?"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Sorry, I just... Can I be honest here?"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "If possible, I want you to eat them all. \nBecause you're the one who's \nalways been \nby my side supporting me."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "So just for this time... Would you mind \nhogging the chocolates all to \nyourself?"
+    },
+    {
+      "name": "Ines Fujin",
+      "text": "...Well, if you insist."
+    },
+    {
+      "name": "Ines Fujin",
+      "text": "All right. I'll gladly savor them all by \nmyself!"
+    },
+    {
+      "name": "Monologue",
+      "text": "Word is, there's a limited-time cafe going \non near Tracen."
+    },
+    {
+      "name": "Umamusume A",
+      "text": "Hey, you hear about that cafe? The one \npeople are talking about. \nThey say \neveryone who goes walks out with a smile!"
+    },
+    {
+      "name": "Woman A",
+      "text": "Uh, yeah I've heard of it! It's, well... a \nplace you can go when you \nneed a pinch \nof courage."
+    },
+    {
+      "name": "Woman B",
+      "text": "It's true. I know because I experienced it \nfirsthand. And I bet <i>anyone</i>\nwho goes \nthere..."
+    },
+    {
+      "name": "Biko Pegasus",
+      "text": "Welcome!"
+    },
+    {
+      "name": "Marvelous Sunday",
+      "text": "To our cafe! Hehe, right this way. ☆"
+    },
+    {
+      "name": "Ines Fujin",
+      "text": "Ooh, come on in! The sun's nice and bright \ntoday, so I recommend a \ntoasty window \nseat. ♪ I'll get you a menu right away."
+    },
+    {
+      "name": "Hishi Akebono",
+      "text": "Bono! ♪ Once my new parfait's ready, \nwhat do you say to trying a \nbite?"
+    },
+    {
+      "name": "Monologue",
+      "text": "Beckoned into the establishment, I'm \ngreeted by friendly smiles and a \ngentle \npastry chef.",
+      "choice_data_list": [
+        "(What a nice place…)"
+      ]
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Here for a sweet moment of relaxation? Or \nperhaps you're in need of \na dose of \ncourage?"
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Hehe. First of all, have this. Our special \nchocolates.",
+      "choice_data_list": [
+        "……! Thank you."
+      ]
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "Please, make yourself at home. You're \nwelcome to stay until your \nmind is rested, \nand your heart finds its strength."
+    },
+    {
+      "name": "Mejiro Ryan",
+      "text": "That's what this cafe is all about."
+    }
+  ]
 }

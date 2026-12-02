@@ -2,48 +2,48 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Commentary",
-      "text": "Whoa! What an unexpected turn of \nevents...! Unbelievable! Un-be-lievable!",
+      "name": "Caster",
+      "text": "Oh! Now <i>this</i> is an unexpected outcome! \nOh my! \nWho could possibly have \nforeseen this?!",
       "choice_data_list": []
     },
     {
-      "name": "Commentary",
-      "text": "Tokai Teio is defeated! Her dream of the \nTriple Crown ends here—!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Twin Turbo",
-      "text": "*pant, pant, gasp, gasp*...",
+      "name": "Caster",
+      "text": "Tokai Teio has been defeated! The \ncrown has \nslipped out of her hands!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Mmm, I couldn't win... Still...",
+      "text": "<i>Huff, huff... Pant, pant...</i>",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Turbo is totally satisfied! Full throttle \nall the way! *puff out chest*",
+      "text": "Ugh, I lost... but...",
+      "choice_data_list": []
+    },
+    {
+      "name": "Twin Turbo",
+      "text": "I'm happy with how that went! I engaged \nmy \nengines to the max! Hehe!",
       "choice_data_list": []
     },
     {
       "name": "Tokai Teio",
-      "text": "What was with the way things went \ntoday...? It's totally different from what \nI expected...",
+      "text": "What is up with today... This wasn't how \nI thought \nit'd go at all.",
       "choice_data_list": []
     },
     {
       "name": "Tokai Teio",
-      "text": "Still, surely this is what a GⅠ is... This \nis what the Classic Triple Crown means. \nMaybe I was completely misunderstanding \nthings...",
+      "text": "But I guess this is what G1 races and the \nClassic \nTriple Crown are all about, huh? \nI probably just \nhad the wrong idea...",
       "choice_data_list": []
     },
     {
       "name": "Tokai Teio",
-      "text": "All right, starting now!",
+      "text": "Okay! Time to get serious!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Trainer! Trainer, Trainer! Turbo had so \nmuch fun!",
+      "text": "Trainer! Trainer, Trainer! I had fun today.",
       "choice_data_list": [
         "I see. That's great to hear!",
         "Yeah, good for you!"
@@ -51,36 +51,36 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Yeah! But... I didn't win, and I feel like \nI didn't stand out much, did I?",
+      "text": "Yeah! Stiiill... I didn't win, and I didn't \nreally stand \nout much either, huh?",
       "choice_data_list": [
         "That's definitely not true."
       ]
     },
     {
-      "name": "Narrator",
-      "text": "From a trainer's perspective... the impact \nof running in that race was immense."
+      "name": "Monologue",
+      "text": "Speaking as a trainer, her appearance \ntoday held \nextraordinary significance."
     },
     {
-      "name": "Narrator",
-      "text": "Twin Turbo, unpredictable in how she'd \nrun, was without a doubt the eye of the \nstorm. Without her, the outcome would have \nbeen completely different.",
+      "name": "Monologue",
+      "text": "Twin Turbo played a crucial role in \ntoday's \nrace—that of the wild card. If she \nhadn't been \nthere, I'm sure things would \nhave turned out very \ndifferently.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Just one unexpected element can \ndrastically change the outcome. That's \nracing.",
+      "name": "Monologue",
+      "text": "Throwing a single unknown quantity into \na race \nwill drastically affect its outcome. \nThat's how \nraces work.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Trainer! Turbo's gonna try even harder \nnext time!",
+      "text": "Trainer! I'm gonna work even harder next \ntime!",
       "choice_data_list": [
         "Yeah! Let's make sure to train properly.",
         "Yeah! Let's train properly!"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "Whenever Twin Turbo enters a race from now \non, it will undoubtedly turn into an \nunpredictable wonderland."
+      "name": "Monologue",
+      "text": "If Twin Turbo competes here again, \nshe'll \ntransform any race she enters into \na realm of \nunknowable possibilities."
     }
   ]
 }
