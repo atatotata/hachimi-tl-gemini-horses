@@ -12,7 +12,7 @@ and `tools/chara_fetch/batch_career50_pipeline.py` (they read `jp`, `en`,
 | `canonical_voice.py` | Policy: shipped name fixes, trainer-address rules, tag denylist, hand-written voice notes with Global evidence. |
 | `mine_voice.py` | Mines JP `character_system_text` + EN (Global first, ours second) into `voice_evidence.json`: pronouns, third-person self-reference, dialect-marker counts vs cast average, trainer-address lines with provenance, sample pairs. |
 | `rebuild_voice_bible.py` | Merge-mode base build from JP `master.mdb` (cat 6 name, 144 trait, 182 reading) + our `text_data_dict` (Global cat6 wins). Preserves every enrichment field. Applies canonical name fixes, turns literal `\n` into real newlines, adds evidence tags. |
-| `enrich_voice_bible.py` | LLM pass over OmniRoute (`antigravity/gemini-3.8-flash-tiered`, effort low, 16 entries/request). Prompt contains the mined evidence, so archetypes are grounded in dialogue instead of the character's name. Resume-safe (`voice_v`), `--force`, `--limit=N`. |
+| `enrich_voice_bible.py` | LLM pass over OmniRoute (`antigravity/gemini-4-hydrogen-low`, effort low, 16 entries/request). Prompt contains the mined evidence, so archetypes are grounded in dialogue instead of the character's name. Resume-safe (`voice_v`), `--force`, `--limit=N`. |
 | `uma_voice_bible.json` | The bible: 174 entries keyed by character id. |
 
 ## Run order

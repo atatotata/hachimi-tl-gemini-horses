@@ -1,7 +1,7 @@
 """
 translate_newstories.py - Translate new-story batch (game update 2026-09-10).
 116 storytimeline files (new horse 1149, event 41149, career 82/83, misc).
-Uses OmniRoute antigravity/gemini-3.8-flash-tiered (low effort) with fallback.
+Uses OmniRoute antigravity/gemini-4-hydrogen-low (low effort) with fallback.
 Pre-resolves speaker names from voice bible (1149 Phalaenopsis included).
 """
 import json, os, sys, time, re, urllib.request, urllib.error, argparse, logging
@@ -17,8 +17,8 @@ API_URL = "http://127.0.0.1:20128/v1/chat/completions"
 import socket
 socket.setdefaulttimeout(150)
 
-PRIMARY_MODEL = "antigravity/gemini-3.8-flash-tiered"
-FALLBACK_MODEL = "antigravity/gemini-3.8-flash-tiered"
+PRIMARY_MODEL = "antigravity/gemini-4-hydrogen-low"
+FALLBACK_MODEL = "antigravity/gemini-4-hydrogen-low"
 EFFORT = "low"
 
 BATCH_SIZE = 120
