@@ -2,48 +2,48 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "On the way back from shopping for training \nequipment with Hokko Tarumae—",
+      "name": "Monologue",
+      "text": "On the way home, after shopping for \ntraining \nequipment with Hokko \nTarumae...",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Step right up, the New Year's Grand Raffle \nis underway~! The grand prize is an \nall-expenses-paid hot springs trip!",
+      "name": "Raffle Clerk",
+      "text": "Step right up and try your luck with our \nNew \nYear's raffle! This year's grand prize \nis a hot \nspring vacation for two!",
       "choice_data_list": [],
       "color_text_info_list": [
         "Hot Spring Ticket"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "1st prize is the \"Special Carrot Hamburg \nSteak\"! 2nd prize is \"Mountain of \nCarrots\"! 3rd prize is \"Single Carrot\"!",
+      "name": "Raffle Clerk",
+      "text": "First-prize winners get a deluxe carrot \nhamburger \nsteak! Second-prize winners \nget a bushel of \ncarrots! And third-prize \nwinners can take home a \nsingle carrot!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "\"Step right up, step right up, it's the \nfun, fun lottery! Anyone and everyone, \ncome on over!\"",
-      "choice_data_list": []
-    },
-    {
-      "name": "Hokko Tarumae",
-      "text": "Huh~ they're holding a raffle. Reminds me \nof the lotteries back home...",
+      "name": "Raffle Clerk",
+      "text": "Don't let this opportunity pass you by! \nSpin for \nyour chance to win!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I've never really won anything like that. \nThe person running the raffle would always \ncheer me on, saying, 'You'll get it next \ntime!'...",
+      "text": "Ooh, they're holding a raffle. It reminds \nme of \nback home.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Her words reminded me that I had received \na lottery ticket from my shopping earlier.",
+      "name": "Hokko Tarumae",
+      "text": "I've hardly won any before, but the \nperson \nrunning it would always say \nsomething like,\n\"You'll definitely win \nnext time!\"",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "Come to think of it, we did get a raffle \nticket \nwhile we were shopping.",
       "choice_data_list": [
         "Wanna try the raffle?"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I see. You got a ticket earlier, right? I \nhope you win something!",
+      "text": "Oh yeah, we got a ticket from that store. \nI really \nhope we win!",
       "choice_data_list": [
         "...Tarumae, want to give it a spin?"
       ]
@@ -57,7 +57,7 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "What kind of logic is that...?",
+      "text": "What kind of logic is that?",
       "choice_data_list": [
         "Now is the time to settle years of grudges!",
         "Now's the time to settle years of grudges!"
@@ -65,7 +65,7 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "D-Don't make it sound so bad! It's not \nlike I hold a grudge just because I kept \nlosing!"
+      "text": "H-hey, don't say it like that! You're \nmaking me \nsound like I'm desperate for \na win!"
     },
     {
       "name": "Hokko Tarumae",
@@ -81,31 +81,31 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "If we're gonna do this, let's aim for the \njackpot!"
+      "text": "Since we're doing this, let's aim for \nsomething \ngood!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "—Excuse me! May I draw a raffle ticket?",
+      "text": "Excuse me! One try, please!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Together with Hokko Tarumae, I eagerly \ncranked the raffle wheel!",
+      "name": "Monologue",
+      "text": "Hokko Tarumae and I give the raffle \nmachine a \nvigorous spin!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "And the result was—",
+      "name": "Monologue",
+      "text": "A small plastic ball drops from the \ntumbler's \nopening...",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Incredible! Congraaaatulations!! The Grand \nPrize, 'Hot Springs Trip Ticket', has been \nwon~~~~!!",
+      "name": "Raffle Clerk",
+      "text": "Holy mackerel! We've got ourselves a \ngrand-prize \nwinner! Come and get the \ncoupon for your hot \nspring vacation! \nCongratulations!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -113,7 +113,7 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "..................Eh?",
+      "text": "...Huh?",
       "choice_data_list": [
         "You did it!!",
         "We did it!!"
@@ -121,7 +121,7 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Y-You really can win these things, huh. \nI'm just a little surprised—",
+      "text": "I-I can't believe it. I was half-convinced \nthat \nnobody ever wins the grand prize...",
       "choice_data_list": [
         "Feel free to use it anytime, okay?"
       ]
@@ -135,22 +135,22 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...Did you already forget our conversation \nfrom earlier? We spun and won this \ntogether, so there's no way I could use it \nall by myself."
+      "text": "How short is your memory? We won it \ntogether, \nso there's no way I should be \nhogging the prize."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"So wouldn't it make the most sense for us \nto use this ticket?\"",
+      "text": "It stands to reason that we should both \nuse it, \nright?",
       "choice_data_list": [
         "Y-Yes."
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Good grief—"
+      "text": "Geez, you're a handful."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Still, in practice, the timing is really \ntricky to get right... Hmm...—",
+      "text": "But finding the right time to go will be \ntricky... Hmm...",
       "choice_data_list": []
     },
     {
@@ -162,27 +162,27 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...It's a crucial time right now, so I \ndidn't think it'd be appropriate to just \ngo off and enjoy a trip."
+      "text": "This is a critical period in my career. I \ndon't think \nI'd be able to really enjoy it \nif we went now."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "So, I'm not sure when it'll be, but once \nthings settle down a bit, let's discuss \nthe timing again.",
+      "text": "Once things start to settle down a \nbit—whenever \nthat happens—let's work \nout a time.",
       "choice_data_list": [
         "Got it!"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Fufu. I'd love to use it for something \nlike an 'Extra-Large Great Job Party'."
+      "text": "Hehe, it can be like a super deluxe wrap \nparty."
     },
     {
-      "name": "Shopping District Local",
-      "text": "Congratulations, you won 1st prize~! The \nprize is a \"Special Carrot Hamburg Steak\"!",
+      "name": "Raffle Clerk",
+      "text": "Looks like we have another first-prize \nwinner! \nCongratulations! You get one \ndeluxe carrot \nhamburger steak!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -190,7 +190,7 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Huh, no way!? Alright!!",
+      "text": "Eh?! No way! We did it!",
       "choice_data_list": [
         "That's a jackpot, huh!",
         "That's a jackpot, isn't it!"
@@ -198,18 +198,18 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Fufu, what a huge portion...! And it looks \nso delicious, too!",
+      "text": "Hehe, it's quite a whopper! And it sure \nlooks \nscrumptious too!",
       "choice_data_list": [
         "Can't wait to dig in!"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"...Just so you know, Tore-san, you're \neating this with me, okay?\""
+      "text": "...Don't go getting the wrong idea now. \nWe're \neating this thing together, Tore-san."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Because this is something the two of us \nspun the wheel together and won, after \nall.",
+      "text": "We won it together, after all.",
       "choice_data_list": [
         "Are you sure?",
         "Are you sure?"
@@ -217,26 +217,26 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Well of course! Honestly now—"
+      "text": "Of course I am! Geez!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"...Right! Let's hurry back and eat! \nSomehow, I've suddenly gotten super \nhungry!\"",
+      "text": "Now, let's hurry up and head back so we \ncan eat! \nAll this yapping has gotten me \nhungry!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Afterward, the two of us enjoyed the \nspoils of victory, turning them into \nenergy for tomorrow...!",
+      "name": "Monologue",
+      "text": "After we enjoy our prize together, I feel \nenergized and ready to take on \ntomorrow!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Second prize~!! The prize is a \"Mountain \nof Carrots\"!",
+      "name": "Raffle Clerk",
+      "text": "We got a second-prize winner! It's your \nlucky day! \nYou're going home with a \nbushel of carrots!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -244,41 +244,41 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I did it...!",
+      "text": "Nice!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "“—This is way more than I expected...! \nFinishing all this might be a bit tough \nfor just us—”",
+      "text": "Wow, a bushel's even bigger than I \nthought! It \nmight be a little tough for us \nto eat all these.",
       "choice_data_list": [
         "Then want me to share some with you?"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...! That's the one!"
+      "text": "...! \nGreat idea!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"I'll try contacting Rickey right away! \nAnd Acute-san and Falco-san too—\"",
+      "text": "I'll message Rickey right away! Oh, and \nwe should \ninvite Acute and Falco too!",
       "choice_data_list": [],
       "color_text_info_list": [
         "Rickey"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "Afterward, we threw a spontaneous carrot \nparty and happily polished it all off \ntogether with Hokko Tarumae and her \nfriends...!",
+      "name": "Monologue",
+      "text": "And so, we throw an impromptu carrot \nparty and \nshare our prize with Hokko \nTarumae's friends!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "3rd prize~! The prize is \"one carrot\"!",
+      "name": "Raffle Clerk",
+      "text": "Would you lookie here! You've won the \nthird \nprize! Here's your carrot!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -286,12 +286,12 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Fufu, that's correct!",
+      "text": "Hehe, we won!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "—Winning is great and all, but... it's \nhard to figure out what to do with just \none carrot.",
+      "text": "We won... I'm happy and all, but what \nare we \ngonna do with a single carrot?",
       "choice_data_list": [
         "Why don't you eat it, Tarumae?",
         "Why don't you eat it, Tarumae?"
@@ -299,31 +299,31 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "No way! We won this prize from the raffle \nwe drew together, so there's no way I can \nuse it all by myself!"
+      "text": "Not happening! We won this prize \ntogether, so \nthere's no way I'm taking \nthe prize for myself!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...Hmm. Maybe I should just cook something \nwith it to use it up.",
+      "text": "...Hmm. What if we made something out \nof it?",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"I just feel like it makes the most sense \nfor us to eat it together—\"",
+      "text": "Then we could eat it together. I think \nthat makes \nthe most sense.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Afterward, Hokko Tarumae and I shared some \nvegetable soup she had made, warming both \nbody and soul—",
+      "name": "Monologue",
+      "text": "Later, Hokko Tarumae makes some \nvegetable \nsoup that warms my body and \nsoul.",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Too bad, you lost! Your consolation prize \nis a pack of tissues~",
+      "name": "Raffle Clerk",
+      "text": "Ohhh, tough luck! Looks like you pulled \na blank \none! Take this pack of tissues as \na consolation \nprize.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -331,38 +331,38 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Ugh... I missed...!",
+      "text": "Ngh... Another letdown!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Even though I knew the odds of losing were \nobviously much higher, it's still a little \ndisappointing...",
+      "text": "I know the chances of winning a prize \nare low, but \nthat doesn't make it any \nless disappointing...",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"...That being said, these are tissues we \nwon together in the lottery. Shall we \nleave them in the Trainer's Room for \nshared use?\"",
+      "text": "Still, we got these tissues together. Let's \nput them \nin your office so we can both \nuse them.",
       "choice_data_list": [
         "S-So dutiful..."
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "—Good morning."
+      "text": "Good morn—"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Ah...――",
+      "text": "Ah.",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...Mmh.",
+      "text": "...Yeesh.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "For a while after that, every time Hokko \nTarumae saw the tissue box in the \ntrainer's room, she would remember losing \nand feel disappointed all over again—",
+      "name": "Monologue",
+      "text": "For some time, it seems like Hokko \nTarumae is \nreliving the disappointment \nof the raffle each \ntime she catches sight \nof the tissues.",
       "choice_data_list": []
     }
   ]

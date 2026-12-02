@@ -2,85 +2,85 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Customer A",
-      "text": "Hey! I ordered the chashu ramen, didn't \nI?! No matter how you look at it, there \nain't nearly enough chashu here!",
+      "name": "Customer",
+      "text": "Hey! I ordered my ramen with the extra \npork \nslices! You can't possibly call this \nextra pork, can \nyou?",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "At lunchtime—while waiting for the ramen I \nordered, I ran into a difficult \ncustomer...",
+      "name": "Monologue",
+      "text": "Waiting for my order at the local ramen \njoint one \nafternoon, I encounter a \ncustomer complaining \nloudly about his \nmeal.",
       "choice_data_list": []
     },
     {
-      "name": "Clerk A",
-      "text": "I-I am terribly sorry! I will bring it \nright over!",
+      "name": "Shop Staff",
+      "text": "Oh, I'm so sorry about that! I'll go \nprepare some \nextra pork right away!",
       "choice_data_list": []
     },
     {
-      "name": "Customer A",
-      "text": "Before that, get on your knees and grovel! \nGrovel! That's basic manners, ain't it?!",
+      "name": "Customer",
+      "text": "Before you do that, why don't you give \nme the \nmost sincere apology you can \nmuster? That's just \ngood customer \nservice, right?",
       "choice_data_list": [
         "(You don't have to demand that much...)"
       ]
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Come on, man, drop the prostration thing. \nThe clerk already apologized, didn't they?"
+      "text": "Hey man, do you want him to get on his \nhands \nand knees or something? He \nalready apologized \nto you."
     },
     {
-      "name": "Customer A",
-      "text": "Huh?! I'm just tryin' to teach you a \nlesson in courtesy! That's basic \nhospitality manners for ya!",
+      "name": "Customer",
+      "text": "What was that? I'm just teaching him the \nbasics of \nproper customer interaction \nhere!",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Making someone get on their knees and bow \nbefore everyone is far more disrespectful, \ndon't you think?",
+      "text": "Don't you think the scene you're causing \nis much \nmore improper?",
       "choice_data_list": []
     },
     {
-      "name": "Customer A",
-      "text": "I'm the customer, so I decide that! \nWhatever I say goes, that's proper \nmanners!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Katsuragi Ace",
-      "text": "Then go ahead and explain proper etiquette \nto me! Come on!",
+      "name": "Customer",
+      "text": "Well I'm the customer, and the customer \nis always \nright!",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Haaah--!!",
+      "text": "Maybe you wanna fill me in on these \nbasics too, \nthen? Lemme hear all about \nit!",
       "choice_data_list": []
     },
     {
-      "name": "Customer A",
-      "text": "...Tch, what's with this jerk?! Totally \nkilled the mood... Check, please! I'm out \nof here!",
+      "name": "Katsuragi Ace",
+      "text": "C'mon, lemme hear it!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Customer",
+      "text": "Tch, what's your problem, missy? Give \nme my \ncheck. I'm out of here.",
       "choice_data_list": [
         "Amazing, you chased them off...!"
       ]
     },
     {
       "name": "Katsuragi Ace",
-      "text": "You're an Academy Trainer, huh? What a \ndisaster for our lunch breaks."
+      "text": "Oh, a trainer from the academy? It's a \nshame our \nprecious lunchtime got ruined \nby something so \nlame."
     },
     {
-      "name": "Clerk A",
-      "text": "Um, you've really saved me...! Thank you \nso much!!",
+      "name": "Shop Staff",
+      "text": "Um, thank you so much for that! That \nwas making \nme really uneasy.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "No! Please don't worry about it! I just \ndid it on my own!",
+      "text": "No problem! Just felt like I had to jump \nin.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Everyone else, rest assured and enjoy your \nramen!",
+      "text": "And to all the rest of you patrons of this \nfine \nestablishment—please slurp away in \npeace!",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "I'm so sorry for causing such a commotion!",
+      "text": "Sorry for causing such a ruckus!",
       "choice_data_list": [
         "Thanks to you, we can eat in peace!",
         "You saved me... I froze up and couldn't \nmove."
@@ -88,31 +88,31 @@
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Haha, that's great to hear!"
+      "text": "Haha, glad to hear it!"
     },
     {
       "name": "Katsuragi Ace",
-      "text": "I'm starved too, let's eat! Boss, give me \na large bowl of vegetable ramen!",
+      "text": "I'm starving too, so let's order some \ngrub! One \nlarge veggie ramen, my good \nman!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Afterward, Katsuragi Ace showed off an \nappetite fitting for someone with such a \nbold and hearty spirit!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Katsuragi Ace",
-      "text": "There's no need to force your way in and \nget hurt. When things get like that, just \nleave it to me!",
+      "name": "Monologue",
+      "text": "A fierce battle overcome, Katsuragi Ace \nenjoys a \nwell-deserved feast.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "No matter who the opponent is, I'm ready \nto stand tall and take them on!",
+      "text": "No need to always put yourself in the \nline of fire. \nYou can leave it to me when \nthese things happen!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Behind Katsuragi Ace's smiling face lay an \nunshakable confidence, radiating a \ndependable presence far beyond that of a \nmere student!",
+      "name": "Katsuragi Ace",
+      "text": "No matter who it is, I'll always face \nsomeone \nhead-on!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "Behind Katsuragi Ace's smile lies a steely \nconfidence—one that cannot be found in \nmany \nstudents her contemporary.",
       "choice_data_list": []
     }
   ]

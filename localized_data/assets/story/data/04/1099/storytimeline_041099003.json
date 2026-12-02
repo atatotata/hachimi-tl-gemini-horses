@@ -3,259 +3,264 @@
   "text_block_list": [
     {
       "name": "Hokko Tarumae",
-      "text": "*munch*... *munch*... *sigh*... \nYup, these haskaps really are top-tier...!"
+      "text": "Mm... Mmm! <i>Sigh...</i> These haskaps are \nperfect!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Thanks for sharing! Glad this tasting session \nproved helpful for you."
+      "text": "Thank you so much for sharing your extras! \nAnd I'm super glad that \nlittle taste-test I \ndid left such a lasting impression on you."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "You ordered over the phone, right? The lady running it is an old \nfamily friend. She was so happy when I moved to Tokyo. \nShe even had business cards made for me..."
+      "text": "You've spoken to the farmer over the \nphone, right? I've known her \nsince I was \nlittle. She was so happy for me when I left \nhome for \nTracen, and even made me \nbusiness cards..."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "............",
+      "text": "...",
       "choice_data_list": [
         "……What's troubling you?"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Ah! No, no! Nothing serious at all! Totally fine!"
+      "text": "Oh! No, I'm fine! I just got distracted for a \nsecond, that's all!"
     },
     {
-      "text": "...Looking at the past few days, it seems like a real issue. \nMaybe the reason behind it is――"
+      "name": "Monologue",
+      "text": "...With how stretched thin she's been, \nthere most definitely <i>is</i>\nsomething up. And \nI think I know what."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"I'm the star of Tomakomai!\"",
+      "text": "I've gotta be the star of Tomakomai!",
       "choice_data_list": [
         "……Is it about Tomakomai?"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Huh? How do you know about that――",
+      "text": "Huh? Wha, wh-why would you think that?",
       "choice_data_list": [
         "Because that's the kind of atmosphere you make……"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...No way. I didn't even notice..."
+      "text": "Oh no. I, I had no idea..."
     },
     {
-      "text": "So, whenever you run into trouble, feel free to talk to me, okay?"
-    },
-    {
-      "name": "Hokko Tarumae",
-      "text": "…………"
-    },
-    {
-      "text": "She began to talk in hushed tones, as if she had given up on everything."
+      "name": "Monologue",
+      "text": "I offer to listen if there's anything she \nwants to get off her chest."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"...I've lived in Tomakomai for as long as I can remember. It's a town with the scent of the sea breeze and a vast, open sky.\""
+      "text": "..."
+    },
+    {
+      "name": "Monologue",
+      "text": "She hesitates for a moment, then resigns \nherself and begins talking."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"On my days off, I'd go down to the harbor to watch the big ferry boats come in, ride my bike to the park, play by the lake...\""
+      "text": "I lived in Tomakomai ever since I can \nremember. It's a small town with \na big \nopen sky, where you can always taste the \nocean on the breeze."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"Spending my days like that, I started noticing the town slowly changing, little by little.\""
+      "text": "On the weekends, I'd go to the port to \nwatch the ships coming in. \nAnd I'd ride my \nbicycle out to one of the parks, or to visit \nthe lake..."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"Shuttered storefronts that never opened anymore, dusty show windows... The town was quietly fading away.\""
+      "text": "But the more I visited my favorite places, \nthe more I started to notice \nhow they were \nchanging."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"It shocked me. I knew the word 'depopulation', but... it really hit me: 'Our town is going through it too.'\""
+      "text": "I saw places stop opening their shutters on \nbusiness days. Dust piling \nup on storefront \ndisplays. I saw... the Tomakomai I loved \nquietly \ndying away."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"I was scared that if things went on like this, everything would just disappear...\""
+      "text": "I couldn't believe it. I mean, I'd heard \nabout the declining population, \nbut... well, \nthat was when it dawned on me—it was \nhappening to <i>us.</i>"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"I couldn't just stand by and do nothing, so I started working as a locodol.\""
-    },
-    {
-      "name": "Tomakomai Local",
-      "text": "A locodol, as in a local idol...? Hmm. So, like... a poster girl or something?"
-    },
-    {
-      "name": "Younger Tarumae",
-      "text": "Yes, exactly! I was thinking I could sing and dance to catch people's attention, you know?"
-    },
-    {
-      "name": "Younger Tarumae",
-      "text": "But if I just perform on the street, only the locals will ever see it. I'm worried about where I should be doing this..."
-    },
-    {
-      "name": "Tomakomai Local",
-      "text": "Well then, Tarumae-chan, we've got the perfect place for you. A special stage where only Umamusume can stand!"
-    },
-    {
-      "name": "Younger Tarumae",
-      "text": "Representing Tomakomai, I'm Hokko Tarumae! I'll be singing \"Come on, Tomakomai!\""
+      "text": "If we couldn't get more people in town, \nthe businesses would keep on \nwithering \naway... And that realization—it was \nterrifying."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"I joined a local junior team and began running in races. I did post-race concerts to promote Tomakomai, and the response was pretty good—\""
+      "text": "I had to fight back somehow, so I started \nperforming as a local idol."
+    },
+    {
+      "name": "Tomakomai Resident",
+      "text": "So this \"local idol\" thing is a perform'r that \nbrings tourists to their \nlocal area? Huh. So \nbasic'lly, you'd be our PR mascot?"
+    },
+    {
+      "name": "Young Tarumae",
+      "text": "Exactly! For example, I'll sing and dance to \nhopefully catch people's \nattention and get \nthem interested in us."
+    },
+    {
+      "name": "Young Tarumae",
+      "text": "The only thing is, if I perform on the \nstreets here, no one's going to \nsee it but \nlocals. I've been racking my brains trying \nto think of \nsomewhere more effective."
+    },
+    {
+      "name": "Tomakomai Resident",
+      "text": "I might have the perfect idea, actually. \nThere's a special kind of \nconcert just for \ntalented young Umamusume like you!"
+    },
+    {
+      "name": "Young Tarumae",
+      "text": "I'm Hokko Tarumae from Tomakomai City! \nI'll be singing \"Stop On by \nTomakomai\"!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"Then one day, a racing official from Tokyo approached me.\""
-    },
-    {
-      "name": "Younger Tarumae",
-      "text": "\"...\"If you enroll at Tracen Academy and run in the Twinkle Series, you can promote Tomakomai to way more people than you ever could here\"... huh?\""
-    },
-    {
-      "name": "Younger Tarumae",
-      "text": "\"...Tracen Academy. I hadn't thought about it before... but—\""
+      "text": "I joined a junior runners' club and started \nentering races. And then in \nthe winning \nconcerts, I'd advertise Tomakomai—and it \nwas going \npretty well."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"I thought, 'This is my chance.' The Twinkle Series was our chance to promote Tomakomai nationwide!\""
+      "text": "But then one day, someone who worked in \nthe Tokyo racing scene \nwas visiting, and \nthey came to talk to me."
     },
     {
-      "name": "Younger Tarumae",
-      "text": "\"I have to do my best...! I want everyone out there to know about Tomakomai...!\""
+      "name": "Young Tarumae",
+      "text": "If I go to Tracen Academy and enter the \nTwinkle Series, I'll be able to \nshare \nTomakomai with way more people, huh?"
     },
     {
-      "name": "Hokko Tarumae",
-      "text": "\"From then on, I trained with everything I had and passed the entrance exam for Tracen Academy.\""
-    },
-    {
-      "name": "Hokko Tarumae",
-      "text": "\"I'll do my absolute best! I'm definitely going to make Tomakomai thrive!\""
+      "name": "Young Tarumae",
+      "text": "Tracen Academy... I never considered \ngoing anywhere, but..."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"...Yeah. I really tried so hard...\""
+      "text": "I figured it might be my big chance. If I \njoined the Twinkle Series, I \ncould \npotentially advertise my hometown on a \nnational scale."
+    },
+    {
+      "name": "Young Tarumae",
+      "text": "...I want to try it. I'll share Tomakomai with \nthe whole country!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"Yet the harder I tried, the worse things went, both in my races and as a locodol.\""
+      "text": "I doubled down on my training, and made \nit into the academy."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"...Everyone back in Tomakomai gave me such a warm send-off. They gave me this sash and business cards, putting all their hopes in me...\""
+      "text": "I'll do my very best! I swear, I'll revitalize \nTomakomai!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"If I don't step up, another shop might close, and Tomakomai might shrink even more.\""
+      "text": "...I was all pumped to get out there and \nmake my dreams come true."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"And yet... I haven't accomplished a single thing...!\"",
+      "text": "But in reality, neither my racing or my idol \nactivities are going well."
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "...The folks back home sent me off with the \nwarmest smiles. They \nmade me a sash and \nbusiness cards... and had such high hopes \nfor me."
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "If I don't bring in customers, it's probably \njust a matter of time until \nanother business \ncloses. The Tomakomai I love will just \nkeep getting \nsmaller."
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "And yet... nothing I do is <i>working!</i>",
       "choice_data_list": [
         "…… I think, you are overthinking this."
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...Eh?"
+      "text": "...Huh?"
     },
     {
-      "name": "Haskap Farm Owner",
-      "text": "\"I see... She's working so hard to make her dream come true, isn't she?\""
+      "name": "Haskap Farmer",
+      "text": "\"Is that so? ...Hehe, then she's still plugg'n \naway at her dreams, huh?\""
     },
     {
-      "name": "Haskap Farm Owner",
-      "text": "\"We can't let ourselves lose either! In fact, she inspired us so much that we started running our own social media recently.\""
+      "name": "Haskap Farmer",
+      "text": "\"She's a real insp'ration, that girl. Why, I \neven made an account on \nthe social \nmedias to try my own hand at some PR!\""
     },
     {
-      "text": "Thinking I should show her what they were doing, I searched on social media and found a site with a fresh, lively look."
-    },
-    {
-      "name": "Hokko Tarumae",
-      "text": "............Blog updates, an online store launch, regular local events..."
+      "name": "Monologue",
+      "text": "Maybe seeing the influence she's had will \nease her mind. I pull open\n\"the social \nmedias\" and find the farmer's page."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Wow, so many people...! They're even collaborating with city hall for this event...! To think they were doing all this—...!",
+      "text": "... \nBlog updates, online order info, regular \nevents..."
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "Oh wow, she worked with city hall to hold \na big event. Just look how \nmany people \nwent! I never knew she did stuff like... \nHuh?!",
       "choice_data_list": [
         "?"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "There's a blog post written about me... \"Regarding Hokko Tarumae, Tomakomai's Locodol.\""
+      "text": "There's a blog article about me... \"Thinking \nAbout Hokko Tarumae, \nOur Tomakomai \nIdol.\""
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"I hope she's staying healthy in Tokyo. She was always so eager to revitalize Tomakomai, but I worry she might be carrying too heavy a burden on her shoulders.\""
+      "text": "\"I hope everything's going just peachy \ndown in Tokyo. She's been \nworking herself \nreal hard to liven up Tomakomai, but \nsometimes I \nworry she might be working \nherself TOO hard.\""
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"...\"As long as you're doing well, that's what matters most. Leave the hometown to us!\" That's what I want to tell her the next time she visits.\""
+      "text": "\"At the end of the day, I just hope she's \nhaving fun. Us old folks can \nhandle the \nbusiness side of Tomakomai. I guess I \nshould probably tell \nher that next time I \nsee her.\""
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"To everyone who meets her in Tokyo, please look after her. Please take good care of our pride and joy, Hokko Tarumae.\""
+      "text": "\"If anyone spots Tarumae down in Tokyo, \nwatch over her for me. She's \nour little gem, \nso take real good care of her.\""
     },
     {
       "name": "Hokko Tarumae",
-      "text": "…………"
+      "text": "..."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...I'm such a fool...! I was taking them for granted...! As if Tomakomai could ever be carried by just one person...! "
+      "text": "I've been... so naive! I overestimated \nmyself... There's no way the \npeople back \nhome would make me shoulder \nTomakomai's fate alone."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "The sash, the business cards... all those kind words. They weren't burdening me—they were cheering on my dream the entire time..."
+      "text": "The sash, the business cards... all the \nencouragement... This whole \ntime, they \njust wanted to help me achieve my dreams."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "...Just to help me reach my dream..."
+      "text": "They've done so much, all for me..."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "............Ngh."
+      "text": "...Ah."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Aaaaaaaahhh!",
+      "text": "AAAAAAH!",
       "choice_data_list": [
         "!?"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "What are you doing, Tarumae?! Pull yourself together, Tarumae!"
+      "text": "I've been such an idiot! What on earth am I \ndoing?!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "The people of Tomakomai are so kind! They've been cheering for my dream from the bottom of their hearts!"
+      "text": "The folks back home are so kind! They're \nso caring! And they've been \nsupporting my \ndreams this whole time!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "That's why... that's why! I have to give it my all for Tomakomai! I'll put Tomakomai on the map no matter what!"
+      "text": "So I... I'll work harder! I want to give back \nto them! I'll show the world \nhow wonderful \nTomakomai is!"
     },
     {
       "name": "Hokko Tarumae",
-      "text": "—Tore-san! Will you become my trainer and guide my training?!",
+      "text": "Tore-san! Will you be my trainer, and teach \nme how to run?!",
       "choice_data_list": [
         "What?"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I want to win the next mock race, without fail. I want to win and become someone who can make everyone in Tomakomai truly proud!"
+      "text": "There's another scrimmage soon, and I \n<i>have</i> to win it. I'll win, and \nfinally become \nsomeone that Tomakomai can be proud of."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "So I need to build real strength... I need professional guidance!"
+      "text": "But to do that, I need to brush up my \nskills. I need a professional's \nguidance!"
     },
     {
-      "text": "And with that, I officially signed a contract with Hokko Tarumae."
+      "name": "Monologue",
+      "text": "And with her mind <i>firmly</i> set, Hokko \nTarumae promptly gets my \nsignature on a \ntraining contract."
     }
   ]
 }

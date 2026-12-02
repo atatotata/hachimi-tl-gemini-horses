@@ -2,97 +2,97 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "",
-      "text": "At dusk. While chasing after Twin Turbo as \nshe ran around playing in the downtown \ndistrict...",
+      "name": "Monologue",
+      "text": "The sun is setting, and I'm chasing after \na \nrambunctious Twin Turbo as she darts \nthrough the \nstreets...",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Ah, Trainer! I found something that looks \nsuper fun!",
+      "text": "Hey, Trainer! I found something fun!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Look, right over there!",
+      "text": "Look, look—over there!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Looking ahead... a crowd of people had \ngathered for some reason. Peeking over to \nsee what was going on...",
+      "name": "Monologue",
+      "text": "I turn to see a crowd further down the \nstreet. \nCurious, I move closer...",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Step right up, the New Year's Grand Raffle \nis underway~! The grand prize is an \nall-expenses-paid hot springs trip!",
+      "name": "Raffle Clerk",
+      "text": "Step right up and try your luck with our \nNew \nYear's raffle! This year's grand prize \nis a hot \nspring vacation for two!",
       "choice_data_list": [],
       "color_text_info_list": [
         "Hot Spring Ticket"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "1st prize is the \"Special Carrot Hamburg \nSteak\"! 2nd prize is \"Mountain of \nCarrots\"! 3rd prize is \"Single Carrot\"!",
+      "name": "Raffle Clerk",
+      "text": "First-prize winners get a deluxe carrot \nhamburger \nsteak! Second-prize winners \nget a bushel of \ncarrots! And third-prize \nwinners can take home a \nsingle carrot!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "\"Step right up, step right up, it's the \nfun, fun lottery! You there, little \nUmamusume, wanna draw a ticket?\"",
+      "name": "Raffle Clerk",
+      "text": "Everyone loves a raffle! Isn't that right, \nmy \ndiminutive Umamusume friend? Care \nto give it a \ntry?",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "A lottery!? I'm in!! Trainer, gimme the \nticket!",
+      "text": "A raffle?! Sign me up! Trainer, gimme a \nticket!",
       "choice_data_list": [
         "I don't have it..."
       ]
     },
     {
       "name": "Twin Turbo",
-      "text": "Eeeek, then I won't be able to pull! No, \nno, no, no waaaay~!!"
+      "text": "But we can't do the raffle without one! \nNooo, this \nisn't <i>faaair!</i>"
     },
     {
-      "name": "Downtown Grandma",
-      "text": "There, there, don't cry, young lady. Here, \nuse this.",
+      "name": "Old Lady",
+      "text": "There, there. Don't you cry now, Missy. \nHere, you \ncan have my ticket.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Oh! Thank you, Grandma!",
+      "text": "Whoa! Thanks, lady!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Thanks to the kindness of a friendly old \nlady from downtown, Twin Turbo received a \nsingle raffle ticket.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Twin Turbo",
-      "text": "Alright then, Trainer. I'll let you spin \nthe raffle wheel with Turbo!",
+      "name": "Monologue",
+      "text": "The old lady kindly parts with her ticket \nto give \nTwin Turbo the chance to play.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Turbo is definitely gonna win first prize! \nReady, set, vrooooooom!!!!!!!",
+      "text": "Okay, Trainer. Let's give this tumbler a \nreal good \nspin!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Spinning the raffle wheel at high speed, \njust like a 16-cylinder turbo engine!",
+      "name": "Twin Turbo",
+      "text": "We're gonna win first prize for sure! \nOne, two... \nVROOOM!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "And the result was—",
+      "name": "Monologue",
+      "text": "As if powered by a sixteen-cylinder \nturbo engine, \nwe spin the raffle machine \nat max speed!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Incredible! Congraaaatulations!! The Grand \nPrize, 'Hot Springs Trip Ticket', has been \nwon~~~~!!",
+      "name": "Monologue",
+      "text": "A small plastic ball drops from the \ntumbler's \nopening...",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Raffle Clerk",
+      "text": "Holy mackerel! We've got ourselves a \ngrand-prize \nwinner! Come and get the \ncoupon for your hot \nspring vacation! \nCongratulations!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -100,33 +100,33 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Grand prize? Aw, man. So it's not 1st \nplace then...",
+      "text": "The \"grand\" prize? Pffft. So this isn't the \nfirst \nprize, huh...",
       "choice_data_list": [
         "Wait, this is even higher than 1st prize!?"
       ]
     },
     {
       "name": "Twin Turbo",
-      "text": "Really!!? So it's the jackpot!!!!? \nYaaayyyyyy!!!!!!"
+      "text": "Really?! So we won big?! <i>YESSS!</i>"
     },
     {
-      "name": "",
-      "text": "Twin Turbo rejoices with sheer delight. \nShe magnificently drew the hot spring trip \nticket.",
+      "name": "Monologue",
+      "text": "Twin Turbo is over the moon about the \nraffle \nresult. We've somehow lucked into \na free trip to \nthe hot springs.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "A hot spring! Hot springs, huh... What \nshould I do once we get to the hot \nsprings~?",
+      "text": "Yay, the hot springs! I wonder what \nwould be fun \nto do on a hot springs \ntrip...",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "First, we charge into the washing area, \nright? Then, we splash hot water back and \nforth with everyone around us~",
+      "text": "First, I'd stage a splash attack in the \nwashing \narea. Then, I'd probably have a \nhot water fight \nwith everyone in the \nbaths.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Ah, hot spring eggs sound nice too~. If I \nhold raw eggs in both hands and just step \nright in~",
+      "text": "Oh, and eggs boiled in hot spring water \ntaste \nreally nice too. Maybe if I dumped \na bunch of \neggs into the baths...",
       "choice_data_list": [
         "Then I can't take you with me...",
         "Then I can't take you with me..."
@@ -134,23 +134,23 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Huh, why, why!? Turbo wants to go, so why \ncan't I!?",
+      "text": "Huh? Why? I wanna go! Whaddya mean \nit's a bad \nidea?!",
       "choice_data_list": [
         "First, you need to learn proper manners."
       ]
     },
     {
-      "name": "",
-      "text": "\"Even if things get wild on the track, \nthat won't fly in public. Observing good \nmanners was an absolute requirement.\""
+      "name": "Monologue",
+      "text": "It's fine for her to go wild when she's \nracing, but if \nwe're in a public place, it's \nimperative that she \nadheres to proper \netiquette."
     },
     {
       "name": "Twin Turbo",
-      "text": "All right, got it! Then Turbo's gonna \npractice behaving herself!",
+      "text": "Okay, gotcha! I'll learn how to be really \ngood and \npolite!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "So if I pass, can we go to the hot \nsprings?",
+      "text": "And if I do, then will you take me?",
       "choice_data_list": [
         "Yeah, of course!",
         "Yeah, of course!"
@@ -158,21 +158,21 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Yay! Now I'm gonna go quietly soak in the \ndorm's big bath with Bakushin O right \naway!"
+      "text": "Yay! Okay, I'm gonna go chill in the \ndorm baths \nwith Bakushin O! Really \nquietly!"
     },
     {
-      "name": "",
-      "text": "...No matter how I think about it, I can't \nimagine her bathing quietly. Still, I've \ngot something great to look forward to!",
+      "name": "Monologue",
+      "text": "...It's hard to imagine her actually being \ncalm and \ncomposed, but nonetheless, \nwe've now got \nsomething nice to look \nforward to!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Congratulations, you won 1st prize~! The \nprize is a \"Special Carrot Hamburg Steak\"!",
+      "name": "Raffle Clerk",
+      "text": "Looks like we have another first-prize \nwinner! \nCongratulations! You get one \ndeluxe carrot \nhamburger steak!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -180,40 +180,40 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Oho, I won something that looks super \ndelicious!! Yay, yay~~!!",
+      "text": "Whoaaa, this looks really tasty! Yay! We \nwon!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Since we hit the jackpot with such a \nlavish prize, we should add even more \ntoppings to make it super colorful!",
+      "text": "This dish looks pretty fancy, so we \nshould dress it \nup with some toppings \nand make it extra colorful.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Um... mayo, mustard... chocolate... \nshrimp... strawberry gummies...",
+      "text": "I'm thinking mayo... and mustard... some \nchocolate, shrimp... and \nstrawberry-flavored \ngummies...",
       "choice_data_list": [
         "Uh-huh, feel free to do whatever you like."
       ]
     },
     {
       "name": "Twin Turbo",
-      "text": "Fufun, I'll give you half too, Trainer!",
+      "text": "Hehehhh, don't worry, Trainer, we're \nsplitting this \nhalf and half!",
       "choice_data_list": [
         "Hold on a second!"
       ]
     },
     {
-      "name": "",
-      "text": "I hurriedly stopped her. Afterwards, we \nthoroughly enjoyed the hamburger steak \nwithout any toppings."
+      "name": "Monologue",
+      "text": "I quickly put the kibosh on her plans, \nand go on \nto thoroughly enjoy my half \nof the hamburger \nsteak—with <i>no</i>\ntoppings."
     },
     {
-      "name": "Shopping District Local",
-      "text": "Second prize~!! The prize is a \"Mountain \nof Carrots\"!",
+      "name": "Raffle Clerk",
+      "text": "We got a second-prize winner! It's your \nlucky day! \nYou're going home with a \nbushel of carrots!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -221,63 +221,63 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Ohh, I won a whole bunch! Hooray!!",
+      "text": "Ooh, we won a bunch of 'em! Yippee!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "\"With this many, there's so much we can do \nbefore eating them! We could even line \nthem up and pretend to have a car race.\"",
+      "text": "We've got enough carrots to have some \nreal fun \nbefore we eat them! We could \neven line them up \nand have a pretend \ncar race.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "\"Oh, and then maybe we can do that thing! \nPlaying pretend Nature!\"",
+      "text": "Oh, and we can play pretend! We can \npretend to \nbe Nature!",
       "choice_data_list": [
         "Playing at being Nice Nature?"
       ]
     },
     {
       "name": "Twin Turbo",
-      "text": "Yes! Sticking two horns straight out of \nher head, making an ogre-like face. And \nher complexion was—"
+      "text": "Yeah! First, you use two carrots as horns \nand \nmake a scary face. And then you \nmake your \nface..."
     },
     {
       "name": "Twin Turbo",
-      "text": "It's bright red just like that sunset! \nLooks just like Nature when she's angry!!",
+      "text": "Super super red! Like that setting sun! \nAnd then \nyou'll look just like Nature \nwhen she's mad!",
       "choice_data_list": []
     },
     {
       "name": "Nice Nature",
-      "text": "Ohooo? Turbo, dear. Care to say who she \nlooks like just one more time?",
+      "text": "Oho? Hey, Turbo, would you mind \nsaying once \nmore who you're pretending \nto be there?",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Geh, Nature?! Why are you here?!",
+      "text": "Ack, Nature?! What are you doing here?!",
       "choice_data_list": []
     },
     {
       "name": "Nice Nature",
-      "text": "I'm always around! Don't underestimate the \npride of the downtown district! Hey, \nTurbo!",
+      "text": "How many times do I have to tell you? \nI'm <i>always</i>\naround. I'm <i>the</i> downtown \nUmamusume! And \ndon't you forget it!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Gyaaaaah, they really are spitting images \nof each other!!",
+      "text": "Gyaaargh! But you <i>do</i> turn red when \nyou're \nmaaad!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Twin Turbo ran around before eating. \nThanks to that built-up hunger, the \ncarrots tasted even more delicious.",
+      "name": "Monologue",
+      "text": "Twin Turbo works up an appetite \nrunning away \nfrom Nice Nature. \nThankfully, her hunger ends up \nmaking \nthe carrots even more delicious.",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "3rd prize~! The prize is \"one carrot\"!",
+      "name": "Raffle Clerk",
+      "text": "Would you lookie here! You've won the \nthird \nprize! Here's your carrot!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -285,12 +285,12 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Eeeh, only one~? That's kind of boring~.",
+      "text": "Whaaat? We only get <i>one</i> carrot? What \na boring \nprize!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Hey, hey, Trainer. There was this old \nfairy tale about growing more carrots in a \nfield... Is that actually real?",
+      "text": "Hey, Trainer. I know a fairy tale where \nsomeone \ngrows a whole bunch of carrots \nfrom just one. Is \nthat really possible?",
       "choice_data_list": [
         "Yeah, of course it's true.",
         "Yeah, it's definitely true."
@@ -298,31 +298,31 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "I see. In that case, maybe I should give \nthat method a try!"
+      "text": "Really. Then, let's give it a shot and see \nwhat \nhappens!"
     },
     {
-      "name": "",
-      "text": "The multiplication method Twin Turbo had \nheard about from a fairy tale was...",
+      "name": "Monologue",
+      "text": "Twin Turbo then explains the cultivation \nmethod \nshe vaguely remembers from a \nchildren's story.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "\"First, you see, you plant a carrot in the \nfield. Then, when you water it...\"",
+      "text": "First, you plant the carrot in the field. \nThen, you \ngive it some water...",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "They say the carrots swell up plump and \nget bigger and bigger. And after a little \nmore time passes—",
+      "text": "And it said that's when the carrot gets \nnice and \nbig and plump. <i>Then,</i> you wait \na little longer, \nuntil...",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "They said it goes 'KABOOM!' and a ton of \ncarrots come bursting out!",
+      "text": "The carrot explodes, and loads of little \ncarrots \ncome flying out!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Fufun, it's totally worth a try!",
+      "text": "Hehehhh. Worth a try, right?",
       "choice_data_list": [
         "...No way, surely.",
         "...Surely not, right?"
@@ -330,21 +330,21 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Eeeh, why not~? I won't know if you don't \ntell me!!"
+      "text": "What?! Why not?! Anything could \nhappen!"
     },
     {
-      "name": "",
-      "text": "\"...I kind of get it. So I just quietly \ngave the single carrot to Twin Turbo as a \nsnack.\"",
+      "name": "Monologue",
+      "text": "...But probably not a carrot explosion, so \nI decide \nto have her eat the single carrot \nas a little snack.",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Too bad, you lost! Your consolation prize \nis a pack of tissues~",
+      "name": "Raffle Clerk",
+      "text": "Ohhh, tough luck! Looks like you pulled \na blank \none! Take this pack of tissues as \na consolation \nprize.",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -352,44 +352,44 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Ugh... Uuu... Tissues... And just one \npack...",
+      "text": "Uuugh... We got tissues... And only one \npack...",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Waaaaaahhhhh!!!!! I don't want this, no, \nno, no waaaayyyy!!!",
+      "text": "Waaaaah! I don't want tissues! I hate \ntissues!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Turbo wanted first place, waaaah!! \nWaaaaaaah!!",
+      "text": "I wanted first priiize! Waaaaah!",
       "choice_data_list": [
         "Turbo, calm down!!"
       ]
     },
     {
       "name": "Twin Turbo",
-      "text": "No no no no waaaay! I'm not gonna listen \nto you! No waaaay!!!!!"
+      "text": "Never never never! I'm not listening. I \nhate this!"
     },
     {
-      "name": "",
-      "text": "A massive miss sends her into full-blown \ntantrum mode... Once she gets like this, \nthere's no controlling her whatsoever...",
+      "name": "Monologue",
+      "text": "Unhappy with the terrible raffle result, \nTwin \nTurbo is throwing a massive \ntantrum... There's no \ntalking her down \nwhen she's like this.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "No no no, no waaaaay!!",
+      "text": "I hate this! I hate this! I <i>hate</i> this!",
       "choice_data_list": [
         "Turbo, here, blow your nose."
       ]
     },
     {
       "name": "Twin Turbo",
-      "text": "*ding*!!!!"
+      "text": "<i>Pfffbbbt!</i>"
     },
     {
-      "name": "",
-      "text": "\"Even so... she blew her nose without \ncomplaint. That was the only use for those \nunfortunate tissues.\"",
+      "name": "Monologue",
+      "text": "Still... at least she blew her nose like I \nsuggested. \nThe unwanted tissues have \nserved their one and \nonly purpose.",
       "choice_data_list": []
     }
   ]

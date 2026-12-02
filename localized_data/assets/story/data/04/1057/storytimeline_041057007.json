@@ -1,48 +1,51 @@
 {
   "title": "Co-Stars on a Chance Stage",
+  "no_wrap": true,
   "text_block_list": [
     {
-      "text": "Summer training camp. An essential time to polish \nand refine Mr. C.B.'s running even further."
+      "name": "Monologue",
+      "text": "It's summer camp, a time for polishing Mr. \nC.B.'s already incredibly \npolished running."
     },
     {
       "name": "Mr. C.B.",
-      "text": "*pant, pant*...!",
+      "text": "<i>Pant, pant...</i>",
       "choice_data_list": [
         "Good work, drink up!"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah, thanks...! *gulp*\nHaha, that hits the spot!"
+      "text": "Right, thanks! Ahh, that hit the spot!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "So, what's next on the menu? \nI'd like to work on my upper body too.",
+      "text": "So, what's next? I want to work on my \nupper body too.",
       "choice_data_list": [
         "Figured you'd say that, so I put together a strength routine."
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "I knew I could count on you! Let's get right to it!"
+      "text": "That's my trainer! No time to waste, then!"
     },
     {
-      "text": "During training, we gave it our all side by side. \nOnce it wrapped up, however, she spent her free time as she pleased."
+      "name": "Monologue",
+      "text": "During training, we're an inseparable team. \nBut we've been keeping \nto ourselves in our \nfree time."
     },
     {
       "name": "Mr. C.B.",
-      "text": "~♪\nOh, there we go.",
+      "text": "Hm hm hmm. ♪ Oh, found some.",
       "choice_data_list": [
         "What's that?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Sea glass. \nThere's quite a bit washed up if you look around."
+      "text": "Sea glass. It's everywhere once you start \nlooking."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ooh, found a nice piece of driftwood too. \nHehe, where did you journey from, I wonder?",
+      "text": "Ooh, a nice piece of driftwood over here \ntoo. Hehe, where'd you \ncome from?",
       "choice_data_list": [
         "You like flotsam and driftwood?",
         "You like flotsam and driftwood?"
@@ -50,104 +53,115 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah. Pretty cool, isn't it? \nCrossing the wide-open sea all the way here."
+      "text": "Mhm. I mean, isn't it cool? This stuff \ncrossed the ocean and traveled \nall the way \nhere."
     },
     {
-      "name": "Horsegirl A",
-      "text": "Hey, hey, let's head back and get ready!"
+      "name": "Umamusume A",
+      "text": "Come on, let's go back and get ready!"
     },
     {
-      "name": "Horsegirl B",
-      "text": "I went light on lunch so I'd have room for festival food~! \nI'm conquering every single stall tonight♪"
+      "name": "Umamusume B",
+      "text": "I ate a light lunch so I can go all out at the \nfestival! I'm gonna try \nevery last stall. ♪"
     },
     {
-      "name": "Horsegirl A",
-      "text": "Don't forget the fireworks show afterwards either!"
+      "name": "Umamusume A",
+      "text": "Don't forget about the fireworks too!"
     },
     {
-      "text": "The horsegirls jogged off toward the training camp lodge. \nApparently, there was going to be a festival and a fireworks display tonight."
+      "name": "Monologue",
+      "text": "A pair of students dash back to the lodge. \nSounds like there's a \nfireworks festival \ntonight."
     },
     {
-      "text": "Wondering if Mr. C.B. might be interested too, \nI glanced over to check on her, but..."
+      "name": "Monologue",
+      "text": "I shoot a glance at C.B., thinking maybe \nshe'd be interested too, \nbut..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "That glass bottle looks like it came from abroad too. \nGuess I'll check over that way next."
+      "text": "That glass bottle looks like it's from a \nforeign country. Time to \ninvestigate."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah, I found a whole bunch. \nYou guys look even prettier in the sunset glow."
+      "text": "Mm, that's plenty. You all look so \ngorgeous in the setting sun."
     },
     {
-      "text": "As the sun began to dip below the horizon, the faint, distant \nstrains of festival music drifted through the air.",
+      "name": "Monologue",
+      "text": "As the sun sinks below the horizon, I catch \nthe faint sounds of a \nfaraway festival.",
       "choice_data_list": [
         "Sounds like there's a festival and fireworks tonight."
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "I think I'll pass on that. \nI'd rather stay right here and watch the sun go down."
+      "text": "I think I'll pass. I want to watch the sunset \nfrom here."
     },
     {
-      "text": "Given her total lack of reaction to the other horsegirls' chatter, \nI had a feeling she'd say that."
+      "name": "Monologue",
+      "text": "I figured as much, given her lack of a \nreaction to the two students \nearlier."
     },
     {
       "name": "Mr. C.B.",
-      "text": "…………。"
+      "text": "..."
     },
     {
-      "text": "...I should let her do as she pleases. Roaming free \nis the secret behind keeping her in peak condition, after all."
+      "name": "Monologue",
+      "text": "...I'll just leave her to it. I've learned that \ngiving her freedom is the \nkey to keeping \nher at peak condition."
     },
     {
-      "text": "Later that night, as I was working, \nthe distant crackle and boom of fireworks began echoing outside."
+      "name": "Monologue",
+      "text": "I'm taking care of some work at night when \nthe fireworks start going \noff in the \ndistance."
     },
     {
-      "text": "I hadn't been particularly interested before, but hearing them go off \nin person gave me an urge to see them—",
+      "name": "Monologue",
+      "text": "I wasn't too interested at first, but hearing \nthem kind of makes me \nwant to see them \ntoo.",
       "choice_data_list": [
         "(Maybe I'll go take a look at the fireworks.)"
       ]
     },
     {
-      "text": "Setting my work aside, I stepped outside to watch the fireworks."
+      "name": "Monologue",
+      "text": "Deciding to follow my spur-of-the-moment \nfeelings, I put my work \naside and step out \nthe door."
     },
     {
-      "text": "Suddenly, Mr. C.B.'s face popped into my head. \nIs this what it feels like to just follow your own heart, without overthinking it...?"
+      "name": "Monologue",
+      "text": "All of a sudden, C.B. pops into my mind. I \nguess I'm having a little \nC.B. moment \nmyself right now."
     },
     {
-      "text": "*(thud)*"
+      "name": "Monologue",
+      "text": "<i>Thud!</i>"
     },
     {
       "name": "Mr. C.B.",
-      "text": "—Ah.",
+      "text": "Ah.",
       "choice_data_list": [
         "Oh..."
       ]
     },
     {
-      "text": "The dull thud of gear hitting the ground brought me back to reality. \nStanding right outside the entrance was Mr. C.B."
+      "name": "Monologue",
+      "text": "I turn my head at the sound of something \nheavy being put down and \nfind C.B."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Were you heading out to catch the fireworks by any chance?",
+      "text": "Lemme guess—off to see the fireworks?",
       "choice_data_list": [
         "Ah, yeah... By the way, what's all that gear for?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Camping gear. Mugs, a lantern, stuff like that."
+      "text": "Camping gear. You know, mugs, a \nlantern..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Decided I kinda wanted to watch the fireworks after all."
+      "text": "Figured I'd check out the fireworks after \nall."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Funny coincidence, huh? \nWanna come along? I know the absolute best spot."
+      "text": "Call it a happy coincidence. Want to \ncome? I've got premium seats."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Great view, right? We're a bit far off, \nbut at least there's nothing blocking the horizon out here.",
+      "text": "Good spot, right? It's a little far away, but \nthat means there's nothing \nblocking the \nview.",
       "choice_data_list": [
         "How'd you find such a great spot?",
         "How did you find this place?"
@@ -155,26 +169,26 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "While watching the sunset, I spotted them setting up the fireworks. \nFigured it'd be pretty nice to watch from right here."
+      "text": "I was watching the sunset, when I saw them \nsetting up the fireworks. \nThis seemed like \na good place to watch from."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Thought it sounded fun, so I went to grab my camping gear. \nAnd right as I stepped out the front door, along you came."
+      "text": "That sounded fun, so I went to get my \ncamping gear. And when I \nstepped out the \ndoor, there you were."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Heh, it really was total coincidence. \nYou should've seen the look on your face.",
+      "text": "...Hehe, it really was a coincidence. You \nlooked so surprised.",
       "choice_data_list": [
         "I just never expected to run into you."
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah. \nYeah... I kinda like this, y'know? Things like this."
+      "text": "Yeah. Mm... You know, this is nice. I could \nget used to this."
     },
     {
       "name": "Mr. C.B.",
-      "text": "No promises made, no plans laid, just purely by chance. \nCrossing paths in the exact same place.",
+      "text": "No plans made or anything, just pure \ncoincidence. Same place, same \ntime, \nboom.",
       "choice_data_list": [
         "I'd love it if this kept happening.",
         "I hope we get more moments like this."
@@ -182,25 +196,27 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Haha, I'm sure we will."
+      "text": "Haha, it's bound to."
     },
     {
       "name": "Mr. C.B.",
-      "text": "I mean, look at how a free spirit like me \nand a dreamer like you managed to cross paths in the first place."
+      "text": "How else do you think this free spirit met a \ndreamer like you?"
     },
     {
       "name": "Mr. C.B.",
-      "text": "I bet Lady Luck herself \nwon't be able to resist throwing a few more surprises our way."
+      "text": "I bet the Fates have a lot more surprises in \nstore for us, you know."
     },
     {
-      "text": "Mr. C.B. runs however she pleases. \nAnd as her trainer, I will keep on chasing that dream alongside her."
+      "name": "Monologue",
+      "text": "Mr. C.B. simply runs how she wants. And \nby doing so, she feeds my \ndreams."
     },
     {
-      "text": "Spending moments together purely by happenstance like this \nfelt just like bumping into your best friend while traveling—"
+      "name": "Monologue",
+      "text": "Getting to spend time together by \ncoincidence feels like running into \na best \nfriend on vacation, or seeing your \nchildhood crush around \ntown."
     },
     {
-      "text": "Or running into your childhood crush out on the street. \nA swell of indescribable warmth and happiness welled up inside me."
+      "name": "Monologue",
+      "text": "It's the best kind of feeling—one that \nwords can't pin down."
     }
-  ],
-  "no_wrap": true
+  ]
 }

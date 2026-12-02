@@ -2,37 +2,37 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "After training, while going along with \nDaitaku Helios's spur-of-the-moment \nhype...",
+      "name": "Monologue",
+      "text": "After training, I join Daitaku Helios for a \nrandom \nstroll about town, when...",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Ah!!!!",
+      "text": "Oh!",
       "choice_data_list": [
-        "！？"
+        "!?"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "Step right up, the New Year's Grand Raffle \nis underway~! The grand prize is an \nall-expenses-paid hot springs trip!",
+      "name": "Raffle Clerk",
+      "text": "Step right up and try your luck with our \nNew \nYear's raffle! This year's grand prize \nis a hot \nspring vacation for two!",
       "color_text_info_list": [
         "Hot Spring Ticket"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "1st prize is the \"Special Carrot Hamburg \nSteak\"! 2nd prize is \"Mountain of \nCarrots\"! 3rd prize is \"Single Carrot\"!",
+      "name": "Raffle Clerk",
+      "text": "First-prize winners get a deluxe carrot \nhamburger \nsteak! Second-prize winners \nget a bushel of \ncarrots! And third-prize \nwinners can take home a \nsingle carrot!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "\"Step right up, step right up, it's the \nfun, fun lottery! Anyone, everyone—\"",
+      "name": "Raffle Clerk",
+      "text": "Don't let this opportunity pass you by! \nGet a \nticket now and spin for your \nchance to—",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Yooo, if it isn't Heli-poyo! 'Sup!",
+      "name": "Raffle Clerk",
+      "text": "Well, if it isn't Heliboss! Wahey!",
       "choice_data_list": [],
       "color_text_info_list": [
         "Heli"
@@ -40,58 +40,58 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "Good work, yeeeaaah!",
+      "text": "Waheeey! ☆",
       "choice_data_list": [
         "(She really is well-connected, huh)"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "C'mon, try out the lottery! Woo☆"
+      "name": "Raffle Clerk",
+      "text": "Go on, give the raffle a go! ☆"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Sweet! It feels kinda rare! In a way, it's \ntotally fresh!",
+      "text": "Bet! Not every day I get to play a raffle! \nIt's giving \nfresh new experience!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "The opposite...? By the way, Helipoyo, do \nyou have tickets?",
-      "choice_data_list": []
-    },
-    {
-      "name": "Daitaku Helios",
-      "text": "Huh, I don't know! I just feel like we'll \nfind it if we search!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Narrator",
-      "text": "Daitaku Helios turned her pockets inside \nout. After pulling out dagashi shop \nreceipts, gum, lollipops, broken hair \nties, and purikura photo stickers...",
+      "name": "Raffle Clerk",
+      "text": "...It is? Anyways, do you have a raffle \nticket?",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "—Found it~~~~!! Here we go!",
+      "text": "No clue! But I feel like I might have one \nhere \nsomewhere!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Daitaku Helios spun the raffle drum with \nmega hype!",
+      "name": "Monologue",
+      "text": "Daitaku Helios turns out her pockets, \nrevealing a \ncandy shop receipt, some \ngum, a lollipop, a \nbroken hair tie, some \nstickers, and finally...",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "And the result was—",
+      "name": "Daitaku Helios",
+      "text": "Got one! Here we gooo!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Incredible! Congraaaatulations!! The Grand \nPrize, 'Hot Springs Trip Ticket', has been \nwon~~~~!!",
+      "name": "Monologue",
+      "text": "Daitaku Helios fires herself up and gives \nthe \ntumbler a big spin!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "A small plastic ball drops from the \ntumbler's \nopening...",
+      "choice_data_list": []
+    },
+    {
+      "name": "Raffle Clerk",
+      "text": "Holy mackerel! We've got ourselves a \ngrand-prize \nwinner! Come and get the \ncoupon for your hot \nspring vacation! \nCongratulations!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -99,38 +99,38 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "Hot springs!!",
+      "text": "A hot spring vacation!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "\"Holy crap, am I a god or what!?\"",
+      "text": "No waaaaay! Am I blessed or what?!",
       "choice_data_list": [
         "Congratulations!"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "As expected of Heli-poyo! I wonder if \nthey'll like it, though."
+      "name": "Raffle Clerk",
+      "text": "I knew you had it in you, Heliboss! But \nare you \nsure you're into this kind of \nthing?"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Huh?",
+      "text": "What do you mean?",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "There really is nothing there except the \nhot springs. For young girls like \nHelipoyo, it might be boring, though...",
-      "choice_data_list": []
-    },
-    {
-      "name": "Daitaku Helios",
-      "text": "Huh! I seriously love hot springs!",
+      "name": "Raffle Clerk",
+      "text": "It really is just a hot spring trip. I imagine \nit'd be \npretty boring for a youngster like \nyou...",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Btw, just getting to hype it up is the \nbest☆ Plus Tore-pi's here too!",
+      "text": "No way! I <i>love</i> hot springs!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "As long as I can go all-in, I'm happy! ☆\nPlus, I'll \nhave Tore-pi with me!",
       "choice_data_list": [
         "...Huh, is that so?",
         "...Huh, really?"
@@ -138,50 +138,50 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "Totes☆ We've been besties forever, haven't \nwe?!"
+      "text": "Duh! ☆ Where I go, you go, right?!"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Leaving you behind? No way, that's not \nhappening! ☆",
+      "text": "No way I'd leave you behind! ☆",
       "choice_data_list": [
         "Helios..."
       ]
     },
     {
       "name": "Daitaku Helios",
-      "text": "So yeah! Pops, you wanna come too?!",
+      "text": "It's settled! Ya wanna come too, \ngramps?!",
       "choice_data_list": [
         "Huh?"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "Huh!? N-No way, old guys aren't cute, are \nthey!?"
+      "name": "Raffle Clerk",
+      "text": "What?! N-no, I'm good. It's not like I'm \none of \nyour besties or anything!"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Lol! We've always been the upbeat shopping \ndistrict duo, haven't we~?!",
+      "text": "Don't sell yourself short! You and me \nare, like, \nthe life of the shopping \ndistrict!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Well, that might be true, but... \nT-Tore-san... are you really okay with \nthis?",
+      "name": "Raffle Clerk",
+      "text": "Well, that might be true, but still... What \ndo you \nthink, Tore-san?",
       "choice_data_list": [
         "She's just that kind of girl, so..."
       ]
     },
     {
       "name": "Daitaku Helios",
-      "text": "Btw, shouldn't we rent out the whole inn!? \nHot spring fest! Am I a genius or what~!?"
+      "text": "Oh! What if we rented out the whole \nplace?! We \ncould throw a full-on hot \nspring festival! Am I a \ngenius or what?!"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Invite all the homies! Maybe even hit up \nthat brutal 100-degree hell hot spring \ncourse—totes down for that!?",
+      "text": "We can invite everyone! And we can \ntotes sort \nout a 100-degree boiling \ndiablo disco fever, \nright?!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Even after that, Daitaku Helios's ideas \nkept expanding—",
+      "name": "Monologue",
+      "text": "After that, Daitaku Helios's ideas \ncontinue to \ngrow even more ambitious.",
       "choice_data_list": []
     },
     {
@@ -190,25 +190,25 @@
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "To ensure the Hot Springs Festival would \nbe held under the best conditions, I \nmanaged to wrap up the chaotic discussion \nby framing this trip as a preliminary \nscouting visit.",
+      "name": "Monologue",
+      "text": "We wrap up our disorganized \nconversation by \ndeciding to scope out \nthe hot springs before we \nset anything in \nstone.",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Ah! Tecchan from the flower shop!!",
+      "text": "Hey! It's Tay-Tay from the flower shop! \nHey, Tay-Tay!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Still, pretty impressive, Tore-san! Guiding \nHelios's feelings so well... Not just \nanyone could pull off an Onsen Festival, \nafter all.",
+      "name": "Raffle Clerk",
+      "text": "I've gotta hand it to you, Tore-san. You \nreally know \nhow to handle her. \nA hot \nspring festival... Can you imagine?",
       "choice_data_list": [
         "I'll do it."
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "Huh? W-Wait, so you... really only came to \ncheck the place out?",
+      "name": "Raffle Clerk",
+      "text": "Oh yeah? So you mean... you're really \ngoing to \nscope out the inn?",
       "choice_data_list": [
         "Well, doesn't it look like fun?"
       ]
@@ -219,33 +219,33 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "Tore-pi~!",
+      "text": "Yo, Tore-pi!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Tetchan said he'd give us some flowers! \nWhat kind do you want!?",
+      "text": "Tay-Tay said she'll sort out the flowers \nfor the \nfestival! Which ones do you like?",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Personally, I'd rather just buy a bunch \nmore and go for a full-on samba vibe!",
+      "text": "I'm thinkin' I'd like to pick up a little \nextra and \ngive it some samba vibes!",
       "choice_data_list": [
         "I'm on my way, so stop right there!!"
       ]
     },
     {
-      "name": "Shopping District Local",
-      "text": "Man... that really is love, isn't it..."
+      "name": "Raffle Clerk",
+      "text": "Now that's what I call love."
     },
     {
-      "name": "Shopping District Local",
-      "text": "Congratulations, you won 1st prize~! The \nprize is a \"Special Carrot Hamburg Steak\"!",
+      "name": "Raffle Clerk",
+      "text": "Looks like we have another first-prize \nwinner! \nCongratulations! You get one \ndeluxe carrot \nhamburger steak!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -253,58 +253,58 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "\"Whoa! Looks so yummy~!\"",
+      "text": "Yooo! That looks absolutely bussin'!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Ah shoot, drool.",
+      "text": "I'm drooling!",
       "choice_data_list": [
         "Put it away, put it away."
       ]
     },
     {
       "name": "Daitaku Helios",
-      "text": "Roger that!"
+      "text": "Okay, okay!"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Btw, isn't this shape way too \nInsta-worthy!? As expected from the party \ntown's Insta-master☆",
+      "text": "But lowkey, peep the aesthetic! It's like \nit was \n<i>made</i> for socials! I guess I should \nexpect nothing \nless from the most dope \nguy in the shopping \ndistrict! ☆",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Heheh, right? I was hoping everyone would \nenjoy it~ Though nobody's really talking \nabout it.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Daitaku Helios",
-      "text": "Seriously, something like this is gonna go \nviral!",
+      "name": "Raffle Clerk",
+      "text": "Hehe, good eye! I was hoping \neveryone'd get a \nkick out of it, but it \nhasn't really attracted much \nattention \nyet.",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Trainer! Take a pic☆",
+      "text": "Nah, this is going viral for sure!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Posting right away~♪",
+      "text": "Take a pic, Trainer! ☆",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Thanks for the food!",
+      "text": "Straight to upload! ♪",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "—Mmh! So gooood~~!!",
+      "text": "'Kay, let's eat!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Try some too, Tore-pi! Ah, take a photo \nfirst! For my Story!",
+      "text": "Yooo! This HITS!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "Have some, Tore-pi!\n...Wait, take a \npicture first! Post a Story!",
       "choice_data_list": [
         "Is it fine to just take a normal photo?",
         "Should I just take a normal photo?"
@@ -312,16 +312,16 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "Takashi!"
+      "text": "Ah, good thinkin'!"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Like this, then~ while dancing~?",
+      "text": "How about like this, with a little dance?",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Next is UmaTalk~♪",
+      "text": "Next up, UmaTok! ♪",
       "choice_data_list": [],
       "color_text_info_list": [
         "Umatok"
@@ -329,37 +329,37 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "Sooooo yummyyyy~♪",
+      "text": "Ohhhhh... myyy... GOOOODNESSSS! ♪",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Daitaku Helios ate plenty and took lots of \nphotos. As a result—",
+      "name": "Monologue",
+      "text": "Daitaku Helios eats well and takes some \ngreat \nphotos. As a result...",
       "choice_data_list": []
     },
     {
-      "name": "Townsperson A",
-      "text": "—I'd like to draw a lottery ticket, \nplease! I'm aiming for the premium \nsalisbury steak... *drool*!",
+      "name": "Local A",
+      "text": "I'd like to try the raffle, please! I'm \nhoping for the \ndeluxe hamburger steak! \n<i>Drool!</i>",
       "choice_data_list": []
     },
     {
-      "name": "Townspeople",
-      "text": "Me too! Me threeee!!",
+      "name": "Shopping District Folk",
+      "text": "Me too! \nMe three!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Th-Things got busy all of a sudden!? \nHeheh, what a blessing! Alright, let's \nkeep 'em co-ming!",
+      "name": "Raffle Clerk",
+      "text": "Whoa, we got super busy out of \nnowhere! Not \nthat I'm complainin'! \nAll \nright, everyone gather up and let's get \nspinning!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Second prize~!! The prize is a \"Mountain \nof Carrots\"!",
+      "name": "Raffle Clerk",
+      "text": "We got a second-prize winner! It's your \nlucky day! \nYou're going home with a \nbushel of carrots!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -367,93 +367,93 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "Ahaha!",
+      "text": "I'm weak!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Tbh, you're laying it on way too thick☆ \nThat's a whole mountain of fan service!",
+      "text": "What is this, Mount Hospitality? Not \nsure I can \neat this much, chief! ☆",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "...Is this maybe a bit too much after all? \nIt's gonna be a pain to carry back, too.",
+      "name": "Raffle Clerk",
+      "text": "Ah... I thought I might've overdone it. Is \nit too \nmuch trouble to take home?",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "I've been thinking about this lately. I do \nthings thinking it's for the best, but I \nwonder if I'm just forcing my feelings \nonto others.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Daitaku Helios",
-      "text": "That's not true! The more of everything, \nthe better!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Shopping District Local",
-      "text": "You really think so...?",
+      "name": "Raffle Clerk",
+      "text": "I've been giving it some thought \nrecently. I think \nthis is a good prize, but \nmaybe I'm just forcing \nwhat I like on \neveryone else...",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Fo' real!? You doubtin' me!?",
+      "text": "Not at all! More is always better in my \nbook!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Raffle Clerk",
+      "text": "You think so?",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "First off, just leave it to this party \nanimal☆",
+      "text": "Bruh! You think I'm lying?",
+      "choice_data_list": []
+    },
+    {
+      "name": "Daitaku Helios",
+      "text": "I'll show you what a real partier does \nwith it! ☆",
       "choice_data_list": []
     },
     {
       "name": "Helios's Friend A",
-      "text": "Thanks for the treat, Helios! This carrot \nis so good!",
+      "text": "Thank, fam! This carrot is bussin'!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Right!? Eat some more!",
+      "text": "Right?! Have as many as you want!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Ohh... amazing, more and more friends are \ngathering...",
-      "choice_data_list": []
-    },
-    {
-      "name": "Daitaku Helios",
-      "text": "\"Mister! These carrots are going totally \nviral!!\"",
+      "name": "Raffle Clerk",
+      "text": "Oh wow. They just don't stop coming...",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Everyone said it was super good~! Piling \nup toppings is the absolute best, right?☆",
+      "text": "Check it out, gramps! Your carrots are \ngoin' viral!",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Yeah! You got that right!",
+      "name": "Daitaku Helios",
+      "text": "Everyone loves them! What'd I tell you? \nMore \ncarrots, more hype! ☆",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "...Tore-san. Heli-poyo really is such a \ngood girl.",
+      "name": "Raffle Clerk",
+      "text": "Yeah! Right on!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Raffle Clerk",
+      "text": "Helios sure is a good kid... Don't you \nthink, \nTore-san?",
       "choice_data_list": [
         "Indeed."
       ]
     },
     {
-      "name": "Narrator",
-      "text": "And so, accompanied by the Umamusume's \nsmiles, the mountain of carrots vanished \nin the blink of an eye."
+      "name": "Monologue",
+      "text": "And so, the mountain of carrots \ndisappears \nbefore I know it, each one \ncarried off by a smiling \nUmamusume."
     },
     {
-      "name": "Shopping District Local",
-      "text": "3rd prize~! The prize is \"one carrot\"!",
+      "name": "Raffle Clerk",
+      "text": "Would you lookie here! You've won the \nthird \nprize! Here's your carrot!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -461,85 +461,85 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "One streeeech! Pop-po-poooon☆",
+      "text": "Check, check! Yo, is this thing on? ☆",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Alright, pretend this is a mic~ Take it, \nPippi☆",
+      "text": "Look, it's a mic! Here, take it! ☆",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Alright, interview me!",
+      "text": "Now interview me!",
       "choice_data_list": [
         "An interview?"
       ]
     },
     {
       "name": "Daitaku Helios",
-      "text": "\"Anything's fiine☆ Hurry, hurry!\"",
+      "text": "Just ask me something! ☆ Chop chop!",
       "choice_data_list": [
         "...How are you feeling right now?"
       ]
     },
     {
       "name": "Daitaku Helios",
-      "text": "Yes. Um, I'm so hungrrr—!",
+      "text": "I'm gonna be straight with you, fam... I'm \nfamished.",
       "choice_data_list": [
         "What would you like to eat?"
       ]
     },
     {
       "name": "Daitaku Helios",
-      "text": "Noodles! Udon, ramen, or soba!",
+      "text": "Noodles! Udon, ramen... maybe soba!",
       "choice_data_list": [
         "If you had to pick one from those on purpose?"
       ]
     },
     {
       "name": "Daitaku Helios",
-      "text": "Hmm! That's a great question!"
+      "text": "Good question!"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Gotta go with ramen! One of those super \nInsta-worthy ones loaded with mountains of \nchashu☆",
+      "text": "If I had to choose, it's gotta be ramen! \nLoad it up \nwith tons of pork and it's \nperfect for the 'gram! ☆",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Alright, next!",
+      "text": "Okay, next question!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "After that, people kept pressing for \nquestions—",
+      "name": "Monologue",
+      "text": "She makes me keep the questions \ncoming for a \nwhile.",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "—I'm so down with white bean paste! \nAlrighty, hit me with the next question! ☆",
+      "text": "I just looove white bean paste! Next \nquestion, \npweeease! ☆",
       "choice_data_list": [
         "You still want more!?"
       ]
     },
     {
       "name": "Daitaku Helios",
-      "text": "Until you've had your fill—!!"
+      "text": "Yeah! Until I get bored!"
     },
     {
-      "name": "Narrator",
-      "text": "In the end, she continued playing the \nmysterious interviewer for a while even \nafter we arrived at the Academy.",
+      "name": "Monologue",
+      "text": "Our bizarre interview continues even \nafter we get \nback to the academy.",
       "choice_data_list": []
     },
     {
-      "name": "Shopping District Local",
-      "text": "Too bad, you lost! Your consolation prize \nis a pack of tissues~",
+      "name": "Raffle Clerk",
+      "text": "Ohhh, tough luck! Looks like you pulled \na blank \none! Take this pack of tissues as \na consolation \nprize.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Acquired \"<itemname>\".",
+      "name": "Monologue",
+      "text": "You obtained: \n<itemname>",
       "choice_data_list": [],
       "color_text_info_list": [
         "<itemname>"
@@ -547,27 +547,27 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "A losing ticket...",
+      "text": "...Consolation prize, huh?",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Tbh, aren't pocket tissues super useful?? \nIt's totally not a dud prize!",
+      "text": "But, like... you can <i>use</i> tissues, right? \nThat's not \nso bad!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "\"Chin up, old man! Uh, what was the top \nprize again...?\"",
+      "text": "Hey, gramps! Lemme ask you something! \nWhat \nwas the top prize again?",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "...Huh?!",
+      "text": "...Yo, WHAT?!",
       "choice_data_list": []
     },
     {
       "name": "Daitaku Helios",
-      "text": "Huh, for real? Did I maybe win a hot \nsprings trip or something!?",
+      "text": "Like, for real? I could've won a hot \nspring ticket?!",
       "choice_data_list": [
         "Yeah.",
         "That's true."
@@ -575,16 +575,16 @@
     },
     {
       "name": "Daitaku Helios",
-      "text": "I wasn't watching at all! Fr? Uh, as if..."
+      "text": "I literally had no clue! So that means... \nTissues, \nhuh?"
     },
     {
       "name": "Daitaku Helios",
-      "text": "Pien!!",
+      "text": "Waaah!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Daitaku Helios suffered a delayed-reaction \ndisappointment, tearing up in sadness...",
+      "name": "Monologue",
+      "text": "After a short delay, Daitaku Helios gets \nhit with \ndisappointment.",
       "choice_data_list": []
     }
   ]
