@@ -2,23 +2,23 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "One day, I spotted Vodka secretly jotting \ndown notes.",
+      "name": "Monologue",
+      "text": "One day, I catch Vodka spying on other \nstudents, \nscribbling away in a \nnotebook...",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "I see, I see...",
+      "text": "Hmm...",
       "choice_data_list": []
     },
     {
       "name": "Air Groove",
-      "text": "I get how you feel. But the real danger \nlies in overthinking things and making the \nwrong call.",
+      "text": "I understand how you feel, but I \nwouldn't agonize \nover it too much. The \nworst thing you can do here \nis psych \nyourself out of doing what needs to be \ndone.",
       "choice_data_list": []
     },
     {
-      "name": "Umamusume A",
-      "text": "I'm sorry! I'll be sure to consult you \nproperly from now on! And... thank you so \nmuch!",
+      "name": "Student A",
+      "text": "Yeah, you're right... Thanks for the help. \nI'll ask \nfor advice sooner if I get stuck \nlike that again!",
       "choice_data_list": []
     },
     {
@@ -28,58 +28,58 @@
     },
     {
       "name": "Vodka",
-      "text": "It's dark and hard to see......",
+      "text": "It's so dark, I can't make anything out \nclearly.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "The next day, I spotted Vodka taking notes \nagain, this time in front of Agnes \nTachyon's lab.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Agnes Tachyon",
-      "text": "Hmm, a failure, is it...",
+      "name": "Monologue",
+      "text": "The next day, Vodka's back at it, spying \non \nAgnes Tachyon's lab.",
       "choice_data_list": []
     },
     {
       "name": "Agnes Tachyon",
-      "text": "Sounds great! In other words, you could \nsay our chances of success just went up!",
+      "text": "Hmm, another failure.",
       "choice_data_list": []
     },
     {
       "name": "Agnes Tachyon",
-      "text": "\"Don't you agree? You there... peering in \nat us.\"",
+      "text": "Excellent, I can check that off the list of \npossibilities!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Agnes Tachyon",
+      "text": "I'm one step closer to success. Don't you \nagree, \nmy covert visitor?",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "Huh, no, um... that's not it! This is, \nwell—",
+      "text": "Huh? M-me? I wasn't spyin' on you or \nanythin'! I \nwas just, uh... Um...",
       "choice_data_list": []
     },
     {
       "name": "Agnes Tachyon",
-      "text": "No need to explain... You've come to \ncollaborate with me and increase our \nprobability of success, have you not?",
+      "text": "You were just hoping to help with my \nresearch, \nno? I'm glad you volunteered.",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "\"Collaborator?! I-I had no such \nintention!\"",
+      "text": "Volun... wait. Wait, I-I never said \nanything about \nthat!",
       "choice_data_list": [
         "It's tiiime for training!"
       ]
     },
     {
       "name": "Vodka",
-      "text": "Huh? Trainer...? Training...?"
+      "text": "Huh? But we don't have..."
     },
     {
       "name": "Vodka",
-      "text": "Ah! Yeah, exactly, that's right! So, if \nyou'll excuse me!!",
+      "text": "Oh! Y-yeah! Training, right! We totally \nhave \ntraining today! Right now! No time \nto volunteer, \nhuh?!",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "Thank you, Trainer. You really saved me \nback there...",
+      "text": "Whew, you're a lifesaver, Trainer. I \nthought I was \ndone for...",
       "choice_data_list": [
         "So, what were you doing?",
         "So, what were you doing?"
@@ -87,101 +87,101 @@
     },
     {
       "name": "Vodka",
-      "text": "No, actually, just the other day—"
+      "text": "Oh, I was just talkin' to Scarlet the other \nday, \nand..."
     },
     {
       "name": "Vodka",
-      "text": "You don't get it at all. When people talk \nabout cool, they mean someone like \nBrian-senpai or Gim-senpai.",
+      "text": "Yeesh. You wouldn't know \"cool\" if it hit \nyou over \nthe head. <i>Cool</i> is what you call \npeople like Brian \nor Big G.",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "Solitary, cool, strutting around like she \nowns the place? That vibe is just \nirresistible, ain't it?!",
+      "text": "They're lone wolves, makin' their own \npaths. That \ncold confidence of theirs is \njust the coolest!",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "You really are so simple-minded...",
+      "text": "I swear, you are <i>so</i> simple-minded.",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "If we're talking about being cool, Air \nGroove-senpai and Tachyon-san are plenty \ncool too, you know!",
+      "text": "Coolness is more nuanced. Like Air \nGroove or \nTachyon!",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "...And that's kind of how we ended up in \nan argument, you know?",
+      "text": "And that's how we ended up arguing \nover which \nof the older students were \ncoolest.",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "Come to think of it, I've never really \nlooked at either senior in terms of \nwhether they're 'cool' or not.",
+      "text": "It kinda got me thinkin', though. I've \nnever really \ntried to look at Air Groove \nor Tachyon as \"cool.\"",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "That's why I was taking another good look \nat it. You can't dismiss something without \nknowing anything about it, right?",
+      "text": "So I figured I'd watch 'em in action \nbefore I made \nany judgments, y'know?",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Just as I thought how dutiful she was, it \nseemed she wasn't the only one.",
+      "name": "Monologue",
+      "text": "Just as I'm thinking that's a mature way \nto bury \nthe argument, I catch sight of a \ncertain someone \nwho seems to have \nreached the same conclusion.",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "...I see. Brian-san has a side like that \ntoo...",
+      "text": "Wow... I never knew Brian had a side like \nthat to \nher.",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "\"I-It's not like I'm interested in what \nyou call 'cool', but I might as well check \nit out, right?\"",
+      "text": "N-not that I care what <i>you</i> consider cool, \nthough! \nI just spotted her by coincidence \nand was having \na look, is all.",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "...So, how were Air Groove-senpai and \nTachyon-san?",
+      "text": "A-anyways... what did you think of Air \nGroove \nand Tachyon?",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "Even I don't really get what you mean by \n'coolness,' but—",
+      "text": "I mean, I dunno what <i>you</i> of all people \nthink bein' \ncool means, but...",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "...Still, you've been super caring, and \nyou never gave up even when things went \nwrong...",
+      "text": "Uh, I guess Air Groove really looks after \nothers, \nand Tachyon turns failures into \nprogress.",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "I knew Scarlett would call it cool.",
+      "text": "So I can see why you'd think they're \ncool, I guess.",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "\"...I thought the same thing watching \nBrian and Gimlet.\"",
+      "text": "After watching Brian and Gimlet for a \nlittle while, \nI also could kinda see it.",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "I figured you'd say those two seniors are \nso cool.",
+      "text": "Why you would look up to them, I mean.",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "In other words—",
+      "text": "Huh. So basically...",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "It just means all our seniors are super \ncool!",
+      "text": "The older students are all super cool!",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "Haaah... Way to oversimplify things.",
+      "text": "<i>Sigh...</i> That's quite the \noversimplification.",
       "choice_data_list": [
         "Still, you're not wrong, so...",
         "I wanna look cool, too!",
@@ -190,7 +190,7 @@
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "Haaah... Way to oversimplify things.",
+      "text": "<i>Sigh...</i> That's quite the \noversimplification.",
       "choice_data_list": [
         "But it's not wrong.",
         "I want to be cool too!",
@@ -199,96 +199,96 @@
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "I mean, that's true if you sum it up like \nthat, but..."
+      "text": "On a superficial level, maybe."
     },
     {
       "name": "Vodka",
-      "text": "What about it? Doesn't change the fact \nthat it's cool, does it?",
+      "text": "Aw, c'mon, it's coolness, not rocket \nscience. Cool \nis cool!",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "There is! My respect for my senior isn't \nsomething that can be summed up in just a \nsingle word!",
+      "text": "At the very least, <i>I</i> have more respect for \nthe \nolder students than that! Lumping \neverything \ntogether as \"cool\" is so \nshallow!",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "What's wrong with calling a cool \nupperclassman cool?!",
+      "text": "Why? You got somethin' against callin' \ncool \npeople cool?!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "(BANG!!)",
+      "name": "Monologue",
+      "text": "<i>Bam!</i>",
       "choice_data_list": []
     },
     {
       "name": "Air Groove",
-      "text": "Will you cut it out and stop making a \nruckus in front of the student council \nroom already?!",
+      "text": "Stop making a racket! We can hear you \nfrom \ninside the student council room!",
       "choice_data_list": []
     },
     {
       "name": "Narita Brian",
-      "text": "Good grief...",
+      "text": "...Idiots.",
       "choice_data_list": []
     },
     {
-      "name": "Both",
-      "text": "I'm sorry...! I'm truly sorry...!",
+      "name": "Vodka & Scarlet",
+      "text": "Whoops, sorry, guys! \nOh no, I'm so sorry!",
       "choice_data_list": []
     },
     {
       "name": "Air Groove",
-      "text": "...Always bickering, you two. Go inside \nand eat something sweet to calm down.",
+      "text": "Sometimes, I think it would <i>actually</i> kill \nthe two of \nyou to get along... C'mon, \ninto the council room \nwith you both. \nYou're not leaving until you have a \nsnack and calm down.",
       "choice_data_list": []
     },
     {
       "name": "Narita Brian",
-      "text": "Just shut up and eat.",
+      "text": "Yeah. Just shut up and have something \nsweet. \nThat'll fix things.",
       "choice_data_list": []
     },
     {
-      "name": "Both",
-      "text": "Ah, thank you very much...?",
+      "name": "Vodka & Scarlet",
+      "text": "...Um, thanks?",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Afterward, the two were left perplexed by \nthe unusually gentle treatment they \nreceived.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Vodka",
-      "text": "Trainer's already plenty cool, right?",
+      "name": "Monologue",
+      "text": "With that, Air Groove and Brian drag \ntheir juniors \naway and shower them in \ntreats.",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "She gives crisp instructions and she's \nsuper smart!! Seeing her try her best is \njust so damn cool!",
+      "text": "Hey now, you're already cool!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Vodka",
+      "text": "You always know exactly how to make \nmy running \nbetter, and you're super \nsmart! And you always \nwork super hard! \nYou're the coolest!",
       "choice_data_list": []
     },
     {
       "name": "Daiwa Scarlet",
-      "text": "How can you just rattle off such cheesy \nlines with a straight face...?",
+      "text": "I don't know how you rattle all that \nmushy praise \noff with a straight face...",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "Huh? Sweet...? ...Aah?!",
+      "text": "Mushy? Wh-what do you mean mushy?",
       "choice_data_list": []
     },
     {
       "name": "Vodka",
-      "text": "\"T-T-T-That's not what I meant at all!! \nWhat the heck are you saying out of \nnowhere!?\"",
+      "text": "I-I didn't... I didn't mean it like that! Quit \nmakin' \nthings weird!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "After that, the two of them started \nbickering all over again. It was great to \nsee they were as close as ever. And they \nlived happily ever after♪",
+      "name": "Monologue",
+      "text": "The pair continue the spirited chat for a \ngood \nlong while. The way they adore \ntheir role models \nshows they really are \non the same wavelength. ♪",
       "choice_data_list": []
     },
     {
-      "name": "Both",
-      "text": "Nothing about this is worth celebrating!!",
+      "name": "Vodka & Scarlet",
+      "text": "Take! That! <i>Back!</i>",
       "choice_data_list": []
     }
   ]

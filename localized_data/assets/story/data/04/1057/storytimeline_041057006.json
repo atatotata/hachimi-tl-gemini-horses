@@ -1,12 +1,14 @@
 {
   "title": "Expressing the Impossible",
+  "no_wrap": true,
   "text_block_list": [
     {
-      "text": "It was a day off, and having some rare free time on my hands, \nI was about to head toward the station area when..."
+      "name": "Monologue",
+      "text": "By some miracle, I have more time than I \nknow what to do with this \nweekend, so I \nhead out to the station."
     },
     {
       "name": "???",
-      "text": "Oh, are you heading out too?"
+      "text": "Oh, you heading out too?"
     },
     {
       "name": "Mr. C.B.",
@@ -16,11 +18,12 @@
       ]
     },
     {
-      "text": "Out of nowhere, Mr. C.B. dropped down from a tree...!"
+      "name": "Monologue",
+      "text": "Mr. C.B. swoops down from a tree!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Nice weather today, perfect for going out. \nWhere are you off to?",
+      "text": "Nice weather, huh? Perfect for a day out. \nSo, where you going?",
       "choice_data_list": [
         "Just by the station... How about you?",
         "Just by the station... How about you?"
@@ -28,135 +31,143 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Me? Well, I'm—"
+      "text": "Me? I..."
     },
     {
-      "text": "Right then, a certain past event flashed through my mind."
+      "name": "Monologue",
+      "text": "It's then that I'm reminded of what \nhappened the other day."
     },
     {
-      "text": "Mr. C.B. searching for a place to lift her spirits for vocal lessons. \nWith every place we visited, I felt like I caught a glimpse of her artistic sensibility—"
+      "name": "Monologue",
+      "text": "She had gone looking for a spot where she \ncould put her heart into \nher singing \nlessons."
     },
     {
-      "text": "Even if I couldn't read her mind back then, \nmaybe today, I could finally figure it out!",
+      "name": "Monologue",
+      "text": "Though her behavior confused me at first, I \nfeel like I got a glimpse \nof how she thinks. \nI bet I could read her like a book now!",
       "choice_data_list": [
         "I know, let me guess your destination!"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Huh...?"
+      "text": "Huh?"
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Hahaha! Now that sounds fun! \nSure, let's see you guess it!",
+      "text": "Haha! Yeah, that sounds fun! All right, \nthen, shoot!",
       "choice_data_list": [
         "Alright, got it!",
         "Okay, deal!"
       ]
     },
     {
-      "text": "And so, a guessing game for Mr. C.B.'s destination \nbegan...!"
+      "name": "Monologue",
+      "text": "Our guessing game begins!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ahahaha! Oops, my bad! \nI drove the wrong way!"
+      "text": "Ahaha! Wait, crap! I went backwards!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "I'll have to get Maruzen to give me driving lessons sometime. \nStill, that was a blast!"
+      "text": "Guess I'll have to get driving pointers from \nMaruzen next time. That \nwas fun, though!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Scored some sweet prizes, and even got snacks out of it! \nMan, it's been ages since I had sauce-flavored dagashi!",
+      "text": "Even got an unexpected souvenir for the \nroad, and some snacks! It's \nbeen a minute \nsince I had these brown sauce chips!",
       "choice_data_list": [
         "Glad you managed to win so much!",
         "Glad we managed to win so much!"
       ]
     },
     {
-      "text": "An arcade where you can escape the ordinary. \nShe seems to be having a wonderful time. Which means this has to be—!"
+      "name": "Monologue",
+      "text": "An arcade's always a fun escape from the \neveryday, and she seems to \nbe enjoying \nherself. Which means, this could be..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Too bad, though. This isn't the place. \nNice line of thought, though!"
+      "text": "But unfortunately, this wasn't the place. \nYou're on the right track, \nthough!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Here's a hint, then! I was bored, \nso I was thinking, 'I wanna have some fun~.'",
+      "text": "Okay, how about a hint? I was bored, so I \nwanted to have a fun time.",
       "choice_data_list": [
         "A place to have fun, you say...!"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Phew, that was a lot of walking! \nThe giant maze was pretty neat!",
+      "text": "Phew, we really got our steps in! The giant \nmaze was a good pick!",
       "choice_data_list": [
         "Refusing to leave until you've explored every single path..."
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Well, you've gotta wonder what's down the road not taken, right? \nThanks to that, I got to see every single doll at all the dead ends!"
+      "text": "What, you don't get curious about the \nroad not taken? Plus, we got to \nsee all the \ndolls at the dead ends!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Hey, let's hit the drop tower next. \nPlummeting straight down from up high! You don't get a view like that unless you're a hawk!"
+      "text": "Hey, let's go to the drop tower next. \nNothing like a free fall from high \nup! Gives \nyou a taste of what it's like to be a hawk!"
     },
     {
-      "text": "She seems to be enjoying the amusement park to the fullest. \nSeeing her this happy gave me a good feeling, but—",
+      "name": "Monologue",
+      "text": "She's making the most of our visit to the \namusement park, which gives \nme \nconfidence.",
       "choice_data_list": [
         "Is this the right place?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Hm? Nope, strike two!"
+      "text": "Hm? Nope, nice try!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Now then, what's next? \nWhere are you gonna take me next? Ahaha!",
+      "text": "So, now what? I can't wait to see where \nyou'll take me next. Ahaha!",
       "choice_data_list": [
         "Ugh..."
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Alright, one more hint! \nIt's not very far away.",
+      "text": "Okay, one more hint! It's not very far out.",
       "choice_data_list": [
         "In that case...!"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Phew, thanks for the meal~!"
+      "text": "Mmm, thank the gods for the food here."
     },
     {
       "name": "Mr. C.B.",
-      "text": "The croquettes here really are delicious. \nI pick some up on the way home every now and then to eat with yuzu kosho.",
+      "text": "You know, I don't think I'll ever get tired \nof these croquettes. \nSometimes I get one \nto go and eat it with yuzu pepper paste.",
       "choice_data_list": [
         "Instead of sauce?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah, it gives it a nice tangy kick... Wait, you've got \ncroquette crumbs all over your mouth! Ahaha!"
+      "text": "Nah, I like that refreshing kick you get. \nWait, your mouth—you have a \nbreadcrumb \nmustache! Ahaha!"
     },
     {
-      "text": "Hurriedly wiping my mouth, seeing her having so much fun made me certain. \nClose to the academy, grab-and-go snacks, and mingling with shopkeepers.",
+      "name": "Monologue",
+      "text": "Seeing her laugh as I scramble to wipe my \nmouth, I grow convinced. \nIt's close to \nschool, has good food, and you get to \nchat with all the \nshop owners.",
       "choice_data_list": [
         "Is this the right place?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Aww, too bad."
+      "text": "Mmm, no."
     },
     {
-      "text": "Wrong again... In the end, I spent her entire day off \nwithout bringing her to the place she wanted to go."
+      "name": "Monologue",
+      "text": "Another swing and a miss. I've now eaten \nup her entire day without \ntaking her where \nshe wanted to go."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Don't look so down. \nIt's not like I didn't have fun, you know?",
+      "text": "No need to get so down about it. Don't \nget me wrong—I had a lot of \nfun.",
       "choice_data_list": [
         "But you had somewhere else you originally wanted to go, right?",
         "But you had somewhere else you originally wanted to go, didn't you?"
@@ -164,70 +175,72 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ahaha... If you worry about it like that, \nit's just gonna make me feel bad."
+      "text": "Ahaha... You feeling bad about that has \ngot me feeling bad too."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Alright, let me take you to the correct place."
+      "text": "So, how about I show you the right \nanswer?"
     },
     {
-      "text": "Following Mr. C.B., we ended up \nright back at the school gates where we first met."
+      "name": "Monologue",
+      "text": "I follow C.B. only to end up at the school \ngates, right back where we \nstarted."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Right here. This is the answer.",
+      "text": "Right here. This was the right answer.",
       "choice_data_list": [
         "...What do you mean?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "I never had a destination in mind. \nI just stepped outside with nowhere to go."
+      "text": "I hadn't decided where to go. I just \nstepped outside, nowhere \nparticular in \nmind."
     },
     {
       "name": "Mr. C.B.",
-      "text": "I just climbed up that tree, looked at the scenery, \nand wondered if there was anything interesting around~."
+      "text": "To start, I climbed a tree and looked \naround, trying to find \nsomewhere that \nlooked fun."
     },
     {
       "name": "Mr. C.B.",
-      "text": "And then, you came along.",
+      "text": "And that's when you showed up.",
       "choice_data_list": [
         "So you mean there was no right answer all along...?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "No, there was a proper 'right answer.' \nBecause you came up with something so interesting."
+      "text": "No, there was. Because you had a fun idea."
     },
     {
       "name": "Mr. C.B.",
-      "text": "I had a great time. Tagging along while you racked your brain, \nand playing together wherever we went!"
+      "text": "I had a good time. Following you around \nas you racked your brain, \nhanging out \nwherever you took me..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "I wanted to have a fun time, \nand you gave me exactly that."
+      "text": "I was looking for a fun time, and you gave \nme just that."
     },
     {
       "name": "Mr. C.B.",
-      "text": "So that means this very spot where I ran into you \nwas the right place all along!"
+      "text": "So this spot where we bumped into each \nother was the right answer!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Convinced?",
+      "text": "Make sense?",
       "choice_data_list": [
         "That feels kinda like cheating...!"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ahaha! Honestly, I think so too! \nStill, let's do the guessing game again sometime!"
+      "text": "Ahaha! You know what, I agree! But hey, \nwe should do this \nagain—Guess the \nDestination!"
     },
     {
-      "text": "A wave of relief washed over me alongside my exhaustion. \nKnowing that I truly managed to show Mr. C.B. a good time."
+      "name": "Monologue",
+      "text": "I'm a bit miffed, but also relieved to hear \nthat she had a fun time."
     },
     {
-      "text": "And once again, I was reminded that she's a true free spirit, \nand completely unpredictable."
+      "name": "Monologue",
+      "text": "She really is a free spirit, but I also begin \nto see that there's more to \nher than meets \nthe eye."
     }
-  ],
-  "no_wrap": true
+  ]
 }

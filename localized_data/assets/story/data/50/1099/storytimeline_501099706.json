@@ -2,13 +2,13 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "",
-      "text": "On this day, I came to the zoo with Hokko \nTarumae.",
+      "name": "Monologue",
+      "text": "Hokko Tarumae and I have come to the \nzoo \ntogether.",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "…………。",
+      "text": "...",
       "choice_data_list": [
         "Is something wrong?",
         "What's wrong?"
@@ -16,122 +16,122 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Ah, no... Actually, it's about \nyesterday..."
+      "text": "Ah, it's nothing, really... I was just \nthinking about \nsomething that happened \nyesterday..."
     },
     {
       "name": "Copano Rickey",
-      "text": "Ooh, you're going to the zoo tomorrow? In \nthat case, let's check your directional \nfortune!",
+      "text": "Ooh, you're going to the zoo? Then let \nme look \nup the lucky direction for you!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Here we go again. It's not like I'm going \nthere looking for good luck or anything...",
-      "choice_data_list": []
-    },
-    {
-      "name": "Copano Rickey",
-      "text": "Ah! You did it, Tarumae! A totally \nauspicious direction, without a doubt!!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Hokko Tarumae",
-      "text": "Huh...?",
+      "text": "There you go again. It's not like I'm \ngoing there to \nincrease my luck or \nanything, so you don't have \nto—",
       "choice_data_list": []
     },
     {
       "name": "Copano Rickey",
-      "text": "It looks like the absolute best \ndestination. Our luck might improve and \nbring good fortune our way!",
+      "text": "Oh! Good news, Tarumae! The zoo's in a \nlucky \ndirection!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "*sigh*... There you go again with those \nunscientific things...",
+      "text": "What?",
+      "choice_data_list": []
+    },
+    {
+      "name": "Copano Rickey",
+      "text": "It looks like it's the perfect place for you \nto visit \ntomorrow. With such good luck, \nsomething \nwonderful might just happen \nto you!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "And that's how it was, which is why I \nended up on guard...",
+      "text": "<i>Sigh...</i> That's so unscientific...",
+      "choice_data_list": []
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "Anyway, that whole conversation has \nhad me on \nmy guard all day...",
       "choice_data_list": [
         "If it's a good thing, why not just believe \nit?"
       ]
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I'll think about that once we see the \nresults."
+      "text": "Hm, I don't know... I suppose I'll just see \nhow \nthings go."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Come now, let's just enjoy ourselves. It \nis our day off, after all!",
+      "text": "But never mind that! Let's have some \nfun! It's our \nday off, after all!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "And so, I walked around the zoo with Hokko \nTarumae, but...",
-      "choice_data_list": []
-    },
-    {
-      "name": "Hokko Tarumae",
-      "text": "Seeing animals up close really hits \ndifferent. I enjoyed myself completely.",
+      "name": "Monologue",
+      "text": "And so, Hokko Tarumae and I walk \naround the \nzoo's various enclosures \ntogether.",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"...Still, nothing particularly good ended \nup happening. I'll have to report back to \nRickey...\"",
-      "choice_data_list": []
-    },
-    {
-      "name": "Zoo Staff",
-      "text": "Um... Aren't you Hokko Tarumae-san?",
+      "text": "Seeing the animals up close and \npersonal like that \nwas incredible! It \ndefinitely beats seeing pictures \nof them. \nThat was a lotta fun.",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Huh? Ah, yes! That's right, but...!",
+      "text": "But other than that, nothing especially \ngood \nhappened. I'm gonna have to tell \nRickey that her \nprediction was off...",
       "choice_data_list": []
     },
     {
-      "name": "Zoo Staff",
-      "text": "I knew it! I saw your event in front of \nthe station before!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Zoo Staff",
-      "text": "You were singing wild bird songs back \nthen, weren't you?",
+      "name": "Zoo Staff Member",
+      "text": "Um, excuse me... Are you Hokko \nTarumae?",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I sang! Tomakomai has the best spot for \nbirdwatching!",
+      "text": "Oh! Y-yes, I am!",
       "choice_data_list": []
     },
     {
-      "name": "Zoo Staff",
-      "text": "I knew it...! Um, the truth is, we're \nopening a wild bird viewing spot in the \npark, and we were looking for a guest!",
+      "name": "Zoo Staff Member",
+      "text": "I knew it! I saw you at an event a while \nago, by \nthe station!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Zoo Staff Member",
+      "text": "You were singing a song about wild \nbirds, right?",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I-If that's the case! Please let me \nconsider it favorably!",
+      "text": "I was! I chose that as my subject because \nthere's \nan amazing place to go \nbird-watching in \nTomakomai!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Zoo Staff Member",
+      "text": "I thought so! Um... We're actually \nplanning on \nopening a bird-watching \nspot here, and we were \nthinking of \ninviting you as a guest!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Please, I'm counting on you...!",
+      "text": "R-really?! That sounds wonderful! I \nwould be \nhonored!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Hokko Tarumae",
+      "text": "I hope to work with you soon!",
       "choice_data_list": []
     },
     {
       "name": "Copano Rickey",
-      "text": "Ah, Tarumae! Are you on your way back from \nthe zoo?",
+      "text": "Hey, Tarumae! Are you on your way \nhome from \nthe zoo?",
       "choice_data_list": []
     },
     {
       "name": "Copano Rickey",
-      "text": "Hey, hey, how was your trip to the lucky \ndirection? Did your fortune go up?",
+      "text": "So? How did your outing to your lucky \nspot go? \nDid anything good happen?",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "……Ugh.",
+      "text": "...were right.",
       "choice_data_list": []
     },
     {
@@ -141,37 +141,37 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "It went up! In truth, it was just good \nluck, though... Looking solely at the \nresults, you were right...",
+      "text": "You were right! All things considered, \ntoday <i>was</i>\nlucky, so I guess you were \nright...",
       "choice_data_list": []
     },
     {
       "name": "Copano Rickey",
-      "text": "Right, right? See? My feng shui really is \namazing!!",
+      "text": "I knew it! See? My feng shui is great!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "I-It's only been one time. There's a much \nhigher chance this was just a fluke...",
+      "text": "You were only right this one time! I'd say \nthis was \nmore of a coincidence than \nanything.",
       "choice_data_list": []
     },
     {
       "name": "Copano Rickey",
-      "text": "Well then, I'll read your fortune again! \nIf it comes true, you'll finally believe \nme this time, right?",
+      "text": "Then I'll check your luck again! Will you \nbelieve \nme if I'm right a second time?",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "\"If you could just be a bit more specific. \nLike exactly what time and where it'll \nhappen...!\"",
+      "text": "If you're more specific about your \nprediction, \nmaybe. Like you have to tell \nme when and where \nsomething's gonna \nhappen!",
       "choice_data_list": []
     },
     {
       "name": "Copano Rickey",
-      "text": "That's basically a prophecy at this point.",
+      "text": "But that's just predicting the future!",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "If you keep it vague, anything can sound \nlike a hit, right? I won't believe it \nunless you're specific.",
+      "text": "If you're ambiguous enough, any \nprediction can \nbe \"right.\" I'm not gonna \nput my trust in anything \nlike that.",
       "choice_data_list": [
         "You're so stubborn...",
         "You have a point.",
@@ -180,7 +180,7 @@
     },
     {
       "name": "Hokko Tarumae",
-      "text": "If you keep it vague, anything can sound \nlike a hit, right? I won't believe it \nunless you're specific.",
+      "text": "If you're ambiguous enough, any \nprediction can \nbe \"right.\" I'm not gonna \nput my trust in anything \nlike that.",
       "choice_data_list": [
         "You're stubborn, huh.",
         "You've got a point.",
@@ -189,36 +189,36 @@
     },
     {
       "name": "Copano Rickey",
-      "text": "Right~..."
+      "text": "Tell me about it..."
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Oh come on, please just call it \nlogical...!",
+      "text": "That sounds so negative! At least say I'm \nbeing \nlogical!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "Continuing their cheerful banter, the \nthree of them headed on their way home.",
+      "name": "Monologue",
+      "text": "Their friendly banter continues as we all \nwalk \nhome together.",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "Right? Don't you think so too, Tore-san?",
+      "text": "See? Even Tore-san thinks I have a point!",
       "choice_data_list": []
     },
     {
       "name": "Copano Rickey",
-      "text": "Ehh~, but feng shui isn't really supposed \nto work like that...",
+      "text": "Aw, c'mon... But that's not what feng \nshui is \nabout...",
       "choice_data_list": []
     },
     {
       "name": "Hokko Tarumae",
-      "text": "In that case, I shall also proceed with \nthe same stance as before!",
+      "text": "Then I'm not gonna be changing my \nstance!",
       "choice_data_list": []
     },
     {
-      "name": "",
-      "text": "\"Neither side gave an inch, and just like \nalways, it ended in a draw.\"",
+      "name": "Monologue",
+      "text": "Neither side gives in, and, as always, \nthings end in \na stalemate.",
       "choice_data_list": []
     }
   ]
