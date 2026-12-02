@@ -3,39 +3,39 @@
   "text_block_list": [
     {
       "name": "Special Week",
-      "text": "...*sigh*~~. A makeup exam, huh..."
+      "text": "<i>Sigh...</i> Not a makeup test..."
     },
     {
       "name": "Mejiro Dober",
-      "text": "...Spe? What's wrong?"
+      "text": "Spe? What's wrong?"
     },
     {
       "name": "Special Week",
-      "text": "Huh?! Ah... Dober-san. Umm, well..."
+      "text": "Agh! Oh, it's you, Dober. Well, um..."
     },
     {
       "name": "Special Week",
-      "text": "I got a failing grade on my last test, so \nI have to take a makeup exam. But I'm \ntotally falling behind on preparing for \nit..."
+      "text": "I flunked my last test, so I have to redo \nit. But I \nhave no idea how to prepare for \nit..."
     },
     {
       "name": "Special Week",
-      "text": "Even looking back over my class notes \nmakes no sense at all... Ahhh~~, what \nshould I do?!"
+      "text": "Going through my notes hasn't helped \neither. \nUrk... I'm so going to flunk this \ntoo!"
     },
     {
       "name": "Mejiro Dober",
-      "text": "...I kept my old notebooks from back \nthen... Do you want them?"
+      "text": "I have some old notes that you can use, \nif you'd \nlike. Would you like to borrow \nthem?"
     },
     {
       "name": "Mejiro Dober",
-      "text": "I should have marked the sections likely \nto appear on the exam, so they might be \nhelpful."
+      "text": "I highlighted every section that's likely \nto show up \non the test, so it should \nmake studying a bit \neasier for you."
     },
     {
       "name": "Special Week",
-      "text": "Are you sure?! Thank you so much!"
+      "text": "Can I really borrow your notes?! Thank \nyou so \nmuch!"
     },
     {
       "name": "Special Week",
-      "text": "You're my academic savior, Dober-san! \nThanks to you, I feel like I can give it \nmy all!"
+      "text": "You're a lifesaver, Dober! I feel so much \nbetter \nand ready to try my best again, \nand it's all thanks \nto you!"
     },
     {
       "name": "Mejiro Dober",
@@ -43,50 +43,54 @@
     },
     {
       "name": "Mejiro Dober",
-      "text": "(Giving it her all thanks to me... huh.)"
+      "text": "(She feels like she can try her best again \nthanks \nto me, huh?)"
     },
     {
       "name": "Mejiro Dober",
-      "text": "Yeah. ...She went out of her way to ask me \nfor help, after all. I have to support her \nproperly."
+      "text": "Well, since I offered her my help, I \nshould make \nsure I see her endeavor \nthrough to the end."
     },
     {
       "name": "Mejiro Dober",
-      "text": "Would this reference book be good? No, \nthis one has more detailed explanations... \nRight, I'll prepare highlighters too."
+      "text": "Maybe this would be good for \nreference... No, this book \nhas more \nin-depth explanations. Oh, I should get \nsome \nhighlighters ready too."
     },
     {
-      "text": "When I entered the library, Mejiro Dober \nwas sitting at a study desk. In front of a \npile of reference books, she was spreading \nout a notebook and checking it."
-    },
-    {
-      "name": "Mejiro Dober",
-      "text": "This is an important point. Let's box it \nin red. For the commentary, I'll cite the \none on this page..."
+      "name": "Monologue",
+      "text": "When I enter the library, I notice Mejiro \nDober \nsitting at a study desk. She's \nevidently hard at \nwork with reference \nbooks piled high and several \nnotebooks \nlaid open around her."
     },
     {
       "name": "Mejiro Dober",
-      "text": "...Hmm. Is this enough? Maybe I can \nimprove it a bit more... Ah."
+      "text": "I'd better mark this part in red since it's \npretty \nimportant, then cite the \nexplanation on this \npage..."
     },
     {
-      "text": "Mejiro Dober's elbow bumped into the \nstacked reference books, causing them to \ncollapse and fall. I picked them up and \nhanded them to her.",
+      "name": "Mejiro Dober",
+      "text": "Hm, I wonder if this will be enough? \nMaybe I \nshould tweak things a little \nmore—oops."
+    },
+    {
+      "name": "Monologue",
+      "text": "Mejiro Dober accidentally elbows a \nbook stack, \nand the tower tumbles off \nthe desk. I pick up the \nbooks from the \nfloor and hand them back to her.",
       "choice_data_list": [
         "...Reference books for junior high?"
       ]
     },
     {
       "name": "Mejiro Dober",
-      "text": "...! ...They're for a junior. I promised \nto lend her my notes, so I'm rewriting and \nsummarizing them."
+      "text": "...I'm helping an underclassman. I offered \nto give \nher my notes, so I'm reorganizing \nthem."
     },
     {
       "name": "Mejiro Dober",
-      "text": "Sorry, thank you...! Yeah, they're for a \njunior. I promised to lend my notes, so \nI'm summarizing them again."
+      "text": "Sorry, and thanks for picking them up \nfor me! I \npromised to lend my notes to \nan underclassman, \nso I'm just quickly \nreorganizing them."
     },
     {
-      "text": "Looking closely, meticulous explanations \nhad been added to make the content easier \nto understand. The handwriting was also \nneat, conveying the writer's sincerity.",
+      "name": "Monologue",
+      "text": "On closer inspection, everything has \nbeen \nannotated with concise \nexplanations. Her \nsincerity and desire to \nhelp said underclassman \ncomes through \nclearly in her neat handwriting.",
       "choice_data_list": [
         "You've been incredibly thorough.",
         "You've been remarkably thorough."
       ]
     },
     {
-      "text": "Looking closely, meticulous explanations \nhad been added to make the content easier \nto understand. The handwriting was also \nneat, conveying the writer's sincerity.",
+      "name": "Monologue",
+      "text": "On closer inspection, everything has \nbeen \nannotated with concise \nexplanations. Her \nsincerity and desire to \nhelp said underclassman \ncomes through \nclearly in her neat handwriting.",
       "choice_data_list": [
         "That's very meticulous.",
         "That's very meticulous, isn't it?"
@@ -94,15 +98,15 @@
     },
     {
       "name": "Mejiro Dober",
-      "text": "Not really... this much is normal, isn't \nit?"
+      "text": "Not really... This is just the standard."
     },
     {
       "name": "Mejiro Dober",
-      "text": "You think so? I feel like doing this much \nis pretty standard, though..."
+      "text": "You really think so? I always thought \nthis was the \nstandard..."
     },
     {
       "name": "Mejiro Dober",
-      "text": "...Or rather, maybe having written too \nmuch makes it harder to read...",
+      "text": "Urgh... Maybe I went too far with the \nannotations. \nWhat if it's too hard to \nunderstand now?",
       "choice_data_list": [
         "I think adding drawings would make it easy \nto understand!",
         "How about explaining it to her verbally?"
@@ -110,7 +114,7 @@
     },
     {
       "name": "Mejiro Dober",
-      "text": "...Or rather, maybe having written too \nmuch makes it harder to read...",
+      "text": "Urgh... Maybe I went too far with the \nannotations. \nWhat if it's too hard to \nunderstand now?",
       "choice_data_list": [
         "I think adding pictures would make it easier to understand!",
         "Why not try explaining it out loud?"
@@ -118,42 +122,43 @@
     },
     {
       "name": "Mejiro Dober",
-      "text": "Drawings, huh... True, adding some \nillustrations might make the points stand \nout."
+      "text": "Illustrations... Hmm, that would certainly \nhelp \nbreak up the text."
     },
     {
       "name": "Mejiro Dober",
-      "text": "Drawings, huh... You're right. True, \nadding some illustrations might make \nthings stand out."
+      "text": "Illustrations... I think you're right, that \nwould \ndefinitely help break up the text."
     },
     {
       "name": "Mejiro Dober",
-      "text": "...I'll give it a try. Um... thanks."
+      "text": "I'll give that a shot.\n...Thanks for the \nhelp, I guess."
     },
     {
       "name": "Mejiro Dober",
-      "text": "Yeah. I'll give it a shot. Thank you."
+      "text": "I think I'll give it a go. Thank you for the \nadvice."
     },
     {
       "name": "Special Week",
-      "text": "I passed the makeup exam~~~!"
+      "text": "I passed my makeup test!"
     },
     {
       "name": "Special Week",
-      "text": "It's all thanks to your notes, Dober-san!! \nReally, truly, thank you so much~~!!"
+      "text": "I couldn't have done it without your \nhelp, Dober! \nThank you so, so, <i>sooo</i>\nmuch!"
     },
     {
       "name": "Special Week",
-      "text": "Your illustrations are so cute after all, \nDober-san! Studying was way more fun than \nusual!"
+      "text": "Your drawings were super cute! It made \nstudying \nway more fun!"
     },
     {
       "name": "Mejiro Dober",
-      "text": "No... passing was because you gave it your \nall, Spe. ...Well, I'm just glad I could \nhelp."
+      "text": "You're giving me too much credit... You \npassed \nbecause of your own hard work, \nSpe. Still, I'm \nglad I was able to help you \nout a little."
     },
     {
-      "text": "Afterwards, Mejiro Dober's illustrated \nnotes became rumored among the junior \nhorse girls as the \"Legendary Exam Prep \nNotes\"!"
+      "name": "Monologue",
+      "text": "Mejiro Dober's illustrated notes go on to \nbecome \nknown as the \"Legendary Test \nPrep Notes\" among \nthe junior students!"
     },
     {
       "name": "Mejiro Dober",
-      "text": "...Wouldn't she think I'm being \nmeddlesome?",
+      "text": "Won't she just think I'm being overly \nmeddlesome \nif I do that?",
       "choice_data_list": [
         "Being able to ask questions right on the \nspot is a great thing.",
         "Being able to ask questions right on the \nspot is a great thing."
@@ -161,7 +166,7 @@
     },
     {
       "name": "Mejiro Dober",
-      "text": "Hmm, but... Wouldn't that be overstepping \nmy bounds?",
+      "text": "Hm, but... I feel like that would be going \noverboard.",
       "choice_data_list": [
         "Being able to ask questions on the spot is a great thing.",
         "Being able to ask questions on the spot is a great thing."
@@ -169,41 +174,43 @@
     },
     {
       "name": "Mejiro Dober",
-      "text": "...True. In fact, that might actually be \nmore helpful...?"
+      "text": "That's true... Maybe it'd be better if I did \nthat."
     },
     {
       "name": "Mejiro Dober",
-      "text": "...True. In fact, that might actually be \nmore helpful...?"
+      "text": "That's true... Maybe it'd be better if I did \nthat."
     },
     {
       "name": "Mejiro Dober",
-      "text": "Well, um... I'll give it a try."
+      "text": "Well... I'll give it a go."
     },
     {
       "name": "Mejiro Dober",
-      "text": "...Thank you. I'll give it a try, then."
+      "text": "Thank you for the advice. I'll see how it \ngoes."
     },
     {
-      "text": "The next day, in the library, I saw Mejiro \nDober teaching Special Week."
+      "name": "Monologue",
+      "text": "The following day, I spot Mejiro Dober \ntutoring \nSpecial Week in the library."
     },
     {
       "name": "Special Week",
-      "text": "Dober-san, about this part in the \nnotebook... I don't quite get it..."
+      "text": "Dober, I don't really understand this \npart here..."
     },
     {
       "name": "Mejiro Dober",
-      "text": "That's an application of the formula I \nexplained earlier. Look, this part and \nthis part..."
+      "text": "Remember the practice question we just \nwalked \nthrough? What you have to do \nis..."
     },
     {
       "name": "Special Week",
-      "text": "Ah, I see! Your explanations are so easy \nto understand, Dober-san!"
+      "text": "Oh, it all makes sense now! Your \nexplanations are \nso easy to understand!"
     },
     {
       "name": "Mejiro Dober",
-      "text": "! N-No, not really... That's not true..."
+      "text": "...! \nCome now, there's no need to flatter \nme..."
     },
     {
-      "text": "Thanks to Mejiro Dober's explanations, \nSpecial Week's studies seemed to be \nprogressing smoothly."
+      "name": "Monologue",
+      "text": "Special Week is sure to make great \nprogress in \nher studies with Mejiro \nDober helping her."
     }
   ]
 }

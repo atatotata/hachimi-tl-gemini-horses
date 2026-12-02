@@ -1,152 +1,158 @@
 {
-    "no_wrap": true,
-    "text_block_list": [
-        {
-            "text": "It had been a while since I had become Zenno Rob Roy's trainer――"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "Good work today too. \nI'm looking forward to tomorrow also.",
-            "choice_data_list": [
-                "Good work……Ah"
-            ]
-        },
-        {
-            "text": "Thinking about it―― I reached for the documents sitting \non my desk. I had gathered these to use in future training.",
-            "choice_data_list": [
-                "Read these when you get a chance"
-            ]
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "Ah, okay! Thank you very much. \nI'll be sure to read them carefully."
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "…………"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "(There are so many books next to those documents…… they have book \ncovers on them but, if they're that thick, they must be some kind \nof technical training books)"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "(I've seen them yawning in the morning, \nso they must be staying up late studying them……)",
-            "choice_data_list": [
-                "Is something wrong?",
-                "Is something wrong?"
-            ]
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "Eh? ……Ah, S-sorry! Um, well……",
-            "choice_data_list": [
-                "If something's bothering you……"
-            ]
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "N-no no! I'm fine, don't worry about it. \nI just had something on my mind, that's all……!"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "(Oh no, I'm making them worry about me……!)"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "(……but, that's just how they are. Tore-san is \nalways worrying about me, and encouraging me)"
-        },
-        {
-            "text": "『Don't lose!』"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "……！！"
-        },
-        {
-            "text": "『You're the main character, Rob Roy!!』"
-        },
-        {
-            "text": "『You're the main character, Rob Roy!!』"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "(It's wasted on me…… isn't it?)"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "(But, they said I'm a 『Hero』)"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "……Hehe, ehehe."
-        },
-        {
-            "name": "Horsegirl A",
-            "text": "Oh, you're in a good mood～. \nRob Roy, did something good happen?"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "Ah…… S-sorry. \nUm, well…… I was laughing now because…… ummmm……"
-        },
-        {
-            "name": "Horsegirl A",
-            "text": "Wait, wait! Let me guess. Hmmm～……Ah! I got it～! \nYou found a funny book! It has to be that. So, was I right!?"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "……Fufuu. Well, the truth is――"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "And they often ask if something's troubling me. \nThey're always looking after me, they're a kind person."
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "And they're really studious. Today, they had a bunch of materials \ngathered up too. They're serious when it comes to training……"
-        },
-        {
-            "name": "Horsegirl A",
-            "text": "Ehh～! You're so lucky. \nI want to find a trainer like that too～!"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "Ehe, ehehe……"
-        },
-        {
-            "name": "Horsegirl A",
-            "text": "So someone like that really exists, huh…… that's amazing. \nAlmost like someone right out of a novel!"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "――――"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "That's true…… they're almost like someone from a novel, probably."
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "I mean, Tore-san is kind, hard-working, sincere…… they must be \nlike a hero, sticking to their beliefs and pushing forward――"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "……? Huh?"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "Just now…… \nI said 『They must be like a hero』……"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "(……I've always thought that Tore-san \nis \"that type of person\"…… but)"
-        },
-        {
-            "name": "Zenno Rob Roy",
-            "text": "Hmmmm～. I wonder though…… It's possible, \nthat I've been one-sidedly…… but…… hmmm……"
-        },
-        {
-            "text": "Zenno Rob Roy continued mumbling to herself while gazing at the \nsky from her window. That day, she was unable to find an answer."
-        }
-    ]
+  "no_wrap": true,
+  "text_block_list": [
+    {
+      "name": "Monologue",
+      "text": "One day, a while after I've officially \nbecome Zenno Rob Roy's \ntrainer..."
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Well, thank you for today. See you \ntomorrow for another session.",
+      "choice_data_list": [
+        "Good work……Ah"
+      ]
+    },
+    {
+      "name": "Monologue",
+      "text": "Suddenly remembering, I pick up a pile of \npapers from my desk. It's a \nsummary of our \ntraining schedule for the days ahead.",
+      "choice_data_list": [
+        "Read these when you get a chance"
+      ]
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Ah, certainly! Thank you. I'll have it \nmemorized in no time!"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "..."
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "(All those books on Trainer's desk... \nThey've got slip-on covers, but \njudging by \ntheir thickness, I'd say they're manuals for \ntraining.)"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "(I did notice Trainer yawning this \nmorning... These plans must've \ntaken all \nnight to prepare.)",
+      "choice_data_list": [
+        "Is something wrong?",
+        "Is something wrong?"
+      ]
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Hm? Oh, uh, sorry! It's only, well...",
+      "choice_data_list": [
+        "If something's bothering you……"
+      ]
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Oh, it's nothing! I'm fine, nothing to worry \nabout. You caught me \npondering to \nmyself, is all!"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "(Oh no... I made Trainer worry!)"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "(But... I suppose it's always been that way. \nTore-san is always watching \nout for me, \ngiving me the encouragement I need.)"
+    },
+    {
+      "name": "Monologue",
+      "text": "Don't give uuup!"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "...!"
+    },
+    {
+      "name": "Monologue",
+      "text": "You're the protagonist, Rob Roy!"
+    },
+    {
+      "name": "Monologue",
+      "text": "You're the protagonist, Rob Roy!"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "(It's almost a waste on someone like me... \nIsn't it?)"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "(But... a person like that called me a hero.)"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Hehe... hehehe."
+    },
+    {
+      "name": "Umamusume A",
+      "text": "Well, someone looks happy. Did \nsomething good happen or what, \nRob \nRoy?"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Ah... S-sorry. I just, well... I was laughing \nbecause, umm..."
+    },
+    {
+      "name": "Umamusume A",
+      "text": "Wait, wait! Let me guess. Hmmm... Ah! I've \ngot it! You found a really \ngood book! It \nhas to be that, right? Right?!"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Hehe... Actually, it's even better..."
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "And then Trainer asked me if anything was \nwrong. Isn't that the \nkindest, most \nconsiderate thing?"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "And they're very studious as well. Just \ntoday, they were so \nprofessional in our \nsession and prepared all these training \nmaterials."
+    },
+    {
+      "name": "Umamusume A",
+      "text": "Wow! That really is great. I wish I could \nfind a trainer like that!"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Heh, hehehe..."
+    },
+    {
+      "name": "Umamusume A",
+      "text": "So people like that really exist, huh? Your \ntrainer sounds amazing! \nLike a character \nstraight out of a novel!"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "..."
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Trainer really is... like a character from a \nbook."
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "I mean, Tore-san is kind, hard-working, sincere…… they must be \nlike a hero, sticking to their beliefs and pushing forward――"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "...Huh?"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Did I just say... they'd \"surely\" never stray?"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "(I really do think Tore-san is a person like \nthat, but...)"
+    },
+    {
+      "name": "Zenno Rob Roy",
+      "text": "Hmmm, I have to wonder... am I just \nimagining it? But... eurgh..."
+    },
+    {
+      "name": "Monologue",
+      "text": "Zenno Rob Roy stares out the window, lost \nin thought. She tries and \ntries but never \nreaches an answer."
+    }
+  ]
 }

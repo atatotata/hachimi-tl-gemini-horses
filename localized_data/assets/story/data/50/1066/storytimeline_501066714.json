@@ -2,29 +2,29 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "Twin Turbo got badly injured, so I rushed \nher to the infirmary.",
+      "name": "Monologue",
+      "text": "Twin Turbo suffers a major injury, so I \nrush her to \nthe infirmary.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Guuuuuh... It hurts...",
+      "text": "Nnngh... It really hurts...",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "She still looks in pain even after \ntreatment. What can I do to cheer her up—",
+      "name": "Monologue",
+      "text": "Even after her treatment, she's wincing. \nHow can I \nlift her spirits?",
       "choice_data_list": [
         "Let's find a way to cheer you up."
       ]
     },
     {
       "name": "Twin Turbo",
-      "text": "Then Turbo wants to run!!!"
+      "text": "Going running!"
     },
     {
       "name": "Twin Turbo",
-      "text": "Turbo won't lose to the pain! Turbo wants \nto win the next race!!",
+      "text": "I don't wanna lose to the pain! I wanna \nwin the \nnext race!",
       "choice_data_list": [
         "In that case, let's take a break for a \nwhile.",
         "As long as you don't push yourself too \nhard..."
@@ -32,83 +32,83 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Why, why, whyyy! Running always cheers me \nup!",
+      "text": "But <i>whyyy?!</i> I'll feel tons better if I go \nrunning!",
       "choice_data_list": [
         "Turbo can easily catch back up once she's recovered."
       ]
     },
     {
       "name": "Twin Turbo",
-      "text": "So true!! Good job, Trainer!"
+      "text": "Hey, good point! You're so smart, \nTrainer!"
     },
     {
       "name": "Twin Turbo",
-      "text": "Yeah! Turbo is amazing, so I can take a \nbreak and win right after!",
+      "text": "Yeah! I'm so awesome that I can just rest \nup and \nthen win right away!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "And so, Twin Turbo had to take a break and \nrest for a while...",
-      "choice_data_list": []
-    },
-    {
-      "name": "Twin Turbo",
-      "text": "Got it!! Turbo will do her best!!",
+      "name": "Monologue",
+      "text": "And that is how I convince Twin Turbo to \ntake \nsome time off to recuperate...",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "...By the way, how much is \"impossible\"?",
-      "choice_data_list": []
-    },
-    {
-      "name": "Narrator",
-      "text": "Feeling uneasy, I explained the limits of \nnot pushing herself and started with light \nrehabilitation—",
+      "text": "Gotcha! I'll do my best!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Gyaaah!!",
+      "text": "...But um, how hard is too hard?",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "While feeling vaguely concerned, I \nexplain what a \nhealthy amount of \nexercise would look like, and \nTwin \nTurbo begins her rehabilitation.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Ugh... My Turbo engine might be broken...",
+      "text": "Gyah!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "B-But Turbo won't give up over something \nlike th—",
+      "text": "Ugh... I think I might have turbo engine \nfailure...",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Ow ow ow ow!!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Narrator",
-      "text": "I hastily put a stop to her rehab and had \nher rest. However, it would take a long \ntime before she could return...",
+      "text": "B-but this won't stop me from—",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "1……2……3……4……！",
+      "text": "OWWWIIIEEEE!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "I immediately step in to stop her from \nexercising \nand have her rest up. \nUnfortunately, however, it \ntakes her a \nlong time to fully recover...",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Vroooooom! The Turbo Engine is in top \ngear!",
+      "text": "One... Two... Three... Four!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "If I'm with you, Trainer, we can keep \ngoing without ever stopping!!",
+      "text": "VROOOM! My turbo engines are \npurring!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Thanks to Twin Turbo's proactive \nrehabilitation, she made a smooth return \nafterward.",
+      "name": "Twin Turbo",
+      "text": "As long as I'm with you, Trainer, I can \nkeep going \nand going!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Monologue",
+      "text": "Twin Turbo takes charge of her rehab \nand soon \nrecovers without any setbacks.",
       "choice_data_list": []
     }
   ]
