@@ -12,8 +12,8 @@ CHECKPOINT_PATH = r"G:\Games\steamapps\common\UmamusumePrettyDerby_Jpn\gemini_ho
 ENV_PATH = r"C:\Users\Ota\.omniroute\.env"
 API_URL = "http://127.0.0.1:20128/v1/chat/completions"
 
-PRIMARY_MODEL = "antigravity/gemini-3.8-flash-tiered"
-FALLBACK_MODEL = "antigravity/gemini-3.8-flash-tiered"
+PRIMARY_MODEL = "antigravity/gemini-4-hydrogen-low"
+FALLBACK_MODEL = "antigravity/gemini-4-hydrogen-low"
 EFFORT = "low"
 
 def get_api_key():
