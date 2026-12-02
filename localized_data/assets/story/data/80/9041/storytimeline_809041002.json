@@ -2,7 +2,8 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "text": "When I visited the VR space to prepare for \na mock race using the simulator..."
+      "name": "Monologue",
+      "text": "I enter the VR space to prepare for an \nupcoming \nscrimmage using the simulator."
     },
     {
       "name": "Godolphin Barb",
@@ -13,27 +14,29 @@
     },
     {
       "name": "Godolphin Barb",
-      "text": "I have devised an efficient sprinting form \nbased on accumulated data. I would like to \nverify it—could I trouble you to measure \nmy time, desu wa?",
+      "text": "I thought of a more efficient sprinting \nstride \nbased on my accumulated \nknowledge. I'd like to \ntest it out, so \nwould you mind timing me?",
       "choice_data_list": [
         "Of course!"
       ]
     },
     {
       "name": "Godolphin Barb",
-      "text": "Fufu, thank you. Then I shall leave it in \nyour capable hands."
+      "text": "Hehe, thank you. Let's get started, then."
     },
     {
       "name": "Godolphin Barb",
-      "text": "Haaah――!!"
+      "text": "Haaah!"
     },
     {
-      "text": "Godolphin Barb dashed like the wind. It \nwas certainly faster compared to \nconventional running forms. However, when \nshe tried to take the corner――",
+      "name": "Monologue",
+      "text": "Godolphin Barb runs like the wind. Her \nstride \ndoes seem to be faster than \nbefore, but when she \nrounds the \ncorner...",
       "choice_data_list": [
         "(Is only her upper body leaning \ninward...?)"
       ]
     },
     {
-      "text": "Like that, she couldn't maintain balance \nand her center of gravity wavered. It \nwould also cause power loss in her run. It \ncould hardly be called an efficient \nrunning form, but..."
+      "name": "Monologue",
+      "text": "She's bound to lose balance, which in \nturn will \nslow her down. This doesn't \nseem very efficient..."
     },
     {
       "name": "Godolphin Barb",
@@ -45,66 +48,69 @@
     },
     {
       "name": "Godolphin Barb",
-      "text": "My... Which part was not quite right, \nspecifically?"
+      "text": "Oh... what in particular needed \nimprovement?"
     },
     {
-      "text": "I told her that only her upper body had \ntilted inward. I suggested that keeping \nher body straight and shifting her center \nof gravity further inward would better \nmaintain her speed."
-    },
-    {
-      "name": "Godolphin Barb",
-      "text": "...Fufu, very well done, desu wa."
+      "name": "Monologue",
+      "text": "I suggest that, in order to maintain \nspeed, she \nshould shift her center of \ngravity to the inside \nwhile keeping her \nbody upright."
     },
     {
       "name": "Godolphin Barb",
-      "text": "It is just as you say. During that \ncornering just now, I tilted only my upper \nbody while leaving my center of gravity \nunmoved.",
+      "text": "Hehe, well done."
+    },
+    {
+      "name": "Godolphin Barb",
+      "text": "You're exactly right. I was tilting my \nupper body \nto the inside without shifting \nmy center of gravity.",
       "choice_data_list": [
         "Eh... Why did you do that?"
       ]
     },
     {
       "name": "Godolphin Barb",
-      "text": "Forgive me if I offended you. However, I \nsimply had to make sure."
+      "text": "I'm sorry if you feel tricked, but I just \nhad to make \nsure of one thing..."
     },
     {
       "name": "Godolphin Barb",
-      "text": "Whether you possess unclouded eyes worthy \nof being entrusted with our beloved \nchildren."
+      "text": "Whether or not you had the unclouded \neyes \nneeded to care for my beloved \nchildren."
     },
     {
       "name": "Godolphin Barb",
-      "text": "――Fufu, seeing that you watched so closely \nbrings me great relief."
+      "text": "Hehe. I'm glad to know that you see so \nclearly."
     },
     {
       "name": "Godolphin Barb",
-      "text": "Please continue to guide the horse girls \nwith those perceptive eyes of yours, desu \nwa."
+      "text": "I hope you'll use that insight to guide \nthe \nstudents."
     },
     {
-      "text": "It seemed she was testing my observational \nskills. Godolphin Barb's words made me \nstand a little straighter."
+      "name": "Monologue",
+      "text": "It turns out she was testing my \nobservation skills. \nNow that I've earned \nher trust, I can't let her \ndown."
     },
     {
       "name": "Godolphin Barb",
-      "text": "Fufu, you are quite unusual to worry about \nan AI's physical condition. Whatever made \nyou think that, desu wa?",
+      "text": "Hehe, well aren't you an oddball, \nshowing \nconcern for an AI's physical \ncondition. What \nmade you think that?",
       "choice_data_list": [
         "Because your cornering looked strange."
       ]
     },
     {
       "name": "Godolphin Barb",
-      "text": "I see... So you truly were watching my run \nattentively, desu wa."
+      "text": "Indeed... You were watching my running \nquite \nwell, then."
     },
     {
       "name": "Godolphin Barb",
-      "text": "Above all, that kindness to care for \nanother first... That will surely become \nan emotional pillar for the horse girls."
+      "text": "And your show of concern before \nanything else... \nthat kindness will be a \nboon to the students."
     },
     {
       "name": "Godolphin Barb",
-      "text": "――Fufu, I feel I can leave them in your \nhands with complete peace of mind."
+      "text": "Hehe, it looks like I can safely entrust \nthem to \nyour care."
     },
     {
       "name": "Godolphin Barb",
-      "text": "Please take good care of the horse girls \ngoing forward, Tore-san."
+      "text": "Don't let them down, Tore-san."
     },
     {
-      "text": "I didn't quite understand everything, but \nit seemed... I had passed Godolphin Barb's \ninspection."
+      "name": "Monologue",
+      "text": "I'm not really sure what just happened, \nbut I guess \nI've earned her recognition."
     }
   ]
 }

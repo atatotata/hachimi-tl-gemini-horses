@@ -2,18 +2,18 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "...Summer was over. We had all the fun we \ncould at the training camp, and then—",
+      "name": "Monologue",
+      "text": "Summer has come to a close. It's been a \ncamp \nexperience full of fun and frolic. \nWhat's more...",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Twin Turbo and Nice Nature. It was a \nsummer where both gave it their all in \ntheir respective eastern and western local \nraces.",
+      "name": "Monologue",
+      "text": "Twin Turbo and Nice Nature both fought \nhard in \ntheir respective local races—one \nin the east, the \nother in the west.",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Turbo got crazy strong in Fukushima! \nRight, Trainer?",
+      "text": "I'm way, <i>way</i> stronger after Fukushima, \nyou know! \nAren't I, Trainer?",
       "choice_data_list": [
         "Yeah, your running has improved \ndrastically, too.",
         "Yeah, your running style has evolved \ntremendously too."
@@ -21,44 +21,44 @@
     },
     {
       "name": "Twin Turbo",
-      "text": "Fufun, Trainer gave me tons of praise, you \nknow. How about you, Nature?"
+      "text": "Hehehhh. Trainer, you praise me so \nmuch. \nHow about you, Nature?"
     },
     {
       "name": "Nice Nature",
-      "text": "For me too... I guess it really felt like \na summer of pure growth. I mean...",
+      "text": "Yeah... I think I made the most of my \nsummer too. \nI improved by leaps and \nbounds, actually...",
       "choice_data_list": []
     },
     {
-      "name": "Commentary",
-      "text": "Nice Nature finally captures a graded race \nvictory! That makes three straight wins!",
+      "name": "Caster",
+      "text": "Nice Nature has done it! She's clinched \nher first \ngraded win! And this makes \nthree wins in a row!",
       "choice_data_list": []
     },
     {
-      "name": "Commentary",
-      "text": "In the upcoming autumn, she might just \nbecome one of the main contenders in the \nfinal leg of the Triple Crown, the \nKikuka-sho!",
+      "name": "Caster",
+      "text": "The final crown of the Triple Crown tour \nwill be \nup for grabs at the Kikuka Sho \nthis autumn—will \nshe take center stage \nthere, too?!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Eeehk, did I win a Graded race!?",
+      "text": "No way! You won a graded race?!",
       "choice_data_list": []
     },
     {
       "name": "Nice Nature",
-      "text": "\"Did you forget, Turbo-brain?! Even Ikuno \nwas in that race?!\"",
+      "text": "Is your brain the only thing lacking turbo \njuice?! \nIkuno was in that race too, you \nknow.",
       "choice_data_list": [],
       "color_text_info_list": [
         "Ikuno"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "\"Twin Turbo wasn't the only one having \nsmooth sailing. Nice Nature had also \nsafely cleared the checkpoint.\"",
+      "name": "Monologue",
+      "text": "Twin Turbo isn't the only one in good \nform—Nice \nNature has also successfully \nnavigated some \ntough races and come \nout on top.",
       "choice_data_list": []
     },
     {
       "name": "Nice Nature",
-      "text": "\"...We both did what we had to do. I'm not \nthe same person who lost so terribly to \nTeio at New Year's anymore.\"",
+      "text": "...We've both done what we needed to \ndo. I'm not \nthe same Nice Nature that \nlost to Teio at New \nYear's.",
       "choice_data_list": [],
       "color_text_info_list": [
         "Teio"
@@ -66,17 +66,17 @@
     },
     {
       "name": "Nice Nature",
-      "text": "When autumn comes, we gotta give it our \nall, Turbo!",
+      "text": "Looks like we'll both be turning up the \nheat this \nfall! Right, Turbo?!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Yeah! Turbo wants to burn completely out \neven more in front of everyone. I'll show \nyou how hot I can burn!",
+      "text": "Yep! I wanna really put the pedal to the \nmetal \nwhen everyone's watching. They'll \nsee—the track's \ngonna be smoking!",
       "choice_data_list": []
     },
     {
       "name": "Twin Turbo",
-      "text": "Let's do this, Trainer, Nature! Teio's \ndefinitely coming too. So let's all do it \ntogether!",
+      "text": "Trainer, Nature, let's do this! Teio's \ndefinitely \ngonna show, so we've gotta \nshow up in top form \ntoo! Together!",
       "choice_data_list": []
     },
     {
@@ -85,23 +85,23 @@
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Yes, Tokai Teio is still—",
+      "name": "Monologue",
+      "text": "She's right. As we speak, Tokai Teio is \nstill...",
       "choice_data_list": []
     },
     {
       "name": "Tokai Teio",
-      "text": "Just... two months left...!",
+      "text": "Almost there... Just two more months!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Progress varies for everyone. Yet time \nflows equally and mercilessly. And then—",
+      "name": "Monologue",
+      "text": "Everyone passes the time in different \nways, but \ntime itself passes indifferent to \neveryone. And, \nthis fall...",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "The stars of our generation, once \nscattered far and wide, assemble once \nagain this autumn at the grand racecourse.",
+      "name": "Monologue",
+      "text": "The scattered stars of this generation \nwill reunite \nto battle on a grand stage.",
       "choice_data_list": []
     }
   ]
