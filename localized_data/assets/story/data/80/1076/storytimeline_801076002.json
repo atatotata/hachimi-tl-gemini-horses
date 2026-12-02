@@ -2,44 +2,44 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "One day, while walking around the academy \ngrounds……",
+      "name": "Monologue",
+      "text": "I'm walking down the corridor one day, \nwhen...",
       "choice_data_list": []
     },
     {
       "name": "Sakura Laurel",
-      "text": "—Hmm, she left the classroom ages ago, \nthough. She wasn't on the rooftop either, \nright?",
+      "text": "Hm... It's already been a while since she \nleft the \nclassroom. Are you sure she \nwasn't on the roof?",
       "choice_data_list": []
     },
     {
       "name": "Mayano Top Gun",
-      "text": "Exactly! I just don't get it anymore~!",
+      "text": "Super sure! I'm <i>so</i> confused right now!",
       "choice_data_list": []
     },
     {
       "name": "Sakura Laurel",
-      "text": "Ah, excuse me, Tore-san! Have you seen \nBrian-chan around?",
+      "text": "Oh, excuse me, Tore-san. Have you seen \nBrian \naround?",
       "choice_data_list": [
         "I didn't see anything."
       ]
     },
     {
       "name": "Mayano Top Gun",
-      "text": "Maya checked everywhere Brian-san might \nbe. So either she went outside, or else..."
+      "text": "I've checked all the usual places. I think \nshe \nmust've left the campus. Either that, \nor..."
     },
     {
       "name": "Mayano Top Gun",
-      "text": "She's running away from Maya!! Even though \nI asked her to train together~!",
+      "text": "She's hiding from me! All because I \nasked her to \ntrain with me!",
       "choice_data_list": []
     },
     {
       "name": "Sakura Laurel",
-      "text": "Hmph……",
+      "text": "Hm...",
       "choice_data_list": []
     },
     {
       "name": "Sakura Laurel",
-      "text": "Brian-chan probably wants to be chased, \ndon't you think?",
+      "text": "Maybe she wants you to find her?",
       "choice_data_list": []
     },
     {
@@ -49,18 +49,18 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "I feel like Brian-chan can be a bit \nreserved at times... Yeah, maybe she just \nneeds one more little push from Maya-chan!",
+      "text": "Sure, Brian can be kind of aloof \nsometimes, but \nmaybe she's just playing \nhard to get!",
       "choice_data_list": [
         "(Isn't that taking optimism a bit too \nfar...?)"
       ]
     },
     {
       "name": "Sakura Laurel",
-      "text": "I'll search with you too! Let's go give \nBrian-chan a warm welcome, okay?"
+      "text": "I'll join in on your search! Let's go find \nher!"
     },
     {
       "name": "Mayano Top Gun",
-      "text": "Yup!!",
+      "text": "Thanks!",
       "choice_data_list": [
         "Since I'm here, I'll help out too.",
         "Since I'm here, I'll help out too."
@@ -68,22 +68,22 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "Oh, thank you!"
+      "text": "Thank you, that'd be a big help!"
     },
     {
       "name": "Sakura Laurel",
-      "text": "――Ah, maybe it's over there? Up in that \ntree!",
+      "text": "Ah! I think I see her! At the top of that \ntree!",
       "choice_data_list": [
         "In a tree?!?!?"
       ]
     },
     {
       "name": "Mayano Top Gun",
-      "text": "You're right, there's a tail sticking out! \nNobody was there a second ago... You \nreally are running away from Maya, aren't \nyou~?!"
+      "text": "Yeah, I can see her tail hanging down! \nShe wasn't there \na second ago though... \nSo she really was running away \nfrom \nme?!"
     },
     {
       "name": "Sakura Laurel",
-      "text": "...Judging by the way her tail looks, \ncould she be taking an afternoon nap?",
+      "text": "By the looks of her tail, she's probably \nhaving a nap up \nthere.",
       "choice_data_list": [
         "How about leaving them be...?",
         "Let's whip up a gust from below and \nsurprise them!"
@@ -91,36 +91,36 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "True, true. Forcing her awake might be a \nbit pitiful, wouldn't it?"
+      "text": "I think you're right. I'd feel bad about \nwaking her \nup."
     },
     {
       "name": "Sakura Laurel",
-      "text": "Maya-chan, if it's training, I'll keep you \ncompany!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Sakura Laurel",
-      "text": "—I'll prove that I can stand in \nBrian-chan's place!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Mayano Top Gun",
-      "text": "Really? That might actually work~☆",
-      "choice_data_list": []
-    },
-    {
-      "name": "Mayano Top Gun",
-      "text": "Then let's head to the cafe right away! \nMaya's gonna wear mature-looking glasses☆",
+      "text": "Maya, I can join you for training instead, \nif you'd \nlike!",
       "choice_data_list": []
     },
     {
       "name": "Sakura Laurel",
-      "text": "...Hm? We're training, right? Cafe?",
+      "text": "I promise to make a good stand-in for \nBrian!",
       "choice_data_list": []
     },
     {
       "name": "Mayano Top Gun",
-      "text": "It's adult training, see!☆ Maya wants to \ntest herself to see how long she can relax \nat a café!",
+      "text": "Really? Yeah, that could work! ☆",
+      "choice_data_list": []
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "Let's go to the cafe right now then! I'm \ngonna put \non my grown-up glasses. ☆",
+      "choice_data_list": []
+    },
+    {
+      "name": "Sakura Laurel",
+      "text": "Hm? I thought we were going to train \ntogether? \nWhy the cafe?",
+      "choice_data_list": []
+    },
+    {
+      "name": "Mayano Top Gun",
+      "text": "For some grown-up training! ☆ I want to \nsee how \nwell I can sit around and relax \nat a cafe!",
       "choice_data_list": []
     },
     {
@@ -130,59 +130,59 @@
     },
     {
       "name": "Sakura Laurel",
-      "text": "Sounds fun! Maybe I'll grab a coffee too♪",
+      "text": "I wouldn't mind that! I might try a coffee \ntoo, \nthen! ♪",
       "choice_data_list": [
         "You're fine with that?!"
       ]
     },
     {
       "name": "Narita Brian",
-      "text": "...*inhale*."
+      "text": "Zzz..."
     },
     {
       "name": "Mayano Top Gun",
-      "text": "Eye copy☆",
+      "text": "Copy that! ☆",
       "choice_data_list": []
     },
     {
       "name": "Mayano Top Gun",
-      "text": "Brian-san—! Wakey, wakey!!",
+      "text": "Briaaan! Wake uuup!",
       "choice_data_list": []
     },
     {
       "name": "Sakura Laurel",
-      "text": "Brian-chaaan! It's not scary at all, come \non down~?",
+      "text": "Briaaan! It's just us! Won't you come \ndown?",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "(Rustle rustle... Thud.)",
+      "name": "Monologue",
+      "text": "(Rustle, rustle... Thud.)",
       "choice_data_list": []
     },
     {
       "name": "Narita Brian",
-      "text": "...Don't treat me like a cat.",
+      "text": "I'm not a cat. Don't talk to me like one.",
       "choice_data_list": [
         "(She really was up in the tree...!)"
       ]
     },
     {
       "name": "Sakura Laurel",
-      "text": "Fufu, I don't think you're a cat at all! \nIf anything... maybe a botamochi rice \nball?"
+      "text": "Hehe! I don't think you're anything like a \ncat! I'd \nsay you're more like... a four-leaf \nclover!"
     },
     {
       "name": "Narita Brian",
-      "text": "...Huh?",
+      "text": "...What?",
       "choice_data_list": []
     },
     {
       "name": "Sakura Laurel",
-      "text": "I'm just lucky Maya-chan came all the way \nto our classroom! If you're doing \ntraining, can I join too?",
+      "text": "I mean, because you bring good luck! It's \nthanks \nto you that Maya came to the \nclassroom and \nfound me. So, can I join in \nyour training?",
       "choice_data_list": []
     },
     {
       "name": "Sakura Laurel",
-      "text": "――I'm gonna fire both of you up!",
+      "text": "You can count on me to fire you both \nup!",
       "choice_data_list": []
     }
   ]

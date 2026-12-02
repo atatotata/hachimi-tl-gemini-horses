@@ -2,25 +2,25 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "Mr. C.B. didn't show up for training. \nWorried, I was searching the school \ngrounds when a colleague called out to me.",
+      "name": "Monologue",
+      "text": "Mr. C.B. doesn't show up to training. I \ngrow \nworried and start looking for her, \nwhen a \ncolleague comes up to me.",
       "choice_data_list": []
     },
     {
-      "name": "Fellow Trainer",
-      "text": "Your training plan really was incredible! \nI could totally tell you shaved off sleep \nto put it together.",
+      "name": "Trainer Colleague",
+      "text": "Your training regimen is fantastic! I can \nreally tell \nyou lost sleep over it.",
       "choice_data_list": [
         "I'm still figuring it out through trial \nand error, though.",
         "I'm still figuring it out through trial \nand error, though."
       ]
     },
     {
-      "name": "Fellow Trainer",
-      "text": "With this, my trainee should—speak of the \ndevil. I hope she likes the menu. See ya!"
+      "name": "Trainer Colleague",
+      "text": "I bet your trainee will—oh, speak of the \ndevil. \nWell, hope she likes it too. Catch \nyou later!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "――――…………。",
+      "text": "...",
       "choice_data_list": [
         "Good, you seem to be doing well.",
         "Good, you seem to be doing well."
@@ -28,31 +28,31 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah, sorry about that. I just really \nwasn't in the mood for training."
+      "text": "Yeah, sorry. I just wasn't feeling it."
     },
     {
       "name": "Mr. C.B.",
-      "text": "I was just killing time, and ended up \nslacking off completely.",
+      "text": "And before I knew it, the time had just \nslipped by.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "So, I overheard a bit earlier. ...You came \nup with a new menu for me, didn't you?",
+      "text": "I overheard some of your conversation \njust now, \nthough. You have a new \nregimen for me?",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "\"I'll definitely show up to the next \ntraining session. I'm really curious to \nsee what the menu will be, after all.\"",
+      "text": "I'll show up to our next session. I really \nwant to \nsee what you cooked up.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "I'm really sorry.",
+      "text": "Again, I'm really sorry.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Free-spirited as she was, she seemed to \nregret her actions, so I settled for \nsimply cautioning her to be careful in the \nfuture.",
+      "name": "Monologue",
+      "text": "She does seem genuinely remorseful in \nher own \nway, so I let her off with a \nwarning.",
       "choice_data_list": []
     }
   ]

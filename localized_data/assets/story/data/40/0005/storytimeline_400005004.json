@@ -2,42 +2,42 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "When I arrived at the gymnasium to prepare \nfor simulator training—",
+      "name": "Monologue",
+      "text": "I've come to the gym to prepare for a \ntraining \nsession in the simulator, when...",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Well, Trainer <username>.",
+      "text": "Why hello there, Trainer \n<username>.",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "Ah, you're the Trainer who was in the \nbreak room earlier! Um... hello!",
+      "text": "Oh, you're that trainer I saw in the break \nroom \nthe other day! Um... Hello!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "The one greeting us so energetically is \nTrainer Kashimoto's trainee, Bitter Glacé.",
+      "name": "Monologue",
+      "text": "Bitter Glasse, one of Trainer Kashimoto's \ntrainees, greets me energetically.",
       "choice_data_list": [],
       "color_text_info_list": [
         "Bitter Glasse"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "She showed her true strength right from \nher debut race, quickly drawing attention \nas a rising star.",
+      "name": "Monologue",
+      "text": "She's attracted a lot of attention since \nher \nimpressive debut performance.",
       "choice_data_list": [
         "Are you heading to training now?"
       ]
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Yes, based on the debut race results, we \nare about to begin our full-scale training \nregimen."
+      "text": "Yes. With her debut success, we're ready \nto start \ntraining earnestly for future \nraces."
     },
     {
       "name": "Bitter Glasse",
-      "text": "I wonder what kind of training it is... I \nhope it's a tough one.",
+      "text": "I can't wait to see what's in store for me. \nIt'd be \nawesome if today's training \npushed me right to \nmy limits!",
       "choice_data_list": [
         "You want it to be tough?",
         "You like it tough?"
@@ -45,164 +45,164 @@
     },
     {
       "name": "Bitter Glasse",
-      "text": "Naturally, you can't get stronger without \ntough training."
+      "text": "Of course. I can't get stronger if my \ntraining isn't \nchallenging enough."
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Because Bitter Glace's goal is victory on \nthe grandest stage.",
+      "text": "Bitter Glasse has her sights set on \nwinning a \nprestigious race.",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "Not just any victory, but a victory forged \nin fierce battle...!",
+      "text": "It's not any old win I'm aiming for! I want \nto come \nout on top from a really fierce \nbattle!",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "No matter how tough the rivals, even \nagainst upperclassmen, winning on a \nthrilling, grand stage—that is my dream.",
+      "text": "My dream is to claim victory on a huge \nstage \nagainst strong and experienced \nopponents.",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Bitter Glace's resolve wasn't just talk; \nshe proved it with proper results, too.",
+      "text": "This isn't just talk, by the way. She's \nshown that \nshe has what it takes.",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "\"Because of all that, I decided to ask \nByerley Turk to help with our training.\"",
+      "text": "Given her ambitions, we've decided to \nask \nByerley Turk to help her train.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "What could it mean to ask Byerley Turk for \nhelp in order to pursue ultimate strength?",
+      "name": "Monologue",
+      "text": "A natural decision, if it's strength she \nseeks. \nThough I'm curious to see what \nhelp from Byerley \nTurk actually entails...",
       "choice_data_list": [
         "May I observe?"
       ]
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Yes, I don't particularly mind."
+      "text": "Of course. I don't mind at all."
     },
     {
       "name": "Bitter Glasse",
-      "text": "WOOOOOOOOH~!!",
+      "text": "Haaaaah!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Bitter Glace cheerfully tackled the \ngrueling training menu.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Bitter Glasse",
-      "text": "Haa...! Haa...! So tough~! But it feels \namazing!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Riko Kashimoto",
-      "text": "\"It seems to be having quite an effect on \nyou. However, I judged that this much \nwould be suitable for you.\"",
+      "name": "Monologue",
+      "text": "Bitter Glasse powers through her tough \nregimen \nwith glee.",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "As expected of Trainer Kashimoto! Alright, \noff to the next menu!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Byerley Turk",
-      "text": "\"To think that after keeping up with such \nan intense routine, your core still \ndoesn't waver, and you've maintained the \npower in your strides.\"",
+      "text": "<i>Pant, pant...</i> Whew, this is tough—but \nawesome!",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Her physical capabilities are exceptional, \neven among the debut-class Umamusume.",
+      "text": "It's certainly a grueling workout, but \nnothing you \ncan't handle in my \nestimation.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "You know me well! Okay, on to the next \nexercise!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Byerley Turk",
+      "text": "It's impressive how well she's able to \nmaintain the \nspeed and force of her \nstrides despite how much \nthese exercises \nare taking out of her.",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "\"Never giving up\"... that phrase fits her \nto a tee.",
+      "text": "Her physical strength sets her apart from \nall the \nother runners who debuted this \nyear.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "And I've never heard a complaint out of \nher. She \nreally is the epitome of a hard \nworker.",
       "choice_data_list": []
     },
     {
       "name": "Byerley Turk",
-      "text": "You can tell she's tough just from her \nbuild.",
+      "text": "Her toughness is evident from her build \ntoo.",
       "choice_data_list": []
     },
     {
       "name": "Byerley Turk",
-      "text": "Therefore, it should allow for even more \noptions regarding the menu.",
+      "text": "That will help open up the range of \npossibilities \nwhen it comes to her \ntraining.",
       "choice_data_list": []
     },
     {
       "name": "Byerley Turk",
-      "text": "It would also be wise to purposely perform \nthe current regimen on dirt or deep turf \nto build a tougher body.",
+      "text": "It may be a good idea to have her run on \ndirt and \ndeep turf to build up her \nphysique even more.",
       "choice_data_list": [
         "Even tougher conditions than now...!?"
       ]
     },
     {
       "name": "Byerley Turk",
-      "text": "Many overseas Umamusume fall into this \ncategory. If we're setting our sights on \noverseas races, it's not an option we can \nrule out."
+      "text": "Many overseas runners have a far \ntougher \nphysique. If she wants to run \ninternationally, it's \nan option to keep in \nmind."
     },
     {
       "name": "Riko Kashimoto",
-      "text": "\"...I see. So even without adding to the \nregimen, we can push our training even \nfurther.\"",
+      "text": "I see... That would be a way to add \nintensity \nwithout overloading her \nschedule.",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "What do you think? This is the reason I \nasked for Byerley Turk-san's cooperation.",
+      "text": "Well? Do you see why we came to \nByerley Turk?",
       "choice_data_list": [
         "Looks tough..."
       ]
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Fufu, as you can see, Bitter Glace is very \neager when it comes to training herself."
+      "text": "Hehe. Perhaps, but as you can see for \nyourself, \nBitter Glasse is eager to \nstrengthen herself."
     },
     {
       "name": "Riko Kashimoto",
-      "text": "And Byerley Turk-san also strives for an \nideal strong Umamusume under the \nphilosophy of \"discipline.\"",
+      "text": "And as Byerley Turk's thinking centers \naround \ndiscipline, a strong runner is her \nideal.",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "When it comes to Bitter Glace's training, \nshe provides insights and knowledge from \nperspectives I lack.",
+      "text": "So when it comes to Bitter Glasse's \ntraining, she \ncan offer wisdom that \nwould never occur to me.",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Byerley Turk-san, let's incorporate that \ntraining. However, we should keep it out \nof menus that require speed.",
+      "text": "Byerley Turk, I say we give your ideas a \ntry. But \nnot in any exercises that demand \nspeed.",
       "choice_data_list": []
     },
     {
       "name": "Byerley Turk",
-      "text": "So first, we emphasize foundational body \nbuilding. That shouldn't be a problem. \nNext—",
+      "text": "So you wish to focus on honing her \nphysique first. \nSounds fine to me. In that \ncase...",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "Trainer Kashimoto, thank you for your hard \nwork!",
+      "text": "Thanks for your guidance today, Trainer \nKashimoto!",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Good work. How was today's training?",
+      "text": "You're very welcome, and good work. \nHow did \nyou find today's session?",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "It's the best! The feeling of pushing my \nbody just enough, yet distributing the \nfatigue so well!",
+      "text": "It was <i>awesome!</i> I felt like I was pushing \nmy body \nto the limit, but not so much \nthat it was \noverwhelming.",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "...Heheh, I bet just today alone made me a \nwhole lot stronger.",
+      "text": "Hehe! I bet I got a lot stronger just from \ntoday's \ntraining!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Having finished what was visibly grueling \ntraining, she showed joy rather than \nfatigue.",
+      "name": "Monologue",
+      "text": "Despite how demanding her training \nsession \nappeared, Bitter Glasse looks \nmore excited than \nexhausted.",
       "choice_data_list": [
         "Looks like you're feeling fulfilled.",
         "Looks like you're feeling fulfilled."
@@ -210,46 +210,46 @@
     },
     {
       "name": "Bitter Glasse",
-      "text": "Even more so ever since Trainer Kashimoto \ntook charge of me!"
+      "text": "After Trainer Kashimoto agreed to train \nme, I've \nbeen having more fun than ever!"
     },
     {
       "name": "Bitter Glasse",
-      "text": "Having a Trainer meant getting stronger, \nbut I used to think it also meant being \nsomewhat tied down—",
-      "choice_data_list": []
-    },
-    {
-      "name": "Bitter Glasse",
-      "text": "\"Trainer Kashimoto actually supports what \nI want to do and pushes me forward. She \nsupports me so I can get even stronger!\"",
+      "text": "I always thought getting a trainer meant \ntrading \nfreedom for strength.",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "From the training menu to managing my \ncondition, you look after so many things \nfor me, which makes everything feel so \nfulfilling!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Riko Kashimoto",
-      "text": "Fufu, thanks to you meeting my \nexpectations so thoroughly, I'm finding \nthis very fulfilling as well.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Riko Kashimoto",
-      "text": "\"If we continue this relationship, the \npassionate battles you seek will surely \nbecome reality.\"",
-      "choice_data_list": []
-    },
-    {
-      "name": "Riko Kashimoto",
-      "text": "\"So, I went ahead and drafted your \nupcoming racing rotation right away.\"",
+      "text": "But she encourages me to do what I want \nand \nworks with me so I can get stronger!",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "Whoa!? You've decided on my next race?!",
+      "text": "She plans out my regimen to a T and \nwatches my \nhealth too. I've been having \nthe time of my life \nthanks to all her \nsupport!",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Making a mark in the Classic races really \ndoes bring great prestige to an Umamusume.",
+      "text": "Hehe. Having a trainee as open and \nreceptive as \nyou makes every day \nenjoyable for me too.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "As long as we keep this up, it'll only be \na matter \nof time before your dream of \ncompeting in an \nintense battle comes \ntrue.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "On that note, I've put together a \nschedule of your \nfuture races.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Bitter Glasse",
+      "text": "No way! You've already picked out what \nraces I'm \ngoing to run in?",
+      "choice_data_list": []
+    },
+    {
+      "name": "Riko Kashimoto",
+      "text": "Success in the Classics adds prestige to \nany \nrunner's career.",
       "choice_data_list": [],
       "color_text_info_list": [
         "Classic race"
@@ -257,37 +257,37 @@
     },
     {
       "name": "Riko Kashimoto",
-      "text": "So, let's first set our sights on a spring \nrace to serve as our stepping stone.",
+      "text": "I propose we aim for a spring race that \nwill serve \nas a stepping stone to them.",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "\"A Classic race...! Heheh! I get it!\"",
+      "text": "Wow, the Classics... Hehe! Sounds good \nto me!",
       "choice_data_list": []
     },
     {
       "name": "Bitter Glasse",
-      "text": "Um, I'm gonna go run one last lap! I was \nfinally feeling a nice, pleasant fatigue, \nbut now it's totally blown away!",
+      "text": "Hang on, I'm gonna go get another lap \nin! I'd \nfinally exhausted myself, but after \nthis talk, I'm \nfull of energy again!",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "Ah...!?",
+      "text": "Wait!",
       "choice_data_list": []
     },
     {
       "name": "Riko Kashimoto",
-      "text": "\"...It cannot be helped. Make sure you \ngrow strong.\"",
+      "text": "...Well, I suppose it's fine. Keep it up, \nBitter \nGlasse.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "\"Bitter Glace, wishing to become stronger, \nand Trainer Kashimoto supporting her. And \nByerley Turk imparting wisdom to the two \nof them.\"",
+      "name": "Monologue",
+      "text": "Bitter Glasse wants to get stronger. \nTrainer \nKashimoto wants to support her. \nAnd Byerley \nTurk has the wisdom they \nneed.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "I could feel that all three of them had \ntheir eyes firmly fixed on their goals.",
+      "name": "Monologue",
+      "text": "It's clear how determined the three of \nthem are to \nwork together for a common \ngoal.",
       "choice_data_list": []
     }
   ]

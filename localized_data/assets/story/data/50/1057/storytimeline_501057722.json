@@ -2,18 +2,18 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "While walking down the hallway, I ran into \nMr. C.B.",
+      "name": "Monologue",
+      "text": "As I'm walking down the hallway, I run \ninto Mr. \nC.B.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "! Whoa—",
+      "text": "Oh!",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Phew... Thank goodness, it's you, Trainer. \nI thought you were another teacher.",
+      "text": "Phew... It's just you. I thought you were \nanother \nteacher.",
       "choice_data_list": [
         "Did something happen between you and \nTrainer?",
         "Did something happen between you and \nTrainer?"
@@ -21,31 +21,31 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "It's nothing major. Just the usual thing."
+      "text": "Not really. Just the usual."
     },
     {
       "name": "Mr. C.B.",
-      "text": "\"Go to class.\" \"At least turn in your \nreports.\" \"Meet your deadlines.\"... That \nsort of thing—",
+      "text": "\"Stop skipping class.\" \"At least hand in \nyour \npapers.\" \"Due dates exist for a \nreason.\"",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "...gh...",
+      "text": "...",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Haa... My head and heart both feel so \nheavy...",
+      "text": "Ugh, my head feels heavy, and so does \nmy \nmood...",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "I'm going to take a short walk outside to \nclear my head. See you later.",
+      "text": "I'm gonna go get some fresh air. See you \nlater.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "Mr. C.B. would be plagued by a headache \nfor quite some time, all thanks to that \nrelentless nagging...",
+      "name": "Monologue",
+      "text": "C.B. gets a headache from all the \nchiding she's \nreceived...",
       "choice_data_list": []
     }
   ]

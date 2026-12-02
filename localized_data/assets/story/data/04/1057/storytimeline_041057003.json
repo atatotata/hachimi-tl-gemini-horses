@@ -1,167 +1,168 @@
 {
   "title": "Close Your Eyes and You See It All",
+  "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "Mr. C.B. was feeling unwell when I found her in town. Since she insisted \nit wasn't serious, I decided to walk her back to her place for now."
+      "name": "Monologue",
+      "text": "When I run into C.B. in town, she's clearly \nnot feeling well. Still, she \ninsists it's no big \ndeal, so I at least walk her back to her \nplace."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Haha, sorry about this. Making you walk me all the way home. \nPhew... you really saved me...",
+      "text": "Ahaha, sorry to trouble you. <i>Sigh...</i> You're \na lifesaver.",
       "choice_data_list": [
         "Maybe I should take you to a clinic after all?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "No, I'm good. \nI know this feeling—it's the kind that goes away after some sleep... *cough*"
+      "text": "Yeah, I'll be fine. Pretty sure it'll go away \nafter a good night's sleep... \n<i>Cough.</i>"
     },
     {
-      "name": "Narrator",
-      "text": "...I was still a bit worried, but lingering too long wouldn't be right either. \nJust as I turned to leave—"
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Wait."
+      "name": "Monologue",
+      "text": "I'm a bit worried, but I don't want to \noverstay my welcome. I make to \nleave, \nwhen..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "I live alone, see. And right now, there's nothing in the apartment... \nSorry to ask, but... could you pick up some water for me...?"
-    },
-    {
-      "name": "Narrator",
-      "text": "Taking a closer look, not only was there no water, there wasn't a single bite \nof food. I ended up buying groceries, cooking a meal... and before I knew it, I was fully nursing her back to health."
+      "text": "Hold on."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Haaah... this udon hits the spot...!\n...Thanks a bunch, even making me a meal... You're a lifesaver.",
+      "text": "I live alone, and... I don't have anything on \nhand. Would you mind \nbuying me some \nwater?"
+    },
+    {
+      "name": "Monologue",
+      "text": "Not only did she not have water, she had \nno food at all. I end up \nbuying all sorts of \nthings and cooking for her."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Ahh... That udon hit the spot! Thanks, you \nreally didn't have to... But \nit's a big help.",
       "choice_data_list": [
         "Glad you like it."
       ]
     },
     {
-      "name": "Narrator",
-      "text": "I set out the prepared side dishes, medicine, and energy drinks on the table. \nWith all this, she shouldn't have any trouble even if she stays in bed for a few days."
+      "name": "Monologue",
+      "text": "I lay out some prepared food, medicine, \nand supplement drinks on \nthe table. These \nshould get her through a few days in bed."
     },
     {
-      "name": "Narrator",
-      "text": "...Just then, I felt Mr. C.B.'s eyes on me.",
+      "name": "Monologue",
+      "text": "All the while, I feel C.B. watching me.",
       "choice_data_list": [
-        "？"
+        "?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "I'm sorry, you know. \nFor turning down your scouts so many times."
+      "text": "Sorry. For rejecting all your scouting \noffers."
     },
     {
       "name": "Mr. C.B.",
-      "text": "You're clearly a talented, kind Trainer. Anyone can see that just by watching you. \nIt's not your fault at all. It's just...",
+      "text": "I'm sure you're a great and kind trainer. It's \nplain to see. So there's \nnothing wrong with \nyou. It's just...",
       "choice_data_list": [
         "...Just what?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "......Back then, you see."
+      "text": "... \nAges ago..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "—A long time ago, I joined a prestigious racing club. And I had \nall kinds of famous Trainers working with me."
+      "text": "Ages ago, I joined a prestigious club team. \nThere, I was trained by a \nbunch of famous \ntrainers."
     },
     {
       "name": "Mr. C.B.",
-      "text": "\"Your strength truly shines when you run as a front-runner.\"\n\"Let's teach you all kinds of running styles so you can handle any situation.\""
+      "text": "\"Your strengths shine most when you lead \nthe pack.\"\n\"You should learn a variety of \nrunning styles so you're prepared for \nanything.\""
     },
     {
       "name": "Mr. C.B.",
-      "text": "\"Do that, and winning GIs, taking home URA awards—no, even becoming \na Triple Crown winner won't just be a dream.\" They told me things like that over and over. But—"
+      "text": "\"Do that, and G1 titles and URA \nawards—even the Triple Crown \ncould be \nyours.\" They all had something to say to \nme. But..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Ngh...!!"
+      "text": "...!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "I just couldn't bring myself to care about winning GIs, or becoming a Triple Crown champion."
+      "text": "I couldn't get interested in G1 titles or the \nTriple Crown."
     },
     {
       "name": "Mr. C.B.",
-      "text": "I get that to a Trainer, that's what matters most. \nIt's a huge achievement, a once-in-a-lifetime badge of pride."
+      "text": "I know that's the sort of thing trainers want \nmost. I know they're huge \naccomplishments and ultimate sources of \npride."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Still, no matter what... Which race you win to get what honor, \nhow many times you have to win something to prove how amazing you are..."
+      "text": "But for whatever reason, winning this or \nthat race for such and such \nglory, or how \nincredible it is to win this race that many \ntimes..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Deep down, I couldn't care less about any of it. \nAnd so—"
+      "text": "I just... couldn't bring myself to care about \nany of it. And so..."
     },
     {
       "name": "Trainer",
-      "text": "\"Why can't you just listen to what you're told?\""
+      "text": "Why can't you just listen?"
     },
     {
       "name": "Mr. C.B.",
-      "text": "…………。"
+      "text": "..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...I clashed with the Trainers. \nAnd ended up leaving."
+      "text": "I could never get on the same page as all \nthose trainers. So I quit."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Even now, I don't really get it. \nRunning for the future of Umamusume, like Rudolf does..."
+      "text": "...I still don't really get things like that. \nYou know, like how Rudolf \nruns for the \nfuture of all Umamusume."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Wanting to see someone smile, wanting to bring excitement to the crowd... I get that \nthose are wonderful things, logically speaking."
+      "text": "Some want to see someone smile, or build \nhype for something... And \nlook, I get why \nthose are noble goals."
     },
     {
       "name": "Mr. C.B.",
-      "text": "But to me, that track isn't meant for any of that. \nIt exists purely for running—nothing more, nothing less."
+      "text": "But for me, the turf just isn't that kind of \nplace. It's there for you to \nrun on—that's it."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...And that alone is pure, supreme bliss.",
+      "text": "...And that's pure bliss.",
       "choice_data_list": [
         "(I see...)"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "She lives purely to run. \nHer fundamental values are entirely detached from the rest of the world."
+      "name": "Monologue",
+      "text": "She lives to run. Her fundamental values \ndon't align with society's."
     },
     {
-      "name": "Narrator",
-      "text": "...That said, there's no inherent requirement for Trainer and Umamusume to share the exact same dream. \nPlenty of girls sign contracts with Trainers just to make their debut."
+      "name": "Monologue",
+      "text": "That being said, it's not like we have to \nshare the same dream. Plenty \nof students \nsign on with a trainer just so they can \ndebut."
     },
     {
-      "name": "Narrator",
-      "text": "As long as both sides are willing to make a reasonable compromise, \nit should be an easy problem to solve, but—",
+      "name": "Monologue",
+      "text": "As long as we can both be flexible, we \nshould be able to overcome \nour \ndifferences, but...",
       "choice_data_list": [
         "(The fact that she can't compromise is why she's troubled.)"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "Unable to move forward without being fully convinced, utterly incapable of lying to herself. \nDespite her carefree, breezy aura, she possessed an unyielding awkwardness at her core."
+      "name": "Monologue",
+      "text": "She's incapable of taking a single step she \ndoesn't agree with. In that \nsense, her \npersonality holds her back more than her \nfree-spirited air \nlets on."
     },
     {
-      "name": "Narrator",
-      "text": "As I replayed Mr. C.B.'s words in my head and pondered them... \nan idea suddenly struck me."
+      "name": "Monologue",
+      "text": "As I reflect back on everything Mr. C.B. \nsaid, an idea strikes me."
     },
     {
-      "name": "Narrator",
-      "text": "She can't chase the GI victories or Triple Crown glory that a Trainer typically seeks. \nIn that case, if the Trainer could align with her values instead—"
+      "name": "Monologue",
+      "text": "The honors prized by trainers don't call to \nher. But what if her trainer \naligned with her \nvalues instead?"
     },
     {
-      "name": "Narrator",
-      "text": "What if I could learn to love racing purely for the sake of racing, \njust as passionately as she does?"
+      "name": "Monologue",
+      "text": "What if her trainer could simply love \nracing for the sake of racing like \nshe does?"
     },
     {
       "name": "Mr. C.B.",
-      "text": "You want to know what the scenery looks like from my eyes during a race?",
+      "text": "You want to see what I see during a race?",
       "choice_data_list": [
         "I want to understand what makes it so captivating to you.",
         "I want to understand what makes it so captivating to you."
@@ -169,112 +170,111 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Huh, why?"
+      "text": "Uh, why?"
     },
     {
-      "name": "Narrator",
-      "text": "When I briefly explained my reasoning—"
+      "name": "Monologue",
+      "text": "I briefly explain my reasoning."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...... \nYou want to see things my way? You, Trainer?",
+      "text": "...Align with <i>my</i> values? You?",
       "choice_data_list": [
         "...Did you not like the sound of that?"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Mm, no. Just surprised, is all."
+      "text": "...No, it's not that. You just caught me off \nguard."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Still... I like it. Yeah, not bad. Not bad at all. \nLet's give it a shot!"
+      "text": "But... yeah, okay. Doesn't sound bad. Not \nbad at all. Why don't we \ngive it a try?"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Alright then... close your eyes."
+      "text": "Let's see... Okay, close your eyes."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Picture this: you're standing inside that narrow starting gate, \nand right beyond it stretches the lush, vibrant green turf."
+      "text": "And now imagine—you're in the cramped \nstarting gate, and in front of \nyou, green \nturf as far as the eye can see."
     },
     {
       "name": "Mr. C.B.",
-      "text": "Lined up next to you are nearly ten hand-picked Umamusume. Rudolf, Ace... \nevery single one of them ready to give you an unforgettable race."
+      "text": "In a line beside you are ten of the best \nrunners out there. Rudolf and \nAce... Girls \nyou know will give you a run for your \nmoney."
     },
     {
       "name": "Mr. C.B.",
-      "text": "The fanfare echoes, and the gates burst open. \nYou break out from that cramped, dark box and surge into the open green!"
+      "text": "The fanfare sounds, and the gate opens. \nFreed from that dark and \nnarrow space, \nyou dash onto the green turf!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "The turf feels soft beneath your feet today. Crisp, cool air cuts straight through you. \nThe girls next to you jockey for position, rushing forward one after another, but—"
+      "text": "The grass is soft today. Cool air caresses \nyou. The girls around you all \ninch forward, \njockeying for position."
     },
     {
       "name": "Mr. C.B.",
-      "text": "You're not in the mood for that. \nLet's see... you drop all the way to the back and take in the whole race from the rear."
+      "text": "But you're not in that kind of mood. \nInstead, you sit in the very back \nand watch \nthe race play out from there."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Before long, you hit the third corner—here comes the slope! \nYou accelerate right along with your racing pulse, climbing up, plunging down—into the final corner!"
+      "text": "Soon enough it's the third corner, a slope! \nYou hit the gas, carrying \nyour excitement \nup the hill and then down—into the final \ncorner!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Everyone around you kicks into high gear. Don't lose the heat; lock your eyes on the front runner! \nDig into the turf with everything your legs have got, short breaths, in and out—"
+      "text": "They're all picking up speed. Seize on the \nheat of the moment—catch \nthe leader! \nOnce more, you dig into the ground, draw \na sharp breath, \nexhale, and..."
     },
     {
       "name": "Mr. C.B.",
-      "text": "And you just run!",
+      "text": "Run!",
       "choice_data_list": [
-        "！"
+        "!"
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "Faster than the wind, faster than light, casting everything off as you surge ahead and ahead! \nNo one can stop you now, no one can hold you down...!"
+      "text": "Faster than the wind, faster than light. \nFaster, faster—cast off \neverything and \npush forward! No one can stop you now. \nNo one can \ntie you down!"
     },
     {
-      "name": "Narrator",
-      "text": "—When I opened my eyes, \nshe was leaning in, looking right at me with flushed exhilaration."
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Hehe, talking about it kind of makes me want to go for a run myself. \nSo... well? How was it?"
-    },
-    {
-      "name": "Narrator",
-      "text": "I could understand what kind of scene she was seeing. \nJust imagining it made my own heart beat faster. And yet—"
+      "name": "Monologue",
+      "text": "When I open my eyes, she's staring right \nback at me, beaming with \nexcitement."
     },
     {
       "name": "Mr. C.B.",
-      "text": "...? Well?",
+      "text": "Heh, I think I just made myself want to \ntake off running. So, how was \nit? \nThoughts?"
+    },
+    {
+      "name": "Monologue",
+      "text": "I understood what I saw. My heart almost \nleapt from pure imagination \nalone. But at \nthe same time..."
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "...Hm?",
       "choice_data_list": [
         "(I feel completely outmatched by the raw passion in her voice...)"
       ]
     },
     {
-      "name": "Narrator",
-      "text": "Her tone was gentle, fervent, and brimming with sheer love. \nWhatever I was picturing surely paled in comparison to what she truly experienced."
+      "name": "Monologue",
+      "text": "Her words were at once gentle and \npassionate, and overflowing with \nlove. \nWhatever I felt, it must have been a far cry \nfrom what she feels."
     },
     {
-      "name": "Narrator",
-      "text": "I had hoped to love racing just as much as she did, but... \nperhaps it was presumptuous of me to think I could.",
+      "name": "Monologue",
+      "text": "Maybe it was naive of me to think that I \ncould ever love racing as \nmuch as she \ndoes.",
       "choice_data_list": [
         "...I couldn't truly understand it after all."
       ]
     },
     {
       "name": "Mr. C.B.",
-      "text": "...Ahaha, oh, is that so? ...Yeah, I guess that makes sense."
+      "text": "Ahaha, really? Okay... Well, makes sense, I \nguess."
     },
     {
       "name": "Mr. C.B.",
-      "text": "You know, if you'd just lied and said you got it, I might've agreed to sign with you! \nYou're really, how do I put it—"
+      "text": "You know, if you just said otherwise, I \nmight've signed a contract right \nthen and \nthere! You're... what's the expression?"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Honest to a fault. ...Hehe."
+      "text": "Honest to a fault, aren't you? Heh."
     }
-  ],
-  "no_wrap": true
+  ]
 }

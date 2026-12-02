@@ -2,13 +2,13 @@
   "no_wrap": true,
   "text_block_list": [
     {
-      "name": "Narrator",
-      "text": "Having woken up early, I was taking a \nstroll through the morning streets—when I \nspotted Mr. C.B. and Katsuragi Ace.",
+      "name": "Monologue",
+      "text": "I'm on a morning walk since I got up \nearly, when I \nspot Mr. C.B. and Katsuragi \nAce.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Doesn't look like it's on this street... \nOh well. Let's go check over there too!",
+      "text": "Nothing on this street, looks like. Well, \nlet's try \nour luck over there.",
       "choice_data_list": [
         "Are you looking for something?",
         "Are you looking for something?"
@@ -16,28 +16,28 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Hey, Trainer. I'm in such a ramen mood \nright now.",
+      "text": "Hey, Trainer. I'm really craving ramen \nright now.",
       "choice_data_list": [
         "...Huh?"
       ]
     },
     {
       "name": "Katsuragi Ace",
-      "text": "CB wants to have ramen for breakfast. I \nwas helping her look for a shop, but we \nhaven't had much luck finding one."
+      "text": "She really wants a bowl of morning \nramen, so I'm \nhelping her find a joint, \nbut no dice so far."
     },
     {
       "name": "Katsuragi Ace",
-      "text": "...CB is really particular about flavor, \nafter all.",
+      "text": "It doesn't help that she wants a \nparticular kind of \nramen.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "“Yeah. The broth was light yet rich with \nflavor. And for the toppings, it had \nwakame, spinach, and even clams.”",
+      "text": "Yep. The soup needs to be light but \nflavorful, and \nfor toppings I'm thinking \nseaweed, spinach, and \nclams.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "I'm picturing it coating thin noodles as I \nslurp it down, shluuuuuurp. Yeah, that's \nthe mood today.",
+      "text": "Mix it all up with thin noodles, and slurp \naway. \nThat's what I want today.",
       "choice_data_list": [
         "...I might be getting an appetite for it \ntoo.",
         "...I might be getting hungry for some too."
@@ -45,27 +45,27 @@
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Oh! In that case, care to lend a hand? You \nknow what they say—two heads are better \nthan one, right?"
+      "text": "Nice, then you can help us look! Three \nheads are \nbetter than one, or whatever."
     },
     {
-      "name": "Narrator",
-      "text": "And so, the three of them split up to \nsearch for shops serving morning ramen, \nbut—",
+      "name": "Monologue",
+      "text": "And so, we split up to look for a ramen \nplace \nopen at this early hour.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "—Did you find anything on your end?",
+      "text": "Find anything?",
       "choice_data_list": [
         "Not yet..."
       ]
     },
     {
       "name": "Katsuragi Ace",
-      "text": "I see... Darn it, and here I was \ncompletely in a ramen mood. Now that I'm \nactually looking for one, there isn't any \naround."
+      "text": "Gah... All I can think about is ramen \nnow, but \nthere's none to be found!"
     },
     {
       "name": "Katsuragi Ace",
-      "text": "There's plenty of morning soba and morning \nudon joints around, though. ...The aroma's \nreally hitting my empty stomach.",
+      "text": "And to make things worse, there's so \nmany soba \nand udon places open in the \nmorning... The smells \ntorture my \nstomach!",
       "choice_data_list": [
         "Maybe save the ramen for lunch...?",
         "Should we save ramen for lunch...?"
@@ -73,56 +73,56 @@
     },
     {
       "name": "Mr. C.B.",
-      "text": "Yeah. I don't mind if you guys do that."
+      "text": "You guys can if you want."
     },
     {
       "name": "Mr. C.B.",
-      "text": "My heart is set on morning ramen, though. \nNot soba, and definitely not udon.",
+      "text": "But my heart is set on a ramen breakfast. \nNot \nsoba, not udon.",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "I can't—lie to myself. I'm going to search \nfor it.",
+      "text": "And I can't betray my heart, so I'm going \nto keep \nlooking.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "—Well, figures. That's just classic C.B. \nfor you.",
+      "text": "Heh, I had a feeling you'd say that.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "All right! I'm with you all the way! Let's \njoin forces and find the ultimate morning \nramen!",
+      "text": "All right, I'll stick with you. Let's find the \nbest \nbowl of morning ramen!",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "And... at the end of a long journey. \nFinally—",
-      "choice_data_list": []
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Sniff sniff. ...The smell of broth, and a \nsubtle scent of seafood ingredients... \n...No mistake about it!",
+      "name": "Monologue",
+      "text": "Our journey is long and arduous, but at \nlast...",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Look! There's a sign that says \"Morning \nRamen Open for Business\"!",
+      "text": "<i>Sniff, sniff...</i> I smell soup. And seafood. \nThis is it!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Look, it says they do ramen for \nbreakfast!",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Ooooh...! Seriously...! We actually did \nit...!",
+      "text": "Yooo, it's real! We did it!",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Fufufu. Ramen, ramen, here we go.",
+      "text": "Hehe. Ramen, ramen...",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Ah, so delicious...! With every bite, I \nfeel like all my hard work is paying off!",
+      "text": "Ohh, that's the stuff! I feel our hard work \npaying \noff with each bite!",
       "choice_data_list": [
         "The heat of this soup seeps right into \nyour body...",
         "The warmth of this soup just seeps right \nthrough you..."
@@ -130,41 +130,41 @@
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Yeah! And the umami flavor from the clams \nis just...!"
+      "text": "Heck yeah! The umami from the clams \nreally adds \nto it, too!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "\"Yeah. The spices really hit the spot. Now \nthat's an eye-opening kind of spicy!\"",
+      "text": "Mhm, and the spices too. Now I'm \nawake!",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Yeah, exactly, a spy—huh?",
+      "text": "Yep, yep... Wait, spices?",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Why curry?!",
-      "choice_data_list": []
-    },
-    {
-      "name": "Mr. C.B.",
-      "text": "Huh? Because I smelled curry.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Katsuragi Ace",
-      "text": "W-Well sure, it's on the menu, but... Are \nyou really okay with that!? After coming \nall this way!",
+      "text": "You ordered CURRY?!",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Mmm, but now I'm in the mood for curry.",
+      "text": "Yeah, I mean, I smelled curry, so.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "...Good grief, that's right. She was \nalways this kind of person...",
+      "text": "I-I know it's on the menu, but... really?! \nAfter all \nwe went through?!",
+      "choice_data_list": []
+    },
+    {
+      "name": "Mr. C.B.",
+      "text": "Mmm, I know, but I just felt like curry all \nof a \nsudden.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Katsuragi Ace",
+      "text": "<i>Sigh...</i> How could I forget? This is C.B. \nwe're \ntalking about.",
       "choice_data_list": [
         "Let's just eat and build up our strength!",
         "We've walked a ton since this morning...",
@@ -173,7 +173,7 @@
     },
     {
       "name": "Katsuragi Ace",
-      "text": "...Good grief, that's right. She was \nalways this kind of person...",
+      "text": "<i>Sigh...</i> How could I forget? This is C.B. \nwe're \ntalking about.",
       "choice_data_list": [
         "Anyway, let's eat and build up our strength!",
         "We sure walked a lot this morning...",
@@ -182,46 +182,46 @@
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Well, of course they are. After all, \nthey're delicious!"
+      "text": "Yes, let's. This is good stuff!"
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ah, can I have a bite of that one?",
+      "text": "Oh, can I try a bite of yours?",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Ah, sure. In exchange, give me a bite of \nyour curry.",
+      "text": "Sure, but I get a bite of curry.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "—Though it was quite an unexplainable \nfuss, the three of us enjoyed breakfast \ntogether nonetheless.",
-      "choice_data_list": []
-    },
-    {
-      "name": "Katsuragi Ace",
-      "text": "Indeed. Turned out to be quite a workout.",
+      "name": "Monologue",
+      "text": "Well, this turned out to be much ado \nabout \nnothing, but at least we got to \nenjoy a nice \nbreakfast together.",
       "choice_data_list": []
     },
     {
       "name": "Katsuragi Ace",
-      "text": "Alright, gotta eat back what I burned! \nExcuse me! I'd like a curry over here, \ntoo!",
+      "text": "Tell me about it. That could've been a \ntraining \nsession.",
+      "choice_data_list": []
+    },
+    {
+      "name": "Katsuragi Ace",
+      "text": "You know what? My stomach deserves a \nreward. \nExcuse me! One curry, please!",
       "choice_data_list": []
     },
     {
       "name": "Mr. C.B.",
-      "text": "Ah, maybe I'll get seconds too then!",
+      "text": "Oh, then maybe I'll get seconds.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "I was starving after walking around so \nmuch, so I ordered curry—though at the \ntime, I hadn't yet realized something \ncrucial.",
+      "name": "Monologue",
+      "text": "All the walking around got me hungry \ntoo, so I \nend up ordering a curry as well.",
       "choice_data_list": []
     },
     {
-      "name": "Narrator",
-      "text": "I only had a bit of extra time because I \nwoke up early— today was actually a \nweekday. ...The deadline for heading to \nwork and school was fast approaching.",
+      "name": "Monologue",
+      "text": "As I stuff my face, I fail to remember \nthat it's a \nweekday—and that the school \nbell is about to \nring.",
       "choice_data_list": []
     }
   ]
