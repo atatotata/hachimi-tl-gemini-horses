@@ -1,321 +1,310 @@
 {
-  "title": "Play with the Voice of Destiny!",
+  "title": "Frolic with the Voice of Fate!",
+  "no_wrap": true,
   "text_block_list": [
     {
       "name": "Trainer",
-      "text": "\"Getting to spend time together like this really makes me happy.\""
+      "text": "『I'm glad we can spend time together』"
     },
     {
       "name": "Epiphaneia",
-      "text": "(—Heheh! Who knew you could make a face like that, Trainer!)"
+      "text": "(——Hehe! So Trainer can make that kind of face!)"
     },
     {
       "name": "Epiphaneia",
-      "text": "(I wonder what else there is? I wanna see! \nAll kinds of expressions I've never seen before...!)"
+      "text": "(I wonder if there are others? I want to see them! \nFaces that I don't know, lots of them……!)"
     },
     {
       "name": "Cheerful Student A",
-      "text": "Somehow we ended up playing all day long, huh~. \nThanks for inviting me today!"
+      "text": "Somehow, we ended up playing all day, didn't we? \nThanks for inviting me today!"
     },
     {
       "name": "Cheerful Student B",
-      "text": "Same here! I got to see so many new sides of you, Senpai... \nUm, if it's okay with you, wanna go again sometime!?"
+      "text": "Same here! I got to see so many new sides of Senpai…… \nIf you're okay with it, how about going again sometime!?"
     },
     {
       "name": "Cheerful Student A",
-      "text": "—! Yeah, absolutely!!"
+      "text": "——! Yeah, definitely!!"
     },
     {
       "name": "Epiphaneia",
-      "text": "(I get it! If we go all out having fun, then I can too...!\n—Aha! Even the voice of destiny is telling me so!)"
+      "text": "(That's it! If we were to really go all out playing then……! \n——Yeah! Even the Voice of Fate is saying so!)"
     },
     {
-      "name": "Narrator",
-      "text": "One day off—after an early morning ambush, I was dragged to an amusement park with Epiphaneia. \nAs usual, it seemed the \"voice of destiny\" was involved.",
+      "text": "A day off——Early in the morning, Epiphaneia \ntracked me down and now we were at the amusement \npark. As always, the 『Voice of Fate』 was involved.",
       "choice_data_list": [
-        "(I'm still sleepy... but I might as well make the most of it.)",
-        "(I'm still sleepy... but I might as well make the most of it.)"
+        "(So sleepy…… But this should be fun)",
+        "(So sleepy…… But this should be fun)"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Let's ride that first! Go-karts! \nTogether, we're aiming for top speed!!",
+      "text": "Let's get on that first! Go Karts! \nLet's aim for Top Speed together!!",
       "choice_data_list": [
-        "Alright! You got it!",
-        "Okay! You got it!"
+        "Alright! Let's do it!",
+        "Okay! Let's do it!"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "WOOOOOOOOOOOH!! \nWith the two of us, we can go way faster!!",
+      "text": "Uwooooooohーーーーー!! \nIf it's us, we can keep going!!",
       "choice_data_list": [
-        "GOOOOOOOO!!"
+        "Gooooooooo!!"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "—Look! It says 2 minutes 23.1 seconds! \nWe totally blew past everyone else!!",
+      "text": "——Look! 1st with 2 minutes, 23 seconds is what it says! \nWe're head and shoulders above the rest!!",
       "choice_data_list": [
-        "No way, you're right... We did it, Epi!",
-        "No way, you're right... We did it, Epi!"
+        "Yeah…… we did it, Epi!",
+        "Yeah…… we did it, Epi!"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Whoa...! Hahaha, that right there! That hyped-up smile! \nI love it, Trainer! Yeah... it's awesome!!"
+      "text": "Ohhhh……! Hahaha, that, beaming smile! \nIt's good, Trainer! Yeah…… it's really good!!"
     },
     {
       "name": "Epiphaneia",
-      "text": "So we use these guns to take down monsters, huh? Alright, let's aim for the high score! \nTrainer, stick close to me!"
+      "text": "So with this gun, we defeat the monsters. Alright, \nlet's aim for the top score! Trainer, don't leave my side!"
     },
     {
-      "name": "Narrator",
-      "text": "(GWWAAAAARRGH!!)",
+      "text": "(Graaaaaaaーーー!!)",
       "choice_data_list": [
-        "Whoaaaah!?"
+        "Uwaaaaah!?"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Like I'd let you!! —You okay, Trainer? \nStill, if it starts off like this right from the get-go, it's gonna be a hell of a thrill!"
+      "text": "I won't let you!! ——Are you okay, Trainer? But still, if it's \nlike this just from the start, then it'll definitely be worth it!"
     },
     {
       "name": "Epiphaneia",
-      "text": "...Wait, look at that face. Were you really that scared of zombies?",
+      "text": "……wait, you've got a crazy look on your face. \nAre you that scared of zombies?",
       "choice_data_list": [
-        "W-Well, even adults get startled when jumped at."
+        "E-Even adults get jump-scared"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Haha, fair enough! \nHmm... It's not a smile, but that face is fresh and hilarious too!",
+      "text": "Haha, I see! \nHmm…… It's not a smile, but it's still new and interesting!",
       "choice_data_list": [
-        "Hilarious, huh... Well, as long as you're having fun, Epi."
+        "Well…… As long as you're having fun"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Oh, they're taking commemorative photos over there! \nWanna take one together!?",
+      "text": "Oh, looks like they're taking commemorative photos \nover there! Why don't we go get one taken too!?",
       "choice_data_list": [
-        "Sounds great! Let's—",
-        "Sounds fun! Let's—"
-      ]
-    },
-    {
-      "name": "Amusement Park Staff",
-      "text": "Excuse me, sir! Would you like horse ear headbands? \nYou can match with your companion!",
-      "choice_data_list": [
-        "...Maybe wearing something like this once in a while is fine?"
+        "Sounds good! Then——",
+        "Sounds good! Then——"
       ]
     },
     {
       "name": "Amusement Park Staff",
-      "text": "Excuse me, ma'am! Would you like horse ear headbands? \nYou can match with your companion!",
+      "text": "Hey, you there——how about an Uma eared headband? \nYou can match with the person with you!",
       "choice_data_list": [
-        "...Maybe wearing something like this once in a while is fine?"
+        "……Once in a while this is fine"
       ]
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "Ooh, suits you! You look just like an Umamusume, Trainer! \nAlright staff member, snap one for us too!"
     },
     {
       "name": "Amusement Park Staff",
-      "text": "Say cheese!!"
-    },
-    {
-      "name": "Narrator",
-      "text": "I look at the photo handed over by the staff. \nBoth Epiphaneia and I, wearing horse ears, were captured beaming ear-to-ear.",
+      "text": "Hey, you there——how about an Uma eared headband? \nYou can match with the person with you!",
       "choice_data_list": [
-        "I look... pretty carried away with myself.",
-        "I look... pretty carried away with myself."
+        "……Once in a while this is fine"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "What's wrong with that? \nI think you look fantastic when you're caught up in the fun!"
+      "text": "Oohh, it looks good on you! Trainer's just like an Uma Musume too! \nAlright, Staff-san, please get a picture of us too!"
     },
     {
-      "name": "Epiphaneia",
-      "text": "—Yeah, coming to the amusement park was definitely the right call! \nI've seen nothing but new expressions all day!"
+      "name": "Amusement Park Staff",
+      "text": "Okay, Cheese!!"
     },
     {
-      "name": "Epiphaneia",
-      "text": "...And I wanna see way, way more!"
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "If I remember right, we haven't checked out this area yet, right? An arcade area, huh—\nOh! Wouldn't that be perfect!?"
-    },
-    {
-      "name": "Narrator",
-      "text": "Epiphaneia points toward—the \"Heart-Throbbing Compatibility Test.\" \nThe sign reads, \"You might discover a whole new side of each other!?\""
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "It says \"new side\"! Hey, I wanna do this!! \nCome on, what do you say, Trainer!!"
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "Let's go now! Right now! Hurry, hurry!!"
-    },
-    {
-      "name": "Machine Announcement",
-      "text": "\"Face each other and stare deep into their eyes♡\nPlace one hand on the sensor—and start your Heart-Throbbing Compatibility Test!\"",
+      "text": "I took a look at the photo that was taken for us. Wearing the Uma \nears, Epiphaneia and I were captured in the photo with bright smiles.",
       "choice_data_list": [
-        "(......This is...)"
-      ]
-    },
-    {
-      "name": "Narrator",
-      "text": "Inside the cramped booth, I stand face-to-face with Epiphaneia. \nThe atmosphere radiating from the machine is... frankly, pretty embarrassing."
-    },
-    {
-      "name": "Machine Announcement",
-      "text": "\"Answer the randomly selected questions honestly♡\nStarting with the player on the left, here is your first question—What was your first impression of your partner?\""
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "—First impression? \nMy destiny!! I just knew it intuitively, that you were the only one!"
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "No one else could ever compare! \nEver since that day I found you—you're my one and only destiny!",
-      "choice_data_list": [
-        "...I see. Thank you.",
-        "...I see. Thank you."
+        "We're having way too much fun",
+        "We're having way too much fun"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Next is your turn, Trainer! What was your first impression of me!",
+      "text": "And is there anything wrong with that? \nThat carefree look on your face is really good too, Trainer!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——Yeah, coming to the amusement park was a good idea! \nThere's been nothing but new expressions on your face!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "……More, I want to see more!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "I think we haven't been over here yet? Game Area, huh—— \nOh! Doesn't that look good!?"
+    },
+    {
+      "text": "The thing that Epiphaneia was pointing at—— \n『Heart-throbbing Compatibility Test』. 『Maybe you'll \ndiscover a new face of each other!』 was written there."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "A 『New Face』 is what it says! Hey, I want to try this!! \nIt's okay, right!? Trainer!!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Let's go! Right now! Let's hurry!!"
+    },
+    {
+      "name": "Booth Announcer",
+      "text": "『Looks deeply in to each other's eyes♡ Place one hand on the \nsensor——then, the Heart-throbbing compatibility test will begin!』",
       "choice_data_list": [
-        "How should I put it, um, sparks—"
+        "(…………This is……)"
+      ]
+    },
+    {
+      "text": "I stand face to face with Epiphaneia inside a cramped booth. The \natmosphere inside the booth was——well, it was really embarrassing."
+    },
+    {
+      "name": "Booth Announcer",
+      "text": "『You'll be asked questions at random, answer them honestly♡ \nLet's start with you on the left——First question: What \nwas your first impression your partner?』"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——My first impression? They are my Fate!! \nI knew it instantly, that it had to be this person!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "I couldn't imagine it being anyone else! \nWhat I found that day——was that you are my Fate!",
+      "choice_data_list": [
+        "……I see, thank you",
+        "……I see, thank you"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "—I knew it! \nIt really is you!"
-    },
-    {
-      "name": "Narrator",
-      "text": "I tell her that the moment our eyes met, it felt as though sparks flew—\nthat's just how intense our first encounter was."
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "! You saw it too, Trainer? The spark of destiny!\n—Haha, talk about mutual love!",
+      "text": "Next it's your turn Trainer! What was your first impression of me!?",
       "choice_data_list": [
-        "Well, I suppose you could put it that way."
+        "How should I put it? Well, Sparks flew——"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Yeah! After all, \nyou don't have eyes for anyone but me either, right?"
+      "text": "——I see! \nIt's you, isn't it!?"
     },
     {
-      "name": "Machine Announcement",
-      "text": "\"Now for the next question! What is your favorite thing about your partner?\""
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "Next one already?—Let's see, your expressions! \nBeing with you today reminded me again, they change constantly and I never get tired of watching!"
+      "text": "From the moment our eyes met, it felt like sparks flew—— \nI answer that that's just how impactful the encounter was."
     },
     {
       "name": "Epiphaneia",
-      "text": "When you're surprised or flustered, it's super cute, \nand seeing you have fun makes me wanna make you even happier!",
+      "text": "! Then, Trainer was able to see it too? That fateful spark! \n——Haha, I guess that's what's called Mutual Attraction!",
       "choice_data_list": [
-        "(...As straightforward as ever.)"
+        "I guess you could call it that"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Haha! I love that bashful look you have right now too!"
+      "text": "Yeah! \nAnd you too, aside from me, you can't think of anyone else, right?"
+    },
+    {
+      "name": "Booth Announcer",
+      "text": "『Then, next question! What do you like about your partner?』"
     },
     {
       "name": "Epiphaneia",
-      "text": "—Hey, what do you like about me, Trainer? \nWon't you tell me?",
+      "text": "Already on to the next one?——Let's see, your expression! \nI was reminded of it again and again today. I never get \nbored of seeing how it changes from moment to moment!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Your surprised face, and your flustered face. I think they're cute. \nAnd when I see you having fun, I want to make you even happier!",
       "choice_data_list": [
-        "Hmm... Let's see..."
-      ]
-    },
-    {
-      "name": "Narrator",
-      "text": "The answer that came to mind was—her \"eyes.\" Ever since we met, \nI had always found that comet-like brilliance captivating."
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "My eyes, huh? Makes sense—I know! \nIf you like 'em that much, you can look even closer, you know?"
-    },
-    {
-      "name": "Narrator",
-      "text": "The next second, she yanks my hand, \npulling her face right up to mine in an instant."
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "Here, look all you want! Oh, should I get closer!? \nAlright, even closer—!"
-    },
-    {
-      "name": "Narrator",
-      "text": "(BONK!!)"
-    },
-    {
-      "name": "Narrator",
-      "text": "The world spins, and stars flash before my eyes. \nIn her excessive enthusiasm, Epiphaneia apparently delivered a massive headbutt."
-    },
-    {
-      "name": "Epiphaneia",
-      "text": "Ahaha! My bad, I went too far! \nNext is... \"What is an embarrassing secret you haven't told your partner?\" it says!",
-      "choice_data_list": [
-        "What kind of question is that!?",
-        "What kind of question is that!?"
+        "(……As straight-forward as always)"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "Sounds like an interesting question to me! I don't have one, but—what about you, Trainer? \nFrom that reaction, you definitely do! Come on, tell me, tell me!",
+      "text": "Haha! And right now, I like that embarrassed look on your face too!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "——Hey, Trainer. What do you like about me? \nWill you tell me?",
       "choice_data_list": [
-        "P-Please, have mercy—!!",
-        "P-Please, have mercy—!!"
+        "Hmmm…… let's see"
+      ]
+    },
+    {
+      "text": "The first thing that came to mind was——her 『Eyes』. Sparkling like comets—— \nFrom the moment we first met, I had thought they were beautiful."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "My eyes, huh. I see——in that case! \nIf you like them that much, you can see them from even closer, you know?"
+    },
+    {
+      "text": "In that moment, she gripped my hand and pulled. \nSuddenly, Epiphaneia's eyes were very close."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "C'mon c'mon, look as much as you like! \nAh, would even closer be better!? Alright, closer——!"
+    },
+    {
+      "text": "(Bonk!!)"
+    },
+    {
+      "text": "The world shuddered and sparks flew before my eyes. \nEpiphaneia had leaned in so quickly that she headbutted me."
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Ahaha! Sorry, got too excited! Next is……『What's an embarrassing \nsecret you haven't revealed to your partner?』 is what it says!",
+      "choice_data_list": [
+        "What's with that question!?",
+        "What's with that question!?"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "The result is—75%? Well, not bad for a first try!"
+      "text": "It's an interesting question isn't it!? I don't \nhave one but——what about Trainer? Judging by that \nreaction, you have one don't you!? Hey, tell me!",
+      "choice_data_list": [
+        "G-Give me a break～!!",
+        "G-Give me a break～!!"
+      ]
     },
     {
       "name": "Epiphaneia",
-      "text": "This game is awesome! I learned so much about you. \nAnd I got to see tons of new expressions too! It was the best!"
+      "text": "The result is——75%? Well, I guess that's how it is at the start!"
     },
     {
       "name": "Epiphaneia",
-      "text": "Oh, looks like nobody's in line. \nPerfect timing, let's play again!",
+      "text": "This was quite the wonderful game, wasn't it? I got to learn a lot \nabout you. And I got to see a lot more of you! It was the best!"
+    },
+    {
+      "name": "Epiphaneia",
+      "text": "Oh, looks like there's nobody up next. \nGreat, let's play again!",
       "choice_data_list": [
         "Play again!?"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "There must be questions that didn't pop up earlier, right? That means \nI might see even more faces I haven't seen before! Right!?"
+      "text": "There were questions that didn't get asked last time right? \nAnd so, maybe I'll get to see even more new expressions! Right!?"
     },
     {
-      "name": "Narrator",
-      "text": "After that, Epiphaneia took quite a liking to the \"Compatibility Test,\" \nand having accompanied her through several rounds—before we knew it, night had completely fallen."
+      "text": "After that, since Epiphaneia had taken a liking \nto it, we replayed that 『Compatibility Test』 multiple \ntimes——and before we knew it, night had fallen."
     },
     {
       "name": "Epiphaneia",
-      "text": "Phew, that was a blast! \nDidn't we conquer pretty much every question by now?",
+      "text": "Haaah, we had so much fun! \nDo you think we completed all of the questions?",
       "choice_data_list": [
-        "It's pitch-black out. Should we head home soon?"
+        "It's gotten dark, we should head back"
       ]
     },
     {
       "name": "Epiphaneia",
-      "text": "No way, I'm not letting you go home yet! \nThere's still time before closing, and we haven't seen the parade!"
+      "text": "No way, I won't let you leave yet! \nThere's still time until closing time, and there's still the parade!"
     },
     {
       "name": "Epiphaneia",
-      "text": "Let's play our hearts out until the very last second! \nI'm sure I'll get to see even more new faces—the voice of destiny says so too!"
+      "text": "We're gonna keep playing until the very last minute! I'll be able to \nsee even more new expressions for sure——The Voice of Fate says so!"
     }
-  ],
-  "no_wrap": true
+  ]
 }
