@@ -1,3 +1,7 @@
+## 2026-12-22 -- JP 2026-12 update
+- Added 81 new Japanese text strings (missions, login bonuses, anime/radio notices, compensation items and skill descriptions) and refreshed 6 changed entries including Daring Tact's "Regalia of White Light" racewear and four skill descriptions.
+- Translated 3 new home timelines for Dream Journey, Victoire Pisa and Efforia.
+
 ## 2026-12-22 -- batch translation model update
 - Switched the batch translation and voice-bible scripts from `antigravity/gemini-4-hydrogen-low` to OmniRoute's `task-cheap` ("Task Combo - Cheap") combo, keeping low effort.
 
