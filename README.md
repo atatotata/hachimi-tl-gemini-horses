@@ -46,7 +46,7 @@ Maintainer notes for pulling in a Global patch without breaking the rules above.
 6. **Guard and index.** Run `guard_literal_newlines.py`, `guard_excluded_keys.py --ci` and `guard_trainer_honorifics.py --ci` (all in `tools/master_translate/`), then `py -3.12 sync_umatl.py --regen-index`. Use Python 3.12: 3.13 has no `blake3`, so the hashes come out wrong.
 7. **Ship.** Commit `main`, propagate to `full`, `full-slim`, `community` and `lore` (the last two keep UmaTL `cat47` names), mirror to `hachimi\localized_data_1` with `robocopy`, and check CI.
 
-Batch translation (`translate_newstories.py`, `translate_master.py`, `enrich_voice_bible.py`) runs on `antigravity/gemini-4-hydrogen-low` at low effort. Reasoning tokens count against `max_tokens`, so a tiny limit (e.g. 64) can come back empty; the batch scripts use large limits.
+Batch translation (`translate_newstories.py`, `translate_master.py`, `enrich_voice_bible.py`) runs on `task-cheap` at low effort. Reasoning tokens count against `max_tokens`, so a tiny limit (e.g. 64) can come back empty; the batch scripts use large limits.
 
 ## Quick Tips
 
