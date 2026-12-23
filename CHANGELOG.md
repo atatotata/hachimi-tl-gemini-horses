@@ -1,3 +1,6 @@
+## 2026-12-22 -- batch translation model update
+- Switched the batch translation and voice-bible scripts from `antigravity/gemini-4-hydrogen-low` to OmniRoute's `task-cheap` ("Task Combo - Cheap") combo, keeping low effort.
+
 ## 2026-12-02 -- Global update import
 - Adopted official Global wording for 384 interface strings (mostly story titles and missions) and 383 voice lines (mostly Nice Nature and Matikanefukukitaru's new lines), and renamed "Recollection Bookmark" to Global's "Memory Marker".
 - Refreshed 1,185 story and home scenes with Global's latest English text, while keeping each character's own nickname for you (Tore-san, Tore-pi and friends), our player choices and our name spellings.
