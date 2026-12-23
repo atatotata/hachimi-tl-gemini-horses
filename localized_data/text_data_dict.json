@@ -22,7 +22,7 @@
     "335": "The entered code is not currently eligible.",
     "336": "A connection error occurred.",
     "337": "Unapproved cancellations of carat purchases have been found on this account. If these cancellations continue, restrictions may be imposed on purchasing.",
-    "338": "Due to the continued unapproved cancellation of carat purchases, purchasing restrictions have been imposed on this account.",
+    "338": "Due to the continued unapproved cancellation of carat purchases, purchasing restrictions have been imposed on this account.\n\nIf you have purchased a subscription product, you will need to cancel it through your platform.\nPlease be aware of this.",
     "339": "Price information about the carats you tried to purchase could not be retrieved. Please wait and try again later.",
     "706": "DMM One-time Token expired. Please restart the game from DMM GAME PLAYER.",
     "708": "No linked data exists.\nReturning to title screen.",
@@ -235,7 +235,8 @@
     "9852": "This Share ID has expired.",
     "9901": "This Umamusume cannot be set as a comparison target.\nReturning to the title screen.",
     "9902": "That Share ID does not exist.",
-    "9903": "This Share ID has expired."
+    "9903": "This Share ID has expired.",
+    "341": "This code requires verification.\n\nPlease contact us via [Support] in the menu."
   },
   "2": {
     "101": "Under Maintenance",
@@ -473,7 +474,8 @@
     "9852": "Share ID Error",
     "9901": "Comparison Target Error",
     "9902": "Share ID Error",
-    "9903": "Share ID Error"
+    "9903": "Share ID Error",
+    "341": "Code Error"
   },
   "3": {
     "1": "Each Umamusume has different goals.\\nThis is your goal for the time being!",
@@ -2466,7 +2468,9 @@
     "5010": "A report compiling data on Umamusume factors.\nCan be used for Factor Enhancement.",
     "5703": "A report summarizing Agnes Tachyon's\nresearch findings.\nUsed to enhance factors.",
     "3017": "A ticket required to enter races in the League of Heroes.\n*Cannot be carried over to the next event.",
-    "359": "Exchangeable for a ★3 character from a list."
+    "359": "Exchangeable for a ★3 character from a list.",
+    "366": "A voucher that can be exchanged for a\n★3 Trainee Umamusume of your choice from the list.",
+    "5011": "A report compiling data on Umamusume factors.\nCan be used for Factor Enhancement."
   },
   "13": {
     "10001": "Tutorial Scout",
@@ -3386,7 +3390,7 @@
     "107301": "Tsurumaru Tsuyoshi's Signature Racewear",
     "107401": "Brunissage Line",
     "107446": "O Twinkling Snow Lolita",
-    "107501": "Signature Racewear (Daring Tact)",
+    "107501": "Regalia of White Light",
     "107601": "Saisir le rêve",
     "107901": "Triumphant Return of the Auspicious Star",
     "108002": "Twilit Neo-Kagura",
@@ -5423,7 +5427,9 @@
     "5010": "Factor Enhancement Report",
     "5703": "Factor Research Report",
     "3017": "League Ticket",
-    "359": "Awakening Lv 6/7 Added Umamusume Voucher: Round 5"
+    "359": "Awakening Lv 6/7 Added Umamusume Voucher: Round 5",
+    "366": "Special ★3 Voucher",
+    "5011": "Factor Enhancement Report"
   },
   "24": {
     "1": "The hottest new shoe from a popular sprinting brand. Used to raise Potential Level.",
@@ -6233,7 +6239,9 @@
     "5010": "A report compiling data on Umamusume factors.\nCan be used for Factor Enhancement.",
     "5703": "A report summarizing Agnes Tachyon's research findings.\nUsed to enhance factors.",
     "3017": "A ticket required to participate in League of Heroes races.\n*Cannot be carried over to future events.",
-    "359": "Exchangeable for a ★3 character from a list."
+    "359": "Exchangeable for a ★3 character from a list.",
+    "366": "A voucher that can be exchanged for a\n★3 Trainee Umamusume of your choice from the list.",
+    "5011": "A report compiling data on Umamusume factors.\nCan be used for Factor Enhancement."
   },
   "25": {
     "48": "Normally obtained by converting R Support Cards in Support Card Storage.",
@@ -18375,7 +18383,8 @@
     "314": "700 Jewels",
     "315": "Awakening Lv 5 Item Pack",
     "316": "700 Jewels",
-    "317": "Awakening Lv 5 Item Pack"
+    "317": "Awakening Lv 5 Item Pack",
+    "318": "Limit 1: 1,500"
   },
   "47": {
     "10071": "Warning Shot!",
@@ -20632,7 +20641,7 @@
     "100231": "<b>Target Speed +0.45 m/s for 5 s</b> when: Final leg or later AND Final corner/straight AND Position ≤4 AND Rushed 0 times\n<b>Target Speed +0.35 m/s for 5 s</b> when: Final leg or later AND Final corner/straight AND Position ≤4",
     "100241": "<b>Target Speed +0.25 m/s, Acceleration +0.3 m/s² for 5 s</b> when: Final corner/straight AND Blocked (side) for ≥2s AND Position ≤3",
     "100251": "<b>Target Speed +0.25 m/s, Current Speed -0.05 m/s to 5 closest ahead for 6 s</b> when: After 50% distance AND In trailing 60% AND In leading 70%",
-    "100261": "<b>Target Speed +0.45 m/s for 5 s</b> when: Start not bad AND Position ≤3 AND On final straight AND Stayed in leading 20%\n<b>Target Speed +0.35 m/s for 5 s</b> when: Start not bad AND Position ≤3 AND On final straight",
+    "100261": "<b>Target Speed +0.45 m/s for 5 s</b> when: Position ≤3 AND On final straight AND Stayed in leading 20%\n<b>Target Speed +0.35 m/s for 5 s</b> when: Position ≤3 AND On final straight",
     "100271": "<b>Acceleration +0.4 m/s² for 4 s</b> when: Final leg or later AND In corner AND In trailing 35% AND In leading 70%",
     "100281": "<b>Current Speed (natural decel) +0.25 m/s for 5 s</b> when: After 45% distance AND Before 60% distance AND Position ≥2 AND In leading 50% AND Overtaking AND Sprint\n<b>Target Speed +0.25 m/s for 5 s</b> when: After 45% distance AND Before 60% distance AND Position ≥2 AND In leading 50% AND Overtaking",
     "100291": "<b>Target Speed +0.35 m/s for 5 s</b> when: Distance to first ≤5m AND Remaining distance ≤300m AND In leading 40%",
@@ -21842,7 +21851,7 @@
     "900231": "<b>Target Speed +0.25 m/s for 3 s</b> when: Final leg or later AND Final corner/straight AND Position ≤4 AND Rushed 0 times\n<b>Target Speed +0.15 m/s for 3 s</b> when: Final leg or later AND Final corner/straight AND Position ≤4",
     "900241": "<b>Target Speed +0.05 m/s, Acceleration +0.1 m/s² for 3 s</b> when: Final corner/straight AND Blocked (side) for ≥2s AND Position ≤3",
     "900251": "<b>Target Speed +0.05 m/s, Current Speed -0.03 m/s to 5 closest ahead for 3.6 s</b> when: After 50% distance AND In trailing 60% AND In leading 70%",
-    "900261": "<b>Target Speed +0.25 m/s for 3 s</b> when: Start not bad AND Position ≤3 AND On final straight AND Stayed in leading 20%\n<b>Target Speed +0.15 m/s for 3 s</b> when: Start not bad AND Position ≤3 AND On final straight",
+    "900261": "<b>Target Speed +0.25 m/s for 3 s</b> when: Position ≤3 AND On final straight AND Stayed in leading 20%\n<b>Target Speed +0.15 m/s for 3 s</b> when: Position ≤3 AND On final straight",
     "900271": "<b>Acceleration +0.2 m/s² for 2.4 s</b> when: Final leg or later AND In corner AND In trailing 35% AND In leading 70%",
     "900281": "<b>Current Speed (natural decel) +0.05 m/s for 3 s</b> when: After 45% distance AND Before 60% distance AND Position ≥2 AND In leading 50% AND Overtaking AND Sprint\n<b>Target Speed +0.05 m/s for 3 s</b> when: After 45% distance AND Before 60% distance AND Position ≥2 AND In leading 50% AND Overtaking",
     "900291": "<b>Target Speed +0.15 m/s for 3 s</b> when: Distance to first ≤5m AND Remaining distance ≤300m AND In leading 40%",
@@ -22258,8 +22267,8 @@
     "102502211": "<b>Current Speed (natural decel) +0.45 m/s for 3 s</b> when: Long AND Chaser AND Final leg first half (random) AND Last spurt endurance good",
     "102503111": "<b>Current Speed (natural decel) +0.35 m/s for 3 s</b> when: Long AND Final corner/straight AND In corner AND Betweener",
     "102503211": "<b>Acceleration +0.5 m/s² for 0.9 s</b> when: Betweener AND Long AND Last spurt (mode)",
-    "102601111": "<b>Acceleration +0.5 m/s² for 1.2 s</b> when: Runner AND Always",
-    "102601211": "<b>Current HP +5.5%, Target Speed +0.15 m/s for 3 s</b> when: Medium AND Middle leg (random) AND Position ≤3",
+    "102601111": "Acceleration greatly increases at the start;\nin a 2400m race at Tokyo Racecourse,\nit increases tremendously <Strategy: Pace>",
+    "102601211": "Recovers stamina upon entering the middle leg;\nafterward, if in front somewhere during the middle leg,\nspeed slightly increases <Medium>",
     "102602111": "<b>Target Speed +0.35 m/s, Current HP +1.5% for 3 s</b> when: Runner AND Middle leg (random) AND In leading 50%",
     "102602121": "<b>Target Speed +0.35 m/s for 4 s</b> when: Runner AND Middle leg latter half (random) AND In leading 50% AND Base wit ≥1200",
     "102602211": "<b>Start Reaction Time -60%, All stats +10 indefinitely</b> when: Always",
@@ -23132,7 +23141,8 @@
     "314": "Awakening Lv 6 & 7 Added\n700 Jewels + Umamusume Voucher",
     "315": "Mihono Bourbon\nAwakening Lv 5 Item Pack",
     "316": "Awakening Lv 6/7 Added Umamusume Voucher + 770 Jewels",
-    "317": "Mihono Bourbon Awakening Lv 5 Item Pack"
+    "317": "Mihono Bourbon Awakening Lv 5 Item Pack",
+    "318": "Cygames ID 2nd Anniv. (Limit 1)\n1,650 Jewels"
   },
   "55": {
     "101": "Speed",
@@ -24873,7 +24883,16 @@
     "10117": "Touch! SUNTORY Collab Campaign\nSerial code reward.",
     "10111": "Purchase bonus for the Umamusume: Pretty Derby 6th EVENT The New Frontier Blu-ray.",
     "10118": "WINNING LIVE 36 Purchase Bonus.",
-    "10119": "WINNING LIVE 37 purchase bonus."
+    "10119": "WINNING LIVE 37 purchase bonus.",
+    "75": "Team Stadium CLASS maintenance reward.",
+    "76": "Comeback Campaign\nDay {0} login bonus.",
+    "77": "Comeback Campaign\nDay {0} mission reward.",
+    "78": "Apology for extended maintenance.",
+    "79": "Compensation for extended maintenance.",
+    "80": "Compensation for UmaSub.",
+    "81": "Compensation for Uma Pass.",
+    "82": "Compensation for the Factor Re-acquisition Pass.",
+    "83": "Compensation for the Factor Assignment Pass."
   },
   "65": {
     "100101": "Rookie Trainer",
@@ -36607,7 +36626,35 @@
     "2600205": "[Real Report!! 24 Hours on Golden Holy Night]\nComplete training 2 times",
     "2600206": "[Real Report!! 24 Hours on Golden Holy Night]\nComplete training 4 times",
     "2600207": "[Real Report!! 24 Hours on Golden Holy Night]\nComplete training 7 times",
-    "2600208": "[Real Report!! 24 Hours on Golden Holy Night]\nComplete training 10 times"
+    "2600208": "[Real Report!! 24 Hours on Golden Holy Night]\nComplete training 10 times",
+    "1002717": "[Asahi Hai FS] Clear all career goals 1 time",
+    "1002718": "[Asahi Hai FS] Clear all career goals 2 times",
+    "1002719": "[Asahi Hai FS] Clear all career goals 3 times",
+    "1002720": "[Asahi Hai FS] Complete training 1 time with an Umamusume with Mile Aptitude A or higher",
+    "1002721": "[Asahi Hai FS] Win 5 G1 races during training",
+    "1002722": "[Asahi Hai FS] Complete all limited missions",
+    "1002723": "[Hopeful S] Clear all career goals 1 time",
+    "1002724": "[Hopeful S] Clear all career goals 2 times",
+    "1002725": "[Hopeful S] Clear all career goals 3 times",
+    "1002726": "[Hopeful S] Complete training 1 time with an Umamusume with Medium Aptitude A or higher",
+    "1002727": "[Hopeful S] Win 5 G1 races during training",
+    "1002728": "[Hopeful S] Complete all limited missions",
+    "1002729": "[Arima Kinen] Clear all career goals 1 time",
+    "1002730": "[Arima Kinen] Clear all career goals 2 times",
+    "1002731": "[Arima Kinen] Clear all career goals 3 times",
+    "1002732": "[Arima Kinen] Complete training 1 time with an Umamusume with Long Aptitude A or higher",
+    "1002733": "[Arima Kinen] Win 5 G1 races during training",
+    "1002734": "[Arima Kinen] Complete all limited missions",
+    "1002735": "[Tokyo Daishoten] Clear all career goals 1 time",
+    "1002736": "[Tokyo Daishoten] Clear all career goals 2 times",
+    "1002737": "[Tokyo Daishoten] Clear all career goals 3 times",
+    "1002738": "[Tokyo Daishoten] Complete training 1 time with an Umamusume with Dirt Aptitude A or higher",
+    "1002739": "[Tokyo Daishoten] Win 5 G1 races during training",
+    "1002740": "[Tokyo Daishoten] Complete all limited missions",
+    "2600241": "[Cold Stars, Lit Invariant]\nComplete training 2 times",
+    "2600242": "[Cold Stars, Lit Invariant]\nComplete training 4 times",
+    "2600243": "[Cold Stars, Lit Invariant]\nComplete training 7 times",
+    "2600244": "[Cold Stars, Lit Invariant]\nComplete training 10 times"
   },
   "68": {
     "1": "Special Week's Snapshot #1:",
@@ -38150,7 +38197,8 @@
     "30277": "\"Umayuru: Full Gate!\" Episode 24 Release Login Bonus",
     "30278": "\"Umayuru: Full Gate!\" Episode 25 Release Login Bonus",
     "30279": "\"Umayuru: Full Gate!\" Episode 26 Release Login Bonus",
-    "30280": "New Training Scenario \"Shuntaisai Chapter\" Release Celebration Login Bonus"
+    "30280": "New Training Scenario \"Shuntaisai Chapter\" Release Celebration Login Bonus",
+    "30281": "Number Collab Login Bonus 3"
   },
   "75": {
     "10001": "[Tracen Academy] Special Week",
@@ -54038,7 +54086,20 @@
     "1129": "Fall G1 Missions #3 \nHanshin JF",
     "1130": "Fall G1 Missions #3 \nZen-Nippon Junior Yushun",
     "1152": "Increased Attempts",
-    "1165": "Daily 1-Pull Consecutive Chance"
+    "1165": "Daily 1-Pull Consecutive Chance",
+    "1131": "Fall G1 Missions #3 \nAsahi Hai FS",
+    "1132": "Fall G1 Missions #3 \nHopeful S",
+    "1133": "Fall G1 Missions #3 \nArima Kinen",
+    "1134": "Fall G1 Missions #3 \nTokyo Daishoten",
+    "1156": "Bond Level Gain Major UP",
+    "1157": "Bond Level Gain Major UP",
+    "1158": "Bond Level Gain Major UP",
+    "1159": "Training Bond Level Super Gain",
+    "1160": "Stroll Mood Points UP",
+    "1161": "Attempts UP",
+    "1191": "1/2 TP Cost",
+    "1192": "Factor Re-Roll Count Major UP",
+    "1193": "Rental Count Major UP"
   },
   "188": {
     "1": "Obtain double the amount of certain Career rewards",
@@ -54502,7 +54563,16 @@
     "1146": "Halves the Money cost required to rent\nLegacy Umamusume when starting training",
     "1147": "Grants 2 additional free continues",
     "1152": "Get 3 extra tickets each day.",
-    "1165": "Chance to pull the once-per-day\ndiscounted Scout one more time on eligible banners."
+    "1165": "Chance to pull the once-per-day\ndiscounted Scout one more time on eligible banners.",
+    "1156": "Greatly increases the amount of\nBond gained during Training.",
+    "1157": "Greatly increases the amount of\nBond gained in Team Stadium.",
+    "1158": "Greatly increases the amount of\nBond gained in National Tours.",
+    "1159": "Gain 500 extra Bond\nduring Training (Up to 3 times).",
+    "1160": "Once per day, doubles the amount\nof Outing Spirit gained in Training.",
+    "1161": "Increases daily replenished Tickets by 3.",
+    "1191": "Halves the TP cost to start Training.",
+    "1192": "Twice per training run, in addition to the standard Factor Re-roll,\nyou can re-roll Factors without consuming TP.",
+    "1193": "Increases Legacy Umamusume rental limit by 10."
   },
   "189": {
     "1001": "Dashing towards Your Dreams",
@@ -57765,7 +57835,9 @@
     "9009": "7th EVENT WORLD TOUR\\nTHE STAGE in LOS ANGELES\\nReplays available for a limited time!",
     "1123": "7th EVENT WORLD TOUR\n\"THE STAGE\" in LONDON\nTaking place Jan 19 (Tue) & 20 (Wed), 2027 (GMT)!",
     "1124": "Radio: \"Umamusume's All Night Nippon GOLD\"\nAirs on Nippon Broadcasting System\nNov 27 (Fri), 22:00–24:00!",
-    "1125": "Radio: \"Umamusume's All Night Nippon GOLD\"\nAvailable on radiko Time Free\nuntil Dec 4 (Fri)!"
+    "1125": "Radio: \"Umamusume's All Night Nippon GOLD\"\nAvailable on radiko Time Free\nuntil Dec 4 (Fri)!",
+    "1126": "A special Umamusume feature with an all-new cover illustration!\nA massive Arima Kinen-themed volume\nof \"Number\" issue 1157 is on sale now!",
+    "1127": "7th EVENT WORLD TOUR\n\"THE STAGE\" in SEOUL\nTaking place Mar 13 (Sat) & 14 (Sun), 2027 (KST)!"
   },
   "197": {
     "43": "Spend 10 carats to recover 1 RP."
@@ -80158,7 +80230,11 @@
     "1075": "You finished in 96th place or above in League of Heroes!\n<color=#ff9900>You are eligible for a special prize!</color>\n\nWould you like to open the website using your\nTrainer ID to claim your prize?",
     "1096": "Radio: \"Umamusume's All Night Nippon GOLD\"\nAirs on Nippon Broadcasting System Today from 22:00 to 24:00!",
     "1097": "Radio: \"Umamusume's All Night Nippon GOLD\"\nNow Airing on Nippon Broadcasting System (22:00–24:00)!",
-    "1047": "Anime \"Umayuru: Full Gate!\"\nEpisode 11 is now streaming!"
+    "1047": "Anime \"Umayuru: Full Gate!\"\nEpisode 11 is now streaming!",
+    "979": "PakaLive TV': Airing Today from 20:00!",
+    "980": "PakaLive TV': Now Live!",
+    "1048": "Anime \"Umayuru: Full Gate!\"\nEpisode 12 is now streaming!",
+    "1049": "Anime \"Umayuru: Full Gate!\"\nEpisode 13 is now streaming!"
   },
   "268": {
     "1": "Grab Some Grub",
@@ -80509,7 +80585,11 @@
     "1046": "To watch, you will be redirected to an\nexternal website to play the YouTube video.",
     "1096": "Tapping [OK] will take you\nto an external website.",
     "1097": "Tapping [OK] will take you\nto an external website.",
-    "1047": "To watch, you will be redirected to an\nexternal website to play the YouTube video."
+    "1047": "To watch, you will be redirected to an\nexternal website to play the YouTube video.",
+    "979": "To watch, you will need to be redirected to an\nexternal website to play the YouTube video.",
+    "980": "To watch, you will need to be redirected to an\nexternal website to play the YouTube video.",
+    "1048": "To watch, you will need to be redirected to an\nexternal website to play the YouTube video.",
+    "1049": "To watch, you will need to be redirected to an\nexternal website to play the YouTube video."
   },
   "271": {
     "100101": "This choco carrot is filled with all my \\ngratitude! When I'm sad, you cheer me\\nup as much as eating a carrot would! I\\nhope you'll accept this token of my thanks!\\n-Spe",
@@ -87713,7 +87793,8 @@
     "55": "Story Event Announced!",
     "56": "Story Event Announced!",
     "57": " Story Event Coming Soon!",
-    "58": "Story Event Coming Soon!"
+    "58": "Story Event Coming Soon!",
+    "59": "Story Event Coming Soon!"
   },
   "212": {
     "3": "<caption = ''>The story event \"Beaches, Bathing Suits & Blazing Trails\" will start on Oct 14 at 22:00 (UTC) !\\n\\nDuring the event, you can train Umamusume to obtain Event Points and Prize Coins, which let you unlock story episodes, event-exclusive Support Cards, and more!\\n\\nEvent previews now come with voice lines!\\nOnce the event reward collection period ends, preview voice recordings can be played by going to Story > Extras from the Home screen.</caption>\\n\\n<caption = 'Event Period'>Available: 22:00 Oct 14 - 21:59 Oct 27 (UTC)</caption>\\n\\n<caption = 'Important Information'>1. For more information, check the notice posted after the start of the event or the Help button at the top-right of the event page.\\n2. Event duration and content are subject to change without prior notice.</caption>"
