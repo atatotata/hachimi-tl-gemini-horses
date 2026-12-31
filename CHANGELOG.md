@@ -1,3 +1,6 @@
+## 2026-12-31 -- skill reference fixes
+- Fixed skill descriptions that showed a skill ID or raw code instead of a skill name: One Noodle Refill, Coming Right Up♪, Innocent Prayer: Holy Light, Awakened Saint and Heaven's Grace.
+
 ## 2026-12-31 -- JP New Year update: Maurice
 - Added Maurice: her character story, training story, home-screen scenes, 182 voice lines and a voice guide entry. She calls you Tore-san.
 - Translated 123 new story and home scenes in total, including new support card stories for Verxina, Win Variation and Maurice, and the New Year event story.
