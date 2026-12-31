@@ -1,3 +1,11 @@
+## 2026-12-31 -- JP New Year update: Maurice
+- Added Maurice: her character story, training story, home-screen scenes, 182 voice lines and a voice guide entry. She calls you Tore-san.
+- Translated 123 new story and home scenes in total, including new support card stories for Verxina, Win Variation and Maurice, and the New Year event story.
+- Translated 562 new text strings (skills, outfits, support cards, missions, titles and gacha banners) and 299 new voice lines.
+- Updated the League of Heroes tutorial for the new Welcome League, corrected a skill that named the wrong strategy, and fixed the "Enf of Year" typo in login bonuses.
+- Restored eight scenes to official Global wording after automatic UmaTL syncs had replaced them. On the main, full and full-slim branches, syncs can no longer overwrite Global-adopted scenes or song lyrics.
+- Fixed 80 lines where Aston Machan's full name had turned into "Aston Ma-chan".
+
 ## 2026-12-22 -- JP 2026-12 update
 - Added 81 new Japanese text strings (missions, login bonuses, anime/radio notices, compensation items and skill descriptions) and refreshed 6 changed entries including Daring Tact's "Regalia of White Light" racewear and four skill descriptions.
 - Translated 3 new home timelines for Dream Journey, Victoire Pisa and Efforia.
