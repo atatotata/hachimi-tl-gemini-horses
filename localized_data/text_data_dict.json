@@ -236,7 +236,8 @@
     "9901": "This Umamusume cannot be set as a comparison target.\nReturning to the title screen.",
     "9902": "That Share ID does not exist.",
     "9903": "This Share ID has expired.",
-    "341": "This code requires verification.\n\nPlease contact us via [Support] in the menu."
+    "341": "This code requires verification.\n\nPlease contact us via [Support] in the menu.",
+    "1605": "Exchanges that consume the same item\ncannot be made at the same time.\nReturning to the title screen."
   },
   "2": {
     "101": "Under Maintenance",
@@ -475,7 +476,8 @@
     "9901": "Comparison Target Error",
     "9902": "Share ID Error",
     "9903": "Share ID Error",
-    "341": "Code Error"
+    "341": "Code Error",
+    "1605": "Item Exchange Error"
   },
   "3": {
     "1": "Each Umamusume has different goals.\\nThis is your goal for the time being!",
@@ -798,7 +800,10 @@
     "102903": "[Bountiful Joy, Harvest Princess] Yukino Bijin",
     "107501": "[Regalia of White Light] Daring Tact",
     "112102": "[Décoration sacrée] Durandal",
-    "111102": "[Soar with Dreams] Air Messiah"
+    "111102": "[Soar with Dreams] Air Messiah",
+    "109002": "[Anemone in Deepest Blue] Verxina",
+    "111702": "[Resolute Swan] Win Variation",
+    "115201": "[Radiant Hero] Maurice"
   },
   "5": {
     "100101": "[Special Dreamer]",
@@ -1022,7 +1027,10 @@
     "102903": "[Bountiful Joy, Harvest Princess]",
     "107501": "[Regalia of White Light]",
     "112102": "[Décoration sacrée]",
-    "111102": "[Soar with Dreams]"
+    "111102": "[Soar with Dreams]",
+    "109002": "[Anemone in Deepest Blue]",
+    "111702": "[Resolute Swan]",
+    "115201": "[Radiant Hero]"
   },
   "6": {
     "1001": "Special Week",
@@ -1199,7 +1207,8 @@
     "9051": "Yunohana Bloom",
     "1101": "Samson Big",
     "9052": "Azuma",
-    "1153": "Win Marilyn"
+    "1153": "Win Marilyn",
+    "1152": "Maurice"
   },
   "7": {
     "1001": "Azumi Waki",
@@ -1376,7 +1385,8 @@
     "1148": "Kanari Yui",
     "1149": "Asami Haruna",
     "9052": "Kotono Mitsuishi",
-    "1153": "Chinatsu Hirose"
+    "1153": "Chinatsu Hirose",
+    "1152": "Saku Mizuno"
   },
   "8": {
     "1001": "Ritto Dormitory",
@@ -1520,7 +1530,8 @@
     "1145": "Ritto Dorm",
     "1146": "Miho Dorm",
     "1149": "Ritto Dorm",
-    "1144": "Ritto Dorm"
+    "1144": "Ritto Dorm",
+    "1152": "Miho Dormitory"
   },
   "9": {
     "1001": "Slight decrease (pre-race nerves)",
@@ -1658,7 +1669,8 @@
     "1145": "Did Not Show for Weigh-in",
     "1149": "Radiant Transformation",
     "1144": "A Noble Polish",
-    "1075": "Natural Progression"
+    "1075": "Natural Progression",
+    "1152": "Still Evolving"
   },
   "10": {
     "1": "The hottest new shoe from a popular sprinting brand. Used to raise Potential Level.",
@@ -2470,7 +2482,8 @@
     "3017": "A ticket required to enter races in the League of Heroes.\n*Cannot be carried over to the next event.",
     "359": "Exchangeable for a ★3 character from a list.",
     "366": "A voucher that can be exchanged for a\n★3 Trainee Umamusume of your choice from the list.",
-    "5011": "A report compiling data on Umamusume factors.\nCan be used for Factor Enhancement."
+    "5011": "A report compiling data on Umamusume factors.\nCan be used for Factor Enhancement.",
+    "358": "A ticket granting entry to \nthe Champions Meeting. \n※Only valid for the current event"
   },
   "13": {
     "10001": "Tutorial Scout",
@@ -3200,7 +3213,20 @@
     "50255": "One-time! Limited to SSR power cards!",
     "50253": "★3 pool features only Christmas-themed Trainee Umamusume!",
     "30486": "Get 90 extra pieces with the ★3 banner horsegirl!",
-    "30490": "Get 90 extra pieces with the ★3 banner horsegirl!"
+    "30490": "Get 90 extra pieces with the ★3 banner horsegirl!",
+    "50257": "★3 pool features only Trainee Umamusume released in early 2026!",
+    "50258": "SSR pool features only Support Cards released in early 2026!",
+    "50259": "★3 pool features only Trainee Umamusume released in late 2026!",
+    "50260": "SSR pool features only Support Cards released in late 2026!",
+    "50261": "One time only! ★3 pool features only the 5 eligible Trainee Umamusume!",
+    "50262": "One time only! SSR pool features only the 7 eligible Support Cards!",
+    "30496": "★3 Trainee drop rate increased by 1.5x!",
+    "30498": "Get 90 extra pieces with the ★3 banner horsegirl!",
+    "30499": "Scout rate increased for spotlight Support Cards!",
+    "30500": "Exclusively ★3s from the 8 featured!",
+    "30502": "Get 90 extra pieces with the ★3 banner horsegirl!",
+    "30504": "Get 90 extra pieces with the ★3 banner horsegirl!",
+    "50256": "One-time! Limited to SSR speed cards!"
   },
   "14": {
     "1": "Trackwear",
@@ -3680,7 +3706,12 @@
     "115301": "Racewear (Win Marilyn)",
     "901075": "Casual Wear (Daring Tact)",
     "112146": "Décoration sacrée",
-    "111146": "Soar with Dreams"
+    "111146": "Soar with Dreams",
+    "107310": "New Year (Tsurumaru Tsuyoshi)",
+    "109010": "Anemone in Deepest Blue",
+    "111710": "Resolute Swan",
+    "115201": "Radiant Hero",
+    "901152": "Casual Wear (Maurice)"
   },
   "15": {
     "1": "Trackwear with Name Tags",
@@ -4212,7 +4243,12 @@
     "115301": "Special Outfit (Win Marilyn)",
     "901075": "Daring Tact's Casual Wear",
     "111146": "Air Messiah's Special Outfit",
-    "112146": "Durandal's Special Outfit"
+    "112146": "Durandal's Special Outfit",
+    "115201": "Maurice's Special Outfit",
+    "901152": "Maurice's Casual Wear",
+    "107310": "Tsurumaru Tsuyoshi's special outfit.",
+    "109010": "Verxina's Special Outfit",
+    "111710": "Win Variation's Special Outfit"
   },
   "16": {
     "1001": "Umapyoi Legend",
@@ -5429,7 +5465,8 @@
     "3017": "League Ticket",
     "359": "Awakening Lv 6/7 Added Umamusume Voucher: Round 5",
     "366": "Special ★3 Voucher",
-    "5011": "Factor Enhancement Report"
+    "5011": "Factor Enhancement Report",
+    "358": "Entry Ticket"
   },
   "24": {
     "1": "The hottest new shoe from a popular sprinting brand. Used to raise Potential Level.",
@@ -6241,7 +6278,8 @@
     "3017": "A ticket required to participate in League of Heroes races.\n*Cannot be carried over to future events.",
     "359": "Exchangeable for a ★3 character from a list.",
     "366": "A voucher that can be exchanged for a\n★3 Trainee Umamusume of your choice from the list.",
-    "5011": "A report compiling data on Umamusume factors.\nCan be used for Factor Enhancement."
+    "5011": "A report compiling data on Umamusume factors.\nCan be used for Factor Enhancement.",
+    "358": "A ticket that can be used to enter Champions Meeting.\n*Cannot be carried over to future events."
   },
   "25": {
     "48": "Normally obtained by converting R Support Cards in Support Card Storage.",
@@ -7000,7 +7038,20 @@
     "50253": "Guaranteed ★3 Christmas Gacha",
     "30490": "Oguri Cap Revival Gacha",
     "30488": "Twinkle Collection Pretty Derby Gacha",
-    "30487": "Pick Up Support Card Gacha"
+    "30487": "Pick Up Support Card Gacha",
+    "30496": "Maurice Debut! Premium Gacha",
+    "30502": "Still in Love Revival Gacha",
+    "30504": "Almond Eye Revival Gacha",
+    "50257": "Early 2026 Release Guaranteed ★3 New Year Gacha",
+    "50258": "Early 2026 Release Guaranteed SSR New Year Gacha",
+    "50259": "Late 2026 Release Guaranteed ★3 New Year Gacha",
+    "50260": "Late 2026 Release Guaranteed SSR New Year Gacha",
+    "50261": "Guaranteed ★3 Year of the Sheep Gacha",
+    "50262": "Guaranteed SSR Year of the Sheep Gacha",
+    "30498": "Spotlight Pretty Derby Scout",
+    "30499": "Spotlight Support Card Scout",
+    "30500": "Twinkle Collection Pretty Derby Gacha",
+    "50256": "Guaranteed SSR Speed Scout"
   },
   "27": {
     "1": "Your trainee doesn't have the right <color=#FF4400>track or distance aptitudes</color>, so she may be unable to bring out her full potential.",
@@ -10378,7 +10429,9 @@
     "685101": "Arima Kinen Level 1",
     "684921": "Yasuda Kinen Level 3",
     "684901": "Yasuda Kinen Level 1",
-    "685011": "Oaks Level 2"
+    "685011": "Oaks Level 2",
+    "600503": "Champions Meet: CLASSIC",
+    "600504": "Champions Meet: CLASSIC Final"
   },
   "29": {
     "100101": "February S.",
@@ -13670,7 +13723,8 @@
     "685221": "February S Level 3",
     "685001": "Oaks Level 1",
     "685121": "Arima Kinen Level 3",
-    "684801": "Sprinters S Level 1"
+    "684801": "Sprinters S Level 1",
+    "600504": "Champions Meet: Final"
   },
   "31": {
     "10001": "Sapporo Racecourse",
@@ -16384,7 +16438,9 @@
     "18050": "Yasuda Kinen",
     "12050": "Arima Kinen",
     "18053": "February Stakes",
-    "18052": "Arima Kinen"
+    "18052": "Arima Kinen",
+    "6503": "Champions Meet: CLASSIC",
+    "6504": "Champions Meet: CLASSIC Final"
   },
   "33": {
     "1001": "February Stakes",
@@ -17281,7 +17337,9 @@
     "23400": "3400",
     "23600": "3600",
     "12049": "Legend Race",
-    "12050": "Legend Race"
+    "12050": "Legend Race",
+    "6503": "Champions Meeting",
+    "6504": "Champions Meeting"
   },
   "34": {
     "10001": "Sapporo Racecourse",
@@ -18384,7 +18442,13 @@
     "315": "Awakening Lv 5 Item Pack",
     "316": "700 Jewels",
     "317": "Awakening Lv 5 Item Pack",
-    "318": "Limit 1: 1,500"
+    "318": "Limit 1: 1,500",
+    "320": "x7,500 Three-Times-Only",
+    "321": "Limit 4: 1,500",
+    "322": "Limit 3: Factor Enhancement Report Pack",
+    "323": "x7,500 Three-Times-Only",
+    "324": "Limit 4: 1,500",
+    "325": "Limit 3: Factor Enhancement Report Pack"
   },
   "47": {
     "10071": "Warning Shot!",
@@ -20591,7 +20655,36 @@
     "204921": "Nine Years Facing the Wall",
     "102601311": "Beyond \"Common Sense\"",
     "204822": "On Track",
-    "111211": "An Angel's Ovation Reaches Out"
+    "111211": "An Angel's Ovation Reaches Out",
+    "101521": "Singleness of Purpose",
+    "110901": "Be Elegant, Be Indomitable",
+    "111171": "Dancing, Twirling Dream of Skybound Flight",
+    "204841": "Banner of a New Wind",
+    "204842": "Harbinger",
+    "204852": "Turf Straights ◎",
+    "204853": "Turf Straights ○",
+    "204862": "Turf Corners ◎",
+    "204863": "Turf Corners ○",
+    "204901": "Everything's Going Great",
+    "204902": "Promising Feel",
+    "204951": "Surging Emotions",
+    "204952": "As the Heart Desires",
+    "204981": "Seeds of a Breakthrough",
+    "204982": "A Steady Step",
+    "204991": "Grains Become Mountains",
+    "204992": "Fruits of Diligence",
+    "205002": "Hyperfocus",
+    "901521": "Singleness of Purpose",
+    "910901": "Be Elegant, Be Indomitable",
+    "911171": "Dancing, Twirling Dream of Skybound Flight",
+    "108401221": "Be Enraptured by My Myth",
+    "109002111": "Iris above the Clouds",
+    "109002211": "Wild Dance of Flame Butterflies",
+    "111702111": "Undying Embers",
+    "111702211": "Swan Soaring over the Burning Plains",
+    "115201111": "Quickening of Budding Spring",
+    "115201211": "One Thought, Full Focus",
+    "115201221": "Over Slopes, over Hills, over Peaks"
   },
   "48": {
     "10071": "<b>Target Speed +0.15 m/s for 6 s</b> when: After 50% distance AND Before 60% distance AND In trailing ﹤50%",
@@ -22267,7 +22360,7 @@
     "102502211": "<b>Current Speed (natural decel) +0.45 m/s for 3 s</b> when: Long AND Chaser AND Final leg first half (random) AND Last spurt endurance good",
     "102503111": "<b>Current Speed (natural decel) +0.35 m/s for 3 s</b> when: Long AND Final corner/straight AND In corner AND Betweener",
     "102503211": "<b>Acceleration +0.5 m/s² for 0.9 s</b> when: Betweener AND Long AND Last spurt (mode)",
-    "102601111": "Acceleration greatly increases at the start;\nin a 2400m race at Tokyo Racecourse,\nit increases tremendously <Strategy: Pace>",
+    "102601111": "<b>Acceleration +0.6 m/s² for 1.2 s</b> when: Runner AND Always AND At Tokyo RC AND Race distance 2400 m\n<b>Acceleration +0.5 m/s² for 1.2 s</b> when: Runner AND Always",
     "102601211": "Recovers stamina upon entering the middle leg;\nafterward, if in front somewhere during the middle leg,\nspeed slightly increases <Medium>",
     "102602111": "<b>Target Speed +0.35 m/s, Current HP +1.5% for 3 s</b> when: Runner AND Middle leg (random) AND In leading 50%",
     "102602121": "<b>Target Speed +0.35 m/s for 4 s</b> when: Runner AND Middle leg latter half (random) AND In leading 50% AND Base wit ≥1200",
@@ -22848,7 +22941,36 @@
     "102601311": "Anywhere at the start of the middle leg, consume a great deal of\nstamina to greatly increase speed; in a 2400m race at Tokyo Racecourse,\nacceleration increases slightly in the final leg <Strategy: Pace>",
     "111901121": "In a 2500m race at Nakayama, Speed and Power increase;\nif you keep behind until 1000m remaining,\nacceleration increases slightly during the final spurt <End Closer>",
     "911211": "If in the middle of the pack or behind in the second half of the race,\npush forward slightly for a short time <End Closer/Turf>",
-    "204941": "During the final spurt,\nacceleration increases slightly\n<Betweener/Medium>"
+    "204941": "During the final spurt,\nacceleration increases slightly\n<Betweener/Medium>",
+    "101521": "<b>Acceleration +0.4 m/s² for 4 s</b> when: Final leg AND Used skill Hyperfocus\n<b>Acceleration +0.4 m/s² for 4 s</b> when: Final leg or later AND Final corner/straight (2nd half) OR Final leg or later AND Final corner/straight AND On straight <color=#29b39e>after</color>: Middle leg AND Blocked (side) for ≥2s AND In corner AND In trailing 60%",
+    "110901": "<b>Target Speed +0.25 m/s for 5 s</b> when: Middle leg AND In leading 40% AND Is overtake target for ≥2s\n<b>Current Speed (natural decel) +0.25 m/s for 4 s</b> when: Activated trigger 1 AND Medium AND Last Spurt (phase) AND Is overtake target for ≥2s",
+    "111171": "<b>Current Speed (natural decel) +0.25 m/s for 3 s</b> when: Corner 3 (random) AND In trailing 60%\n<b>Current Speed (natural decel) +0.45 m/s for 3 s</b> when: Activated trigger 1 AND Race distance ≥2000 m AND Final corner (random)",
+    "204841": "<b>Target Speed +0.25 m/s for 4 s</b> when: Medium AND Middle leg (random) AND In leading 50%",
+    "204842": "<b>Target Speed +0.05 m/s for 4 s</b> when: Medium AND Middle leg (random) AND In leading 50%",
+    "204852": "<b>Target Speed +0.25 m/s for 3 s</b> when: Turf AND Straight (random)",
+    "204853": "<b>Target Speed +0.15 m/s for 3 s</b> when: Turf AND Straight (random)",
+    "204862": "<b>Target Speed +0.25 m/s for 3 s</b> when: Turf AND Any corner",
+    "204863": "<b>Target Speed +0.15 m/s for 3 s</b> when: Turf AND Any corner",
+    "204901": "<b>Target Speed +0.35 m/s for 2.4 s</b> when: Middle leg latter half (random) AND In trailing 60%",
+    "204902": "<b>Target Speed +0.15 m/s for 2.4 s</b> when: Middle leg latter half (random) AND In trailing 60%",
+    "204951": "<b>Current Speed (natural decel) +0.35 m/s for 3 s</b> when: Chaser AND After 50% distance (random)",
+    "204952": "<b>Current Speed (natural decel) +0.15 m/s for 3 s</b> when: Chaser AND After 50% distance (random)",
+    "204981": "<b>Current Speed (natural decel) +0.35 m/s for 3 s</b> when: Mile AND Middle leg or earlier AND Overtaken AND 5s passed OR Mile AND Middle leg or earlier AND Blocked (side) for ≥2s AND 5s passed",
+    "204982": "<b>Current Speed (natural decel) +0.15 m/s for 3 s</b> when: Mile AND Middle leg or earlier AND Overtaken AND 5s passed OR Mile AND Middle leg or earlier AND Blocked (side) for ≥2s AND 5s passed",
+    "204991": "<b>Target Speed +0.35 m/s for 3 s</b> when: Mile AND Middle leg corner (random)",
+    "204992": "<b>Target Speed +0.15 m/s for 3 s</b> when: Mile AND Middle leg corner (random)",
+    "205002": "<b>All stats +20 indefinitely</b> when: Betweener AND Turf AND Race distance ≥1600 m AND Race distance ≤2000 m",
+    "901521": "<b>Acceleration +0.2 m/s² for 2.4 s</b> when: Final leg or later AND Final corner/straight (2nd half) OR Final leg or later AND Final corner/straight AND On straight <color=#29b39e>after</color>: Middle leg AND Blocked (side) for ≥2s AND In corner AND In trailing 60%",
+    "910901": "<b>Target Speed +0.05 m/s for 3 s</b> when: Middle leg AND In leading 40% AND Is overtake target for ≥2s\n<b>Current Speed (natural decel) +0.05 m/s for 2.4 s</b> when: Activated trigger 1 AND Medium AND Last Spurt (phase) AND Is overtake target for ≥2s",
+    "911171": "<b>Current Speed (natural decel) +0.05 m/s for 1.8 s</b> when: Corner 3 (random) AND In trailing 60%",
+    "108401221": "<b>Speed stat +60, Power stat +60 indefinitely</b> when: At Tokyo RC AND Race distance 2400 m AND Chaser\n<b>Current Speed (natural decel) +0.25 m/s for 2.4 s</b> when: Activated trigger 1 AND Corner 3 (random) AND In trailing 50%",
+    "109002111": "<b>Target Speed +0.35 m/s for 4 s</b> when: After 50% distance AND Overtook OR After 50% distance AND Is overtake target for ≥1s <color=#29b39e>after</color>: Runner OR Leader",
+    "109002211": "<b>Current Speed (natural decel) +0.35 m/s for 4 s</b> when: Final leg first half (random) <color=#29b39e>after</color>: Mile OR Medium",
+    "111702111": "<b>Current Speed (natural decel) +0.45 m/s for 3 s</b> when: Chaser AND Race distance ≥2000 m AND Last spurt (mode) AND Turf",
+    "111702211": "<b>Current Speed (natural decel) +0.45 m/s for 3 s</b> when: Chaser AND After 50% distance (random)",
+    "115201111": "<b>Current Speed (natural decel) +0.35 m/s for 3 s</b> when: Middle leg or earlier AND Overtaken AND 5s passed OR Middle leg or earlier AND Blocked (side) for ≥2s AND 5s passed <color=#29b39e>after</color>: Mile OR Medium\n<b>Current Speed (natural decel) +0.25 m/s for 3 s</b> when: Activated trigger 1 AND After 50% distance AND Used skill Hyperfocus",
+    "115201211": "<b>Current Speed (natural decel) +0.45 m/s for 4 s</b> when: Mile AND Middle leg corner (random) AND Used skill Hyperfocus",
+    "115201221": "<b>Current Speed (natural decel) +0.55 m/s for 3 s</b> when: Medium AND Final corner/straight AND In corner AND Used skill Hyperfocus\n<b>Current Speed (natural decel) +0.35 m/s for 3 s</b> when: Medium AND Final corner/straight AND In corner"
   },
   "49": {
     "1": "60 Carats",
@@ -23142,7 +23264,13 @@
     "315": "Mihono Bourbon\nAwakening Lv 5 Item Pack",
     "316": "Awakening Lv 6/7 Added Umamusume Voucher + 770 Jewels",
     "317": "Mihono Bourbon Awakening Lv 5 Item Pack",
-    "318": "Cygames ID 2nd Anniv. (Limit 1)\n1,650 Jewels"
+    "318": "Cygames ID 2nd Anniv. (Limit 1)\n1,650 Jewels",
+    "320": "New Year's Celebration \n7500 Jewels (3x only)",
+    "321": "New Year's Celebration \n1500 Jewels (4x only)",
+    "322": "New Year Campaign\nLimit 3: Factor Enhancement Report Pack",
+    "323": "Year-End & New Year Campaign (Limit 3)\n8,250 Jewels",
+    "324": "Year-End & New Year Campaign (Limit 4)\n1,650 Jewels",
+    "325": "Year-End & New Year Campaign (Limit 3)\nFactor Enhancement Report Pack"
   },
   "55": {
     "101": "Speed",
@@ -24373,7 +24501,7 @@
     "71": "$(scale 94)Form your team and shoot to win the Unity Cup! Races are held for each division, and the team <color=#ff9900>with the most wins out of the five races will be crowned the winners.</color>\\n<color=#ff9900>Team Ranking increases with each victory.</color> The higher your opponents' ranking, the bigger the increase.",
     "72": "By using Star Pieces, you can <color=#ff9900>unlock</color> Umamusume.\\nOnce you unlock an Umamusume, you can start training her.",
     "73": "Register three Umamusume and <color=#ff9900>match with trainers from all over the world</color> to compete in real-time races! Train strong Umamusume and win against trainers just like you!",
-    "74": "Choose between the <color=#ff9900>Open League</color> and <color=#ff9900>Graded League</color> as suits your play style. The two leagues have different limits on the <color=#ff9900>Career Rank</color> of runners you can enter.",
+    "74": "Choose the league that suits you from the <color=#ff9900>Welcome League</color>, <color=#ff9900>Open League</color>, and <color=#ff9900>Graded League</color>! The Welcome League is only shown if you meet its entry conditions. Each league has a different limit on the <color=#ff9900>Career Rank</color> of runners you can enter.",
     "75": "$(scale 98)In a <color=#ff9900>Room Match</color>, you can enter your runners in races with other trainers.\\n - <color=#ff9900>Host</color>: Create your own race with custom conditions.\\n - <color=#ff9900>Join</color>: Participate in another trainer's race.\\n - <color=#ff9900>Spectate</color>: Enter a Race ID to spectate.",
     "76": "$(scale 74)You can hold your own G1 races. When you hold a race, you can choose from two modes.\\n-<color=#ff9900>Simple Mode</color>: This mode allows you to hold a race immediately.\\n-<color=#ff9900>Advanced Mode</color>: This mode allows you to set things such as the race's weather and participation requirements.\\n<color=#ff9900>Up to three Umamusume</color> per person can be registered to run in the race.",
     "77": "Each league takes place over  <color=#ff9900>three rounds</color>. Starting from round two, trainers will split into groups A and B based on their race results. Advance to the <color=#ff9900>finals</color> and win it all!",
@@ -24645,7 +24773,7 @@
     "371": "$(scale 86)<color=#ff911c>Every year after late december</color>, new knowledge is turned\ninto plans for the new year, and <color=#ff911c>gathered Expertise will\nbe reset</color>! Any <color=#ff911c>remaining expertise</color> lost this way is <color=#ff911c>converted\ninto energy</color>. Remaining <color=#ff911c>special seasonings will not reset</color>,\nso plan wisely!",
     "372": "$(scale 85)A <color=#ff911c>Ramen Jamboree</color>, or <color=#ff911c>RMJ</color> for short, are events where\nhorsegirls can put all their gained ramen skill and knowledge\non display for attendees! A bigger <color=#ff911c>Turnout</color> increases not only\nthe fun, but your trainee's growth as well!",
     "373": "$(scale 98)You'll <color=#ff911c>gain 2 special seasonings</color> at the start of summer\ncamp, and <color=#ff911c>1 more every turn</color>! The summer is a perfect\ntime to enjoy ramen and Taste Tests' effects on training!",
-    "61": "$(scale 72)This year, students' families are allowed to attend the academy's Christmas party. Aiming to give her revered mother the finest Christmas, Air Messiah volunteers for the executive committee. As Air Messiah envisions a warm and joyful Christmas reminiscent of her childhood, the silhouette of Air Shakur watches over her. The relationship between the two is shaken greatly with the party as the catalyst...",
+    "61": "$(scale 72)\"We're back at the start?!\" Win Variation and the others should have finished the year-end live, but they suddenly find themselves a week in the past! Baffled by the impossible situation, they suspect the live itself is the cause, and so begins a do-over to escape the loop. Can the five of them make it past the year-end live?",
     "253": "$(scale 98)Save your favorite settings under <color=#ff9900>My Race\nConditions</color> and load them to easily host Room\nMatches! You can also host matches with ease using conditions from upcoming race\nevents via <color=#ff9900>Recommended Races</color>.",
     "258": "$(scale 70)The <color=#ff9900>UGE</color> is an evaluation test to assess a Mecha Umamusume's\ndevelopment. It is held 5 times over 3 years, with ratings determined by your\n<color=#ff9900>Research Progress</color>. <color=#ff9900>Research Progress</color> increases\nbased on the total Lv of all 5 research categories. Since each period has\na Lv cap, train in a balanced manner to efficiently raise your <color=#ff9900>Research Progress</color>!",
     "259": "$(scale 82)When selecting training, <color=#ff9900>Mecha Gears</color> may appear at random!\nTraining with <color=#ff9900>Mecha Gears</color> grants bonus\nResearch Lv gains, boosts training effectiveness,\nand fills your Overdrive Gauge.\nFurthermore, <color=#ff9900>Mecha Gears</color> are guaranteed to appear during Friendship Training!",
@@ -26319,7 +26447,23 @@
     "720050": "Yasuda Kinen MASTER",
     "720049": "Sprinters S MASTER",
     "720051": "Oaks MASTER",
-    "310158": "Cold Stars, Lit Invariant"
+    "310158": "Cold Stars, Lit Invariant",
+    "101304": "Rich",
+    "101305": "Super Rich",
+    "101306": "Ultra Rich",
+    "101307": "Umazing Rich",
+    "115201": "Maurice New Fan",
+    "115202": "Maurice Fan Club",
+    "115203": "Maurice Biggest Fan",
+    "115204": "Maurice Expert",
+    "115205": "Maurice Completionist",
+    "310159": "Limit Break ∞: Reach the New Year",
+    "415112": "CLASSIC Platinum ★11",
+    "415212": "CLASSIC Gold ★11",
+    "415312": "CLASSIC Silver ★11",
+    "415412": "CLASSIC Bronze ★11",
+    "430051": "CLASSIC Champion 2027/1",
+    "701152": "Heroic Legend Maurice"
   },
   "66": {
     "100101": "Default",
@@ -27764,7 +27908,23 @@
     "720051": "Conquer the Oaks in\nthe 10th Masters Challenge",
     "720053": "Conquer the February Stakes in\nthe 10th Masters Challenge",
     "310158": "Complete all event missions",
-    "720052": "Conquer the Arima Kinen in\nthe 10th Masters Challenge"
+    "720052": "Conquer the Arima Kinen in\nthe 10th Masters Challenge",
+    "101304": "Own 50 Gold Ingots",
+    "101305": "Own 500 Gold Ingots",
+    "101306": "Own 1,000 Gold Ingots",
+    "101307": "Own 2,000 Gold Ingots",
+    "115201": "View Episode 4 of Maurice's\nUmamusume Story",
+    "115202": "Get 10,000,000 total fans for Maurice",
+    "115203": "Get 50,000,000 total fans for Maurice",
+    "115204": "Get 100,000,000 total fans for Maurice",
+    "115205": "Obtain all G1 to G3 trophies with Maurice",
+    "415112": "Achieve legendary results 12 times in\nChampions Meeting CLASSIC",
+    "415212": "Achieve great results 12 times in\nChampions Meeting CLASSIC",
+    "415312": "Achieve brilliant results 12 times in\nChampions Meeting CLASSIC",
+    "415412": "Achieve excellent results 12 times in\nChampions Meeting CLASSIC",
+    "430051": "Achieve legendary results in the\nJanuary 2027 Champions Meeting CLASSIC",
+    "701152": "Achieve heroic feats with Maurice\nin the League of Heroes",
+    "310159": "Clear all Event Special Missions"
   },
   "67": {
     "100000": "Win a race in Career",
@@ -36654,7 +36814,27 @@
     "2600241": "[Cold Stars, Lit Invariant]\nComplete training 2 times",
     "2600242": "[Cold Stars, Lit Invariant]\nComplete training 4 times",
     "2600243": "[Cold Stars, Lit Invariant]\nComplete training 7 times",
-    "2600244": "[Cold Stars, Lit Invariant]\nComplete training 10 times"
+    "2600244": "[Cold Stars, Lit Invariant]\nComplete training 10 times",
+    "340137": "Reach Bond Level 1 with Maurice",
+    "341137": "Reach Bond Level 11 with Maurice",
+    "342137": "Reach Bond Level 12 with Maurice",
+    "601310": "Own 50 Gold Ingots",
+    "601311": "Own 500 Gold Ingots",
+    "601312": "Own 1,000 Gold Ingots",
+    "601313": "Own 2,000 Gold Ingots",
+    "615201": "View Episode 4 of Maurice's\nUmamusume Story",
+    "615202": "Get 10,000,000 total fans for Maurice",
+    "615203": "Get 50,000,000 total fans for Maurice",
+    "615204": "Get 100,000,000 total fans for Maurice",
+    "615205": "Obtain all G1 to G3 trophies with Maurice",
+    "2600209": "[A Blue Journey, Early Spring Approaches.]\nComplete training 2 times",
+    "2600210": "[A Blue Journey, Early Spring Approaches.]\nComplete training 4 times",
+    "2600211": "[A Blue Journey, Early Spring Approaches.]\nComplete training 7 times",
+    "2600212": "[A Blue Journey, Early Spring Approaches.]\nComplete training 10 times",
+    "2100166": "[Daily] Enter Champions Meeting",
+    "2100167": "[Daily] Enter Champions Meeting",
+    "2100168": "[Daily] Enter Champions Meeting",
+    "2100169": "[Daily] Enter Champions Meeting"
   },
   "68": {
     "1": "Special Week's Snapshot #1:",
@@ -38041,10 +38221,10 @@
     "30123": "TOKYO MEGA ILLUMI Collab Login Bonus",
     "30124": "\"Weekly Gallop\" Collab Login Bonus",
     "30125": "PisuPisu☆SupiSupi Golshi-chan Login Bonus",
-    "30126": "Enf of Year Countdown Login Bonus",
-    "30127": "Enf of Year Countdown Login Bonus",
-    "30128": "Enf of Year Countdown Login Bonus",
-    "30129": "Enf of Year Countdown Login Bonus",
+    "30126": "End of Year Countdown Login Bonus",
+    "30127": "End of Year Countdown Login Bonus",
+    "30128": "End of Year Countdown Login Bonus",
+    "30129": "End of Year Countdown Login Bonus",
     "30130": "New Year Special Login Bonus",
     "30131": "3rd Anniversary Countdown Login Bonus",
     "30132": "3rd Anniversary Countdown Login Bonus",
@@ -38062,11 +38242,11 @@
     "30148": "Number Collab Login Bonus 2",
     "30150": "New scenario: The Great Food Festival \nLogin Bonus",
     "30164": "TOKYO MEGA ILLUMI collab login bonus",
-    "30165": "Enf of Year Countdown Login Bonus",
-    "30166": "Enf of Year Countdown Login Bonus",
-    "30167": "Enf of Year Countdown Login Bonus",
-    "30168": "Enf of Year Countdown Login Bonus",
-    "30169": "Enf of Year Countdown Login Bonus",
+    "30165": "End of Year Countdown Login Bonus",
+    "30166": "End of Year Countdown Login Bonus",
+    "30167": "End of Year Countdown Login Bonus",
+    "30168": "End of Year Countdown Login Bonus",
+    "30169": "End of Year Countdown Login Bonus",
     "30170": "New Year Special Login Bonus",
     "30240": "Gold Week Commemorative Login bonus",
     "30149": "\"Umamusume: Party Dash\" Release Celebration Login Bonus",
@@ -38198,7 +38378,12 @@
     "30278": "\"Umayuru: Full Gate!\" Episode 25 Release Login Bonus",
     "30279": "\"Umayuru: Full Gate!\" Episode 26 Release Login Bonus",
     "30280": "New Training Scenario \"Shuntaisai Chapter\" Release Celebration Login Bonus",
-    "30281": "Number Collab Login Bonus 3"
+    "30281": "Number Collab Login Bonus 3",
+    "30282": "End of Year Countdown Login Bonus",
+    "30283": "End of Year Countdown Login Bonus",
+    "30284": "End of Year Countdown Login Bonus",
+    "30285": "End of Year Countdown Login Bonus",
+    "30286": "New Year Special Login Bonus"
   },
   "75": {
     "10001": "[Tracen Academy] Special Week",
@@ -38772,7 +38957,10 @@
     "10150": "[Tracen Academy] Believe",
     "30327": "[Warm Shadows Side by Side] Believe",
     "30326": "[silent_night.log] Air Shakur",
-    "30325": "[Connected Smiles, Noel's Memories] Dantsu Flame"
+    "30325": "[Connected Smiles, Noel's Memories] Dantsu Flame",
+    "30329": "[Clad in Crimson Lotus] Katsuragi Ace",
+    "30330": "[Waiting for Spring, a Blessed Breeze Blows] Mejiro Bright",
+    "30331": "[Old Year, New Year, in Good Health] Tsurumaru Tsuyoshi"
   },
   "76": {
     "10001": "[Tracen Academy]",
@@ -39328,7 +39516,10 @@
     "30326": "[silent_night.log]",
     "30325": "[Connected Smiles, Noel's Memories]",
     "30327": "[Warm Shadows Side by Side]",
-    "10150": "[Tracen Academy]"
+    "10150": "[Tracen Academy]",
+    "30329": "[Clad in Crimson Lotus]",
+    "30330": "[Waiting for Spring, a Blessed Breeze Blows]",
+    "30331": "[Old Year, New Year, in Good Health]"
   },
   "77": {
     "10001": "Special Week",
@@ -39902,7 +40093,10 @@
     "30326": "Air Shakur",
     "10150": "Believe",
     "30325": "Dantsu Flame",
-    "30327": "Believe"
+    "30327": "Believe",
+    "30329": "Katsuragi Ace",
+    "30330": "Mejiro Bright",
+    "30331": "Tsurumaru Tsuyoshi"
   },
   "78": {
     "10001": "Special Week",
@@ -40476,7 +40670,10 @@
     "30326": "Air Shakur",
     "30325": "Dantsu Flame",
     "10150": "Believe",
-    "30327": "Believe"
+    "30327": "Believe",
+    "30329": "Katsuragi Ace",
+    "30330": "Mejiro Bright",
+    "30331": "Tsurumaru Tsuyoshi"
   },
   "88": {
     "10001": "My name's Special Week! My dream is to be the top Umamusume in all of Japan! I gotta work hard to make my moms proud!",
@@ -41050,7 +41247,10 @@
     "30325": "Seeing that photo happened purely by chance.\nJust an ordinary weekday evening.\nTired of studying for exams,\nI aimlessly opened Umastagram.\nThe image that appeared made my hands stop.\n\n\"Ah... It's Dantsu.\"\n\nDantsu was a transfer student.\nA tiny ripple in our rural elementary school.\nA kid from another town was extraordinary in itself.\nHowever, among my classmates, there wasn't anyone\nsociable enough to speak casually\nto someone they had just met for the first time.\nEveryone kept glancing sideways at her tense expression,\nyet struggled to find the right moment to speak up.\n\nIf I remember correctly, it was during\nthe Christmas party held by our class.\nAs close friends clustered together in lively chatter,\nI exchanged glances with my friend and nodded.\n\nChristmas, a special day that comes just once a year.\nEven as children, seeing someone sitting with her head down\nand nervous felt lonely to watch.\nI wanted that transfer student to smile from the bottom of her heart too.\nI wanted it to become a wonderful Christmas for her.\nThe festive atmosphere gave me a gentle push.\n\n\"Hey, new girl... Ah, Dantsu!\nLet's eat these snacks together!\"\n\nIn the very next moment, her face softened into\na happy smile that shone\nlike the star atop a Christmas tree.\n\n\"! ...Wow, thank you!\"\n\nShortly after we became friends,\nDantsu transferred away once again.\nI wonder how much time passed after\nour letters eventually ceased.\nThe next time I heard her name was on\na news broadcast reporting race results.\n\n\"Tracen Academy, huh...\nShe's even competing in major races. That's amazing.\nShe was always fast at running back then, after all.\"\n\n\"...You're giving it your all, Dantsu.\"\n\nA photo uploaded to Umasta by someone from the academy.\nThe smile directed toward the camera overlapped with\nmy memories, bringing a smile to my own face.\n\n\"Maybe I'll try writing a letter again.\"\n\nI don't know if she still remembers me,\nand a letter sent to the academy will surely\nget lost among heaps of fan mail.\nEven so, would reading it\nbring her joy?\nWould she smile again like she did back then?\nIf only I could become even a little source of strength for her hard work.\n\n\"...Alright, study for the test first!\nI'll finish this workbook quickly!\nThe letter comes after that!\"\n\nSo that when writing to her, fighting in the harsh world of racing,\nI can proudly tell her that I'm doing my best too.\n\nEven though it's from afar, I'll always be cheering you on.\nSo Dantsu, keep on smiling\nwith that sparkling face forever and ever.",
     "30327": "Dear Grandfather,\n\nI have received your card safely.\nThank you very much for sending it.\n\nA holiday card from you, Grandfather.\nI was surprised. What's more,\nit is handmade by you, isn't it?\n\nOpening the card revealed a three-dimensional fir tree.\nBased in white, it appears understated at first glance,\nyet by combining papers of differing textures,\nit captures the overlap of leaves, the shadows, and depth.\n\nThis dedication to captivating purely through craftsmanship\nwas something I recognized as yours\nat a single glance.\n\nIt brought me great joy.\n\nIn return, I have also sent you\na holiday card of my own.\nI wonder if it has reached you by now.\n\nThere is a reason it was sent separately from this letter.\nLight O and Durandal\n(the usual two)\nsomehow insisted that they too\nwanted to write a brief note on the card.\n\nBecause of that, the space\nfor writing text completely disappeared.\nHowever, perhaps that was for the best.\n\nAfter all, it ended up becoming this long.\n\nI hear that winter over there is cold.\nPlease take good care of yourself.\n\nBelieve\n\n  The package sent alongside this\n  is a year-end gift from Tore-san.\n  Please enjoy it together with Grandmother.",
     "30326": "(Fell half a step behind again.)\n\nWhat gave it away was Air Messiah taking larger strides than usual.\nWalking diagonally behind Air Shakur,\nshe kept steady pace without straying too far or closing in.\nYet while gazing curiously around the Christmas market,\nshe gradually fell behind Air Shakur,\nwho didn't cast a single glance at the stalls,\nlittle by little.\n\n(This feeling... somehow feels familiar.)\n\nWhat suddenly came to mind was back when both of them\nwere nothing more than tiny children.\nWhile heading somewhere, Air Shakur was briskly striding ahead,\nleaving the parents behind...\nAnd Air Messiah had come scrambling after.\n\nFinding it annoying, Air Shakur picked up the pace even further,\nyet Air Messiah, with her tiny footsteps pattering away,\nstubbornly clung on almost at a full run.\nYet despite that sheer tenacity, she uttered not a single word.\nShe simply followed behind with single-minded devotion.\n\n(\"What is up with this girl?\" ...Ever since then,\nthat impression of her has never changed.)\n\nShe speaks up more frequently now than she did back then.\nYet her words remain few and far between as always.\nI still can't comprehend her motive for sticking close,\nnor do I care to ask. Even so---\n\n\"Ah. Snow...\nIt's snow, Shakur.\"\n\nEvery now and then, she looks up\nat Air Shakur with joy in her eyes.\nThat alone, since long ago---\nfor some reason, has never felt unpleasant.",
-    "10150": "I am Believe.\nI wish to do good work.\n......I'm counting on you."
+    "10150": "I am Believe.\nI wish to do good work.\n......I'm counting on you.",
+    "30329": "\"Heheh.\nOur live was the best, right?!\"\n\nKatsuragi Ace smiles without a care.\nAll the thrill and emotion of that live\nstill shows plainly in her face.\n\n\"I bet I'll never forget it...\nToday's stage, I mean!\"\n\nIt truly was the greatest live,\nunlike anything seen before.\nA voice that stirred the heart,\na performance that overwhelmed.\n\nAnd so, some who saw it might think:\nThis was her best live.\nIt will be hard to ever stir up\nmore excitement than this stage did.\n\n\"But you get it, don't you?\nThat this ain't the end of it.\"\n\n(--Thump)\n\nA small impact lands on my chest.\nHer fist had lightly touched it.\n\n\"Just watch me.\nSomeday I'll top even tonight--\nI'll show you an even more amazing live!\"\n\nHer eyes gaze straight at me.\nIn them burns the same blazing passion\nas when she was singing on stage.\n\n\"So when that day comes--\nburn every last bit of me into your eyes.\"\n\n--Yes, she is Katsuragi Ace.\nAn \"ace\" knows no limits.",
+    "30330": "Dear friends,\n\nAs the year draws to its close,\nI do hope that this letter\nfinds each of you well.\n\nOn the day of our year-end live,\nwe would dearly love a chance\nto speak with our fans,\nand so we shall be holding a modest tea party.\n\nWith this live, we wish to create a stage\nthat stays in your memories\nand is spoken of long into the future.\n\nUntil now, we have received\nso very many words from you.\nWords of support before a race began.\nWords of encouragement when we met defeat.\nAnd words of blessing when we shone in victory.\n\nPlease, let us hear\nthose words of yours once more.\nWe believe those feelings will surely\nbind our hearts and yours together.\n\nWe would be most delighted\nif you could join us.\n\nYours sincerely",
+    "30331": "~Tsuyoshi's Special! New Year Celebration Meal~\n\n<Seared Bonito>\nBonito is packed with iron,\nperfect for boosting stamina!\nBuild up strength and \"katsu\" (win) with katsuo!\n\n<Black Bean and Lotus Root Salad>\nFiber to keep your tummy in good shape, too!\nEat your veggies diligently,\nand see clearly into the future♪\n\n<Clear Soup with Fish Cake>\nEat fish cake and get your calcium, too!\nGotta greet the first sunrise in good health.\n\n* The whole year starts with New Year's Day!\n  Health comes first next year, too! Let's go!\n\n\"Oh my... Tsurumaru Tsuyoshi?\nCould that be your New Year's menu~?\"\n\n\"Yes! If we can put on the best live ever\nand push past our own limits...\nI want to welcome the new year with this.\"\n\n\"It's the 'gentle flavor'\nyou taught me, Mejiro Bright.\nI want to keep it going next year, too!\"\n\n\"Tsurumaru Tsuyoshi...\nHeehee, in that case,\nplease allow me to help you\nwith the cooking as well~\"\n\n\"After all, I wish to walk alongside\na lively you next year, too.\"\n\n\"Mejiro Bright...!\nEhehe, of course!\nLet's spend a healthy year together!\""
   },
   "91": {
     "1": "Team Sirius",
@@ -41987,7 +42187,10 @@
     "102903": "Yukino Bijin Star Piece",
     "107501": "Daring Tact Star Piece",
     "111102": "Air Messiah's Piece",
-    "112102": "Durandal's Piece"
+    "112102": "Durandal's Piece",
+    "115201": "Maurice's Piece",
+    "109002": "Verxina's Piece",
+    "111702": "Win Variation's Piece"
   },
   "114": {
     "100000": "Star Pieces for the selected Umamusume. Can be used to unlock this trainee or perform Star Unlocks.",
@@ -42266,7 +42469,10 @@
     "102903": "Used to unlock horsegirls and develop their talents. \nA special piece containing crystallized wishes.",
     "107501": "Used to unlock horsegirls and develop their talents. \nA special piece containing crystallized wishes.",
     "112102": "Used to unlock horsegirls and develop their talents. \nA special piece containing crystallized wishes.",
-    "111102": "Used to unlock horsegirls and develop their talents. \nA special piece containing crystallized wishes."
+    "111102": "Used to unlock horsegirls and develop their talents. \nA special piece containing crystallized wishes.",
+    "109002": "Used to unlock horsegirls and develop their talents. \nA special piece containing crystallized wishes.",
+    "111702": "Used to unlock horsegirls and develop their talents. \nA special piece containing crystallized wishes.",
+    "115201": "Used to unlock horsegirls and develop their talents. \nA special piece containing crystallized wishes."
   },
   "119": {
     "1": "The Beginning: URA Finale",
@@ -42925,7 +43131,8 @@
     "412": "Sky-Ascending Dance",
     "413": "Hauler of Abundance",
     "414": "Conqueror of Countless Barriers",
-    "415": "Pure White Tiara"
+    "415": "Pure White Tiara",
+    "417": "Pinnacle of Evolution"
   },
   "131": {
     "1": "Run in Rainy weather at least 4 times and win 3 times",
@@ -43331,7 +43538,8 @@
     "412": "Carry out Votive Dance Program Rehearsal and succeed 7 times\n*Exclusive to \"Friends, Unraveling History: The Goshiki Shuntaisai\"",
     "413": "Carry out Grand Mikoshi Haul Program Rehearsal and succeed 7 times\n*Exclusive to \"Friends, Unraveling History: The Goshiki Shuntaisai\"",
     "414": "Carry out Soaring Gallop Program Rehearsal and succeed 7 times\n*Exclusive to \"Friends, Unraveling History: The Goshiki Shuntaisai\"",
-    "415": "Win the Oka Sho, Yushun Himba (Oaks), Shuka Sho,\nVictoria Mile, and Queen Elizabeth II Cup,\nand complete training undefeated."
+    "415": "Win the Oka Sho, Yushun Himba (Oaks), Shuka Sho,\nVictoria Mile, and Queen Elizabeth II Cup,\nand complete training undefeated.",
+    "417": "Win the Yasuda Kinen, Tenno Sho (Autumn),\nand Mile Championship,\nand reach 1200 or higher in Wit"
   },
   "133": {
     "1": "Winner's Sash",
@@ -44290,7 +44498,14 @@
     "41075004": "The Girl from Hidaka",
     "41075005": "Awakening Wild Instincts",
     "41075006": "Seize the Wild!",
-    "41075007": "We Are... a Pack!"
+    "41075007": "We Are... a Pack!",
+    "41152001": "A Perfectly Ordinary Scene",
+    "41152002": "Why I Run",
+    "41152003": "Even If It Isn't Dramatic",
+    "41152004": "My Modest Little Talent",
+    "41152005": "Perfectly Ordinary Days",
+    "41152006": "A Small Way I'm Different from Everyone",
+    "41152007": "Just One Step Closer"
   },
   "136": {
     "1": "Spectator A",
@@ -45027,7 +45242,8 @@
     "9050": "Hot spring goddess who\nmastered pure relaxation.",
     "1149": "Cleaving through shackles, blooming fiercely—\na flower of the battlefield.",
     "1144": "Shouldering the clan's cherished dream,\nthe Prince of Roses",
-    "9052": "Praying for an Everlasting Bond\nA Guide Once Every Twelve Years"
+    "9052": "Praying for an Everlasting Bond\nA Guide Once Every Twelve Years",
+    "1152": "Within a gentle heart,\nthe extraordinary awakens."
   },
   "147": {
     "101": "Speed",
@@ -47642,7 +47858,40 @@
     "2048202": "On Track",
     "2049401": "Flashing Stride, Spirited: Jo",
     "2047803": "Clue to Victory",
-    "11110203": "Ribbon Binding the Night Sky"
+    "11110203": "Ribbon Binding the Night Sky",
+    "2048401": "Harbinger",
+    "2048402": "Harbinger",
+    "2048403": "Harbinger",
+    "2048501": "Turf Straights ○",
+    "2048502": "Turf Straights ○",
+    "2048503": "Turf Straights ○",
+    "2048601": "Turf Corners ○",
+    "2048602": "Turf Corners ○",
+    "2048603": "Turf Corners ○",
+    "2049001": "Promising Feel",
+    "2049002": "Promising Feel",
+    "2049003": "Promising Feel",
+    "2049501": "As the Heart Desires",
+    "2049502": "As the Heart Desires",
+    "2049503": "As the Heart Desires",
+    "2049801": "A Steady Step",
+    "2049802": "A Steady Step",
+    "2049803": "A Steady Step",
+    "2049901": "Fruits of Diligence",
+    "2049902": "Fruits of Diligence",
+    "2049903": "Fruits of Diligence",
+    "2050001": "Hyperfocus",
+    "2050002": "Hyperfocus",
+    "2050003": "Hyperfocus",
+    "10900201": "Be Elegant, Be Indomitable",
+    "10900202": "Be Elegant, Be Indomitable",
+    "10900203": "Be Elegant, Be Indomitable",
+    "11170201": "Dancing, Twirling Dream of Skybound Flight",
+    "11170202": "Dancing, Twirling Dream of Skybound Flight",
+    "11170203": "Dancing, Twirling Dream of Skybound Flight",
+    "11520101": "Singleness of Purpose",
+    "11520102": "Singleness of Purpose",
+    "11520103": "Singleness of Purpose"
   },
   "148": {
     "1": "Ace Bonus",
@@ -48059,7 +48308,10 @@
     "30324": "Galloping to Pluck the Azalea",
     "30326": "silent_night.log",
     "30327": "Warm Shadows Side by Side",
-    "30325": "Connected Smiles, Noel's Memories"
+    "30325": "Connected Smiles, Noel's Memories",
+    "30329": "Clad in Crimson Lotus",
+    "30330": "Waiting for Spring, a Blessed Breeze Blows",
+    "30331": "Old Year, New Year, in Good Health"
   },
   "151": {
     "1": "Friendship Bonus",
@@ -48759,7 +49011,10 @@
     "30324": "Training Bonus when Friendship over 80.",
     "30326": "Training Bonus and Speed Bonus\nwhen Friendship over 80",
     "30325": "Skill Pt bonus when Friendship over 80",
-    "30327": "Speed and Power bonus \nwhen Friendship over 80"
+    "30327": "Speed and Power bonus \nwhen Friendship over 80",
+    "30330": "Increases initial max Energy when\na Speed support is in the deck",
+    "30329": "Training Bonus and Increase Hints Obtained when Friendship over 80.",
+    "30331": "Wit Bonus and Skill Point Bonus (Friendship Gauge 80+)"
   },
   "157": {
     "1001": "May 2",
@@ -48921,7 +49176,8 @@
     "1146": "March 10",
     "1149": "April 4",
     "1144": "May 10",
-    "9052": "Unknown"
+    "9052": "Unknown",
+    "1152": "March 2"
   },
   "159": {
     "1001": "Late Surger",
@@ -49129,7 +49385,8 @@
     "1145": "High School",
     "1146": "Middle School",
     "1149": "Middle School",
-    "1144": "High School"
+    "1144": "High School",
+    "1152": "Junior Division"
   },
   "163": {
     "1001": "My name's Special Week! My dream is to be the top Umamusume in all of Japan! I gotta work hard to make my moms proud!",
@@ -49291,7 +49548,8 @@
     "9050": "Landlady of Yukoma Ryokan, Kiyoko Hoshina.\nHot springs good for fatigue and injury.\nIndeed, health comes first... oh no, hohoho!",
     "1149": "I am Phalaenopsis. What matter any hardship\nor misfortune that befalls me? To repay the kindness\nof days past, I shall overpower all in my path.",
     "1144": "I am Rose Kingdom. A member of the Rose Clan, and the one who shall fulfill its cherished dream.\n...I look forward to your support.",
-    "9052": "I am Azuma, shrine maiden of the Shuntaisai.\nLet us protect and honor the bonds between Umamusume and humans,\nand pass them down... to the next generation."
+    "9052": "I am Azuma, shrine maiden of the Shuntaisai.\nLet us protect and honor the bonds between Umamusume and humans,\nand pass them down... to the next generation.",
+    "1152": "I'm Maurice. Um...\nWhat should I talk about... Oh, I know.\nI'm good at... concentrating!"
   },
   "164": {
     "1001": "Detailed food reports",
@@ -49429,7 +49687,8 @@
     "1145": "Board games in general, swimming, psychology",
     "1149": "Hanafuda, seeking out hidden gem shops",
     "1144": "Can eat a meal without making a single sound with tableware.",
-    "1075": "Drawing animals and plants true to life"
+    "1075": "Drawing animals and plants true to life",
+    "1152": "Soothing little kids with peekaboo"
   },
   "165": {
     "1001": "Using her train pass",
@@ -49567,7 +49826,8 @@
     "1145": "Cats, crowded places, flying insects",
     "1149": "Confined spaces",
     "1144": "The smell of antiseptic",
-    "1075": "Artificial sweeteners, managing social media"
+    "1075": "Artificial sweeteners, managing social media",
+    "1152": "Spotting talk about herself, online or otherwise"
   },
   "166": {
     "1001": "Perks up and teleports to the kitchen when she hears the sounds of cooking",
@@ -49705,7 +49965,8 @@
     "1145": "Calmer while wearing headset.",
     "1149": "Her ear covers are handmade by the children of her home club",
     "1144": "Prefers to wear ear covers while taking a bath",
-    "1075": "Can discern subtle differences between animal and insect calls"
+    "1075": "Can discern subtle differences between animal and insect calls",
+    "1152": "Rolls them around as a massage, especially after focusing hard"
   },
   "167": {
     "1001": "Moves along with her emotions, making her a terrible poker player",
@@ -49843,7 +50104,8 @@
     "1145": "Often has sleeping bag marks left on it.",
     "1149": "She never fails to tie her hair with a motoyui before going to bed",
     "1144": "Gives off a gentle scent of roses as the breeze passes by",
-    "1075": "Sometimes has stray leaves stuck to her"
+    "1075": "Sometimes has stray leaves stuck to her",
+    "1152": "Braids it now and then, but people rarely notice"
   },
   "168": {
     "1001": "Left: 23.5cm \nRight: 23.0cm",
@@ -49981,7 +50243,8 @@
     "1145": "Both: 24.0cm",
     "1149": "Both: 23.0cm",
     "1144": "Left: 23.0cm\nRight: 23.5cm",
-    "1075": "Left: 24.5cm\nRight: 24.0cm"
+    "1075": "Left: 24.5cm\nRight: 24.0cm",
+    "1152": "Left and right: 24.5cm"
   },
   "169": {
     "1001": "She gets her eye color from her birth mother",
@@ -50119,7 +50382,8 @@
     "1145": "Focus sharpens when using younger brother's piano as background music.",
     "1149": "There is a shinai in every room; she is always battle-ready",
     "1144": "A commemorative rose is planted on the day each member is born",
-    "1075": "Both father and daughter adore the bird drawings mother made"
+    "1075": "Both father and daughter adore the bird drawings mother made",
+    "1152": "Still gets nervous around the Mejiro family heirlooms at home"
   },
   "170": {
     "1001": "Special Week",
@@ -50296,7 +50560,8 @@
     "9051": "Yunohana Bloom",
     "1101": "Samson Big",
     "9052": "Azuma",
-    "1153": "Win Marilyn"
+    "1153": "Win Marilyn",
+    "1152": "Maurice"
   },
   "171": {
     "12": "Login Bonus",
@@ -53128,7 +53393,40 @@
     "2049201": "A factor that grants skill hints for \"Sincere First Step.\"",
     "2048203": "A factor that grants skill hints for \"On Track.\"",
     "2049202": "A factor that grants skill hints for \"Sincere First Step.\"",
-    "11210201": "A factor that increases max Speed, Power, and Guts caps,\nand grants skill hints for \"An Angel's Ovation Reaches Out.\""
+    "11210201": "A factor that increases max Speed, Power, and Guts caps,\nand grants skill hints for \"An Angel's Ovation Reaches Out.\"",
+    "2048401": "Factor that grants skill hints for \"Harbinger\".",
+    "2048402": "Factor that grants skill hints for \"Harbinger\".",
+    "2048403": "Factor that grants skill hints for \"Harbinger\".",
+    "2048501": "Factor that grants skill hints for \"Turf Straights ○\".",
+    "2048502": "Factor that grants skill hints for \"Turf Straights ○\".",
+    "2048503": "Factor that grants skill hints for \"Turf Straights ○\".",
+    "2048601": "Factor that grants skill hints for \"Turf Corners ○\".",
+    "2048602": "Factor that grants skill hints for \"Turf Corners ○\".",
+    "2048603": "Factor that grants skill hints for \"Turf Corners ○\".",
+    "2049001": "Factor that grants skill hints for \"Promising Feel\".",
+    "2049002": "Factor that grants skill hints for \"Promising Feel\".",
+    "2049003": "Factor that grants skill hints for \"Promising Feel\".",
+    "2049501": "Factor that grants skill hints for \"As the Heart Desires\".",
+    "2049502": "Factor that grants skill hints for \"As the Heart Desires\".",
+    "2049503": "Factor that grants skill hints for \"As the Heart Desires\".",
+    "2049801": "Factor that grants skill hints for \"A Steady Step\".",
+    "2049802": "Factor that grants skill hints for \"A Steady Step\".",
+    "2049803": "Factor that grants skill hints for \"A Steady Step\".",
+    "2049901": "Factor that grants skill hints for \"Fruits of Diligence\".",
+    "2049902": "Factor that grants skill hints for \"Fruits of Diligence\".",
+    "2049903": "Factor that grants skill hints for \"Fruits of Diligence\".",
+    "2050001": "Factor that grants skill hints for \"Hyperfocus\".",
+    "2050002": "Factor that grants skill hints for \"Hyperfocus\".",
+    "2050003": "Factor that grants skill hints for \"Hyperfocus\".",
+    "10900201": "A factor that increases max Power, Guts, and Wit caps,\nand grants skill hints for \"Be Elegant, Be Indomitable.\"",
+    "10900202": "A factor that increases max Power, Guts, and Wit caps,\nand grants skill hints for \"Be Elegant, Be Indomitable.\"",
+    "10900203": "A factor that increases max Power, Guts, and Wit caps,\nand grants skill hints for \"Be Elegant, Be Indomitable.\"",
+    "11170201": "A factor that increases max Stamina, Power, and Guts caps,\nand grants skill hints for \"Dancing, Twirling Dream of Skybound Flight.\"",
+    "11170202": "A factor that increases max Stamina, Power, and Guts caps,\nand grants skill hints for \"Dancing, Twirling Dream of Skybound Flight.\"",
+    "11170203": "A factor that increases max Stamina, Power, and Guts caps,\nand grants skill hints for \"Dancing, Twirling Dream of Skybound Flight.\"",
+    "11520101": "A factor that increases max Power and Wit caps,\nand grants skill hints for \"Singleness of Purpose.\"",
+    "11520102": "A factor that increases max Power and Wit caps,\nand grants skill hints for \"Singleness of Purpose.\"",
+    "11520103": "A factor that increases max Power and Wit caps,\nand grants skill hints for \"Singleness of Purpose.\""
   },
   "173": {
     "1139": "Tracen Academy \"DREAMS\" Supervisor",
@@ -53385,7 +53683,8 @@
     "9051": "Yunohana Bloom",
     "1101": "Samson Big",
     "9052": "Azuma",
-    "1153": "Win Marilyn"
+    "1153": "Win Marilyn",
+    "1152": "Maurice"
   },
   "186": {
     "1": "Raise the level of your Support Cards\\nto increase your Support Bonus!",
@@ -54099,7 +54398,18 @@
     "1161": "Attempts UP",
     "1191": "1/2 TP Cost",
     "1192": "Factor Re-Roll Count Major UP",
-    "1193": "Rental Count Major UP"
+    "1193": "Rental Count Major UP",
+    "1169": "1/3 TP Cost",
+    "1170": "Factor Re-Roll Count Massive UP",
+    "1171": "Rental Count Massive UP",
+    "1168": "Hot Springs Trip Ticket Rate UP",
+    "1172": "Half-price Rentals",
+    "1173": "Increased Tickets",
+    "1174": "Training rewards x3 campaign",
+    "1175": "New Year's Special! Increased Rewards",
+    "1176": "Designated Race Piece Rewards",
+    "1177": "Designated Race Piece Rewards",
+    "1178": "Designated Race Piece Rewards"
   },
   "188": {
     "1": "Obtain double the amount of certain Career rewards",
@@ -54572,7 +54882,18 @@
     "1161": "Increases daily replenished Tickets by 3.",
     "1191": "Halves the TP cost to start Training.",
     "1192": "Twice per training run, in addition to the standard Factor Re-roll,\nyou can re-roll Factors without consuming TP.",
-    "1193": "Increases Legacy Umamusume rental limit by 10."
+    "1193": "Increases Legacy Umamusume rental limit by 10.",
+    "1169": "Cuts the TP cost to start Training to one third.",
+    "1170": "3 times per training run, in addition to the standard Factor Re-roll,\nyou can re-roll Factors without consuming TP.",
+    "1171": "Increases Legacy Umamusume rental limit by 15.",
+    "1168": "Increases the chance of drawing a Hot Springs Voucher.\n*Only applies to specific Training Scenarios\n featuring the \"Hot Springs Trip\" event.",
+    "1172": "Halves the Money cost required to\nrent a legacy when starting training.",
+    "1173": "Replenish 3 extra tickets every day!",
+    "1174": "Gain triple rewards from Career.",
+    "1175": "Gain triple training rewards for \n72 hours after pulling a fortune slip.",
+    "1176": "Receive star pieces by entering and winning certain races in Career once a day!",
+    "1177": "Receive star pieces by entering and winning certain races in Career once a day!",
+    "1178": "Receive star pieces by entering and winning certain races in Career once a day!"
   },
   "189": {
     "1001": "Dashing towards Your Dreams",
@@ -54629,7 +54950,8 @@
     "1056": "Go, Go, Twinkle Star Expedition!",
     "1023": "Leap into a New World!",
     "1027": "#summer #besties",
-    "1058": "Cold Stars, Lit Invariant"
+    "1058": "Cold Stars, Lit Invariant",
+    "1059": "Limit Break ∞: Reach the New Year"
   },
   "190": {
     "1": "Complete a Career playthrough for a trainee",
@@ -57141,7 +57463,50 @@
     "2468": "Complete a Career once",
     "2473": "Complete a Career once",
     "2507": "Finish top 3 in Mile CS during training",
-    "2476": "Complete a Career 7 times"
+    "2476": "Complete a Career 7 times",
+    "2511": "Complete a Career playthrough",
+    "2512": "Win a race in Career",
+    "2513": "Play Team Trials",
+    "2514": "Log in",
+    "2515": "Complete all event daily missions",
+    "2516": "Complete a Career playthrough",
+    "2517": "Complete 3 Career playthroughs",
+    "2518": "Complete 5 Career playthroughs",
+    "2519": "Complete a Career 7 times",
+    "2520": "Complete a Career 9 times",
+    "2521": "Complete a Career 12 times",
+    "2522": "Win 10 races in Career",
+    "2523": "Win 20 races in Career",
+    "2524": "Win 30 races in Career",
+    "2525": "Win 40 races in Career",
+    "2526": "Win 50 races in Career",
+    "2527": "Win 60 races in Career",
+    "2528": "Win 10 G1 races in Career",
+    "2529": "Win 20 G1 races in Career",
+    "2530": "Win 30 G1 races in Career",
+    "2531": "Win 40 G1 races in Career",
+    "2532": "Obtain a cumulative total of 500,000 fans in Career",
+    "2533": "Obtain a cumulative total of 1,000,000 fans in Career",
+    "2534": "Obtain a cumulative total of 1,500,000 fans in Career",
+    "2535": "Obtain a cumulative total of 2,000,000 fans in Career",
+    "2536": "Play Team Trials 5 times",
+    "2537": "Play Team Trials 10 times",
+    "2538": "Play Team Trials 15 times",
+    "2539": "Play Team Trials 20 times",
+    "2540": "Play Team Trials 30 times",
+    "2541": "Play Team Trials 40 times",
+    "2542": "Obtain a cumulative score of 500,000 in Team Trials",
+    "2543": "Obtain a cumulative score of 1,000,000 in Team Trials",
+    "2544": "Obtain a cumulative score of 2,000,000 in Team Trials",
+    "2545": "Obtain a cumulative score of 3,000,000 in Team Trials",
+    "2546": "Place top 3 in the Japanese Oaks in Career",
+    "2547": "Place top 3 in the Shuka Sho in Career",
+    "2548": "Place top 3 in the Japanese Derby in Career",
+    "2549": "Place top 3 in the Japan Cup in Career",
+    "2550": "Place top 3 in the Arima Kinen in Career",
+    "2551": "Place top 3 in the Takarazuka Kinen in Career",
+    "2552": "Finish top 3 in Oka Sho during training",
+    "2553": "Clear all Event Special Missions"
   },
   "191": {
     "1": "Nice to Meet You!",
@@ -57605,7 +57970,15 @@
     "464": "The Unmelting Snows",
     "462": "There Lies the Holly Forest",
     "463": "Shine On, Illuminations",
-    "461": "A Party in a Stocking!"
+    "461": "A Party in a Stocking!",
+    "469": "Going Round and Round at Year's End",
+    "470": "Aiming for \"Perfection\"",
+    "471": "Resolve Woven into the Outfit",
+    "472": "Face It and Surpass It",
+    "473": "Surpass It through Support",
+    "474": "Surpass It as One",
+    "475": "Now for the Ultra Limit-Break Live!",
+    "476": "A Heartfelt Happy New Year"
   },
   "192": {
     "10001": "Trainer's Office",
@@ -58085,7 +58458,8 @@
     "23": "Pisces Cup",
     "24": "Aries Cup",
     "25": "MILE",
-    "26": "DIRT"
+    "26": "DIRT",
+    "51": "CLASSIC"
   },
   "207": {
     "11001": "Speed <color=#ff911c>+5</color>",
@@ -58467,7 +58841,8 @@
     "1056": "Onward, Starlight Investigation Squad!",
     "1023": "Leap into a New World!",
     "1027": "#summer #besties",
-    "1058": "Cold Stars, Lit Invariant"
+    "1058": "Cold Stars, Lit Invariant",
+    "1059": "Limit Break ∞"
   },
   "215": {
     "1001": "A medium-distance runner",
@@ -59773,7 +60148,8 @@
     "530": "Yes, exactly! One of those tracks so catchy that it never leaves your head after just one listen...!\nI've always wanted a signature song like this!",
     "531": "\"When you just wanna hype up the vibe at karaoke, this is the one to go with\"—\nthat's what Jordan-san taught me...!",
     "532": "Indeed, a delightfully upbeat tune.\nThough tell me—what does this \"www\"\nactually mean, in the end...?",
-    "533": "What a lovely melody...\nIt would be wonderful to listen to this\nby a campfire under a starry sky."
+    "533": "What a lovely melody...\nIt would be wonderful to listen to this\nby a campfire under a starry sky.",
+    "534": "I usually listen to slower songs,\nbut... maybe I'll try out some\nmore genres, too."
   },
   "233": {
     "200": "Golshi Mode",
@@ -79981,7 +80357,110 @@
     "830326002": "Resonance of Iteration",
     "830325002": "Memories and a Pinky Promise",
     "501121802": "Hearty! Befitting a Knight and Princess",
-    "501111801": "The Christmas of an Icon Duo?"
+    "501111801": "The Christmas of an Icon Duo?",
+    "501090800": "Queen of Soba?",
+    "501090801": "Luck Worthy of a Queen",
+    "501090802": "Perfection Is Not Made Alone",
+    "501117800": "Heartwarming Compote",
+    "501117801": "Father, the Food Stall, Me, and You",
+    "501117802": "Hard-Work Guts vs. Kingly Guts",
+    "501152100": "Maurice Arrives!",
+    "501152111": "I'm Maurice",
+    "501152113": "Tell Me Your Dream",
+    "501152114": "What I Really Want to Do",
+    "501152115": "Gracefully Down This Path",
+    "501152116": "With Fighting Spirit Within",
+    "501152117": "What I've Built Up",
+    "501152118": "The Shape of Gratitude, and Our Road Ahead",
+    "501152202": "Toward the Lord Derby Challenge Trophy",
+    "501152303": "After the Debut Race: A Wonderful Step",
+    "501152304": "After the Shinzan Kinen: The Price of Power",
+    "501152305": "After Reaching the Goal: Our Decision",
+    "501152306": "After Reaching the Goal: Simply, One at a Time",
+    "501152307": "After the Lord Derby Challenge Trophy: The Radiance of Revival",
+    "501152308": "After the Yasuda Kinen: Everyone's Expectations",
+    "501152309": "After the Tenno Sho (Autumn): The Next Step",
+    "501152310": "After the Mile Championship: Stay Just as You Are",
+    "501152510": "Easygoing Time to Unwind",
+    "501152511": "Melodia Cappuccino",
+    "501152513": "The Path I Walk",
+    "501152514": "Warm, Small, Precious Moments",
+    "501152515": "A Bud, Still Growing!",
+    "501152516": "Savoring Hong Kong Cuisine",
+    "501152517": "The Fate of a Key Person",
+    "501152518": "The Price of the Extreme",
+    "501152519": "Because It's So Dazzling...",
+    "501152520": "Beware of Innocent Eyes",
+    "501152523": "Maurice's Language Lessons",
+    "501152524": "Hooray for Salad!",
+    "501152702": "The Spotlight Comes Suddenly",
+    "501152703": "A Faint Dream...",
+    "501152704": "Taking You Beyond \"What If\"",
+    "501152705": "A Small, Secret Treasure",
+    "501152706": "Heaps of Happenstance, Winds of Fate",
+    "501152719": "The Temptation of Just a Bit More",
+    "830329001": "Dissonance Is Part of Harmony, Too",
+    "830329002": "Everyone, Let's Aim for Second Place!",
+    "830329003": "The Believers and What They Believe In",
+    "830330001": "I Want It to Reach You, Because I Love It",
+    "830330002": "Nice to Meet You, in the Sunset",
+    "830330003": "The Us We Have Yet to Know",
+    "830331001": "Healthy and Hearty Classmates",
+    "830331002": "Taking It Easy, Trying Our Hardest",
+    "830331003": "Forever Giving It All Our Energy",
+    "501152101": "New Year's Resolutions",
+    "501152102": "New Year's Shrine Visit",
+    "501152103": "Summer Camp (Year 2) Begins!",
+    "501152104": "At Summer Camp (Year 2)",
+    "501152105": "Summer Camp (Year 3) Begins!",
+    "501152107": "Valentine's Day",
+    "501152108": "Fan Fest",
+    "501152109": "Holiday Season",
+    "501152110": "Ending (Normal)",
+    "501152112": "Hot Spring Getaway",
+    "501152200": "Before the Debut",
+    "501152201": "Before the Shinzan Kinen",
+    "501152203": "Before the Yasuda Kinen",
+    "501152204": "Before the Tenno Sho (Autumn)",
+    "501152205": "Before the Mile Ch.",
+    "501152300": "Summer Camp (Year 2) Ends",
+    "501152301": "Summer Camp (Year 3) Ends",
+    "501152302": "Raffle Time!",
+    "501152500": "Master Trainer",
+    "501152506": "Dance Lesson",
+    "501152507": "Fan Letter",
+    "501152508": "Race Fatigue",
+    "501152509": "After Repeated Races...",
+    "501152521": "Night Owl",
+    "501152522": "Skin Troubles",
+    "501152600": "Ready for a Challenge",
+    "501152601": "Not This Time!",
+    "501152700": "Sleep Deprived",
+    "501152701": "Well-Rested!",
+    "501152707": "Praying at the Shrine!",
+    "501152708": "Victory!",
+    "501152709": "Solid Showing",
+    "501152710": "Defeat",
+    "501152711": "No More Losing!",
+    "501152712": "Slacking Off",
+    "501152713": "Get Well Soon!",
+    "501152714": "Don't Overdo It!",
+    "501152715": "Extra Training",
+    "501152716": "Back in Shape!",
+    "501152717": "At the Infirmary",
+    "501152718": "All Refreshed",
+    "501152720": "Just an Acupuncturist, No Worries! ☆",
+    "501152722": "Migraine Blues",
+    "501152726": "Claw Machine!",
+    "501152727": "Claw Machine: Great Success!",
+    "501152728": "Claw Machine: Success!",
+    "501152729": "Claw Machine: Failure...",
+    "501152730": "Claw Machine: Great Success!",
+    "501152731": "Claw Machine: Success!",
+    "501152732": "Inspiration",
+    "501152733": "Inspiration",
+    "501152900": "Self-Introduction",
+    "501152901": "The Grand Concert Begins!"
   },
   "264": {
     "1": "Akito (NPC)",
@@ -80431,7 +80910,9 @@
     "346": "Indoors Spot",
     "347": "Outdoors Spot",
     "348": "Indoors Spot",
-    "349": "Outdoors Spot"
+    "349": "Outdoors Spot",
+    "354": "Outdoor Hangout",
+    "355": "Outdoor Hangout"
   },
   "269": {
     "330": "The video will open in YouTube.",
@@ -83901,7 +84382,24 @@
     "11110205": "Reach ≥600 Guts.",
     "11110203": "Win 3 Medium G1 races.",
     "11190106": "Reach ≥600 Stamina.",
-    "11110204": "Learn 2 Acceleration-increasing skills."
+    "11110204": "Learn 2 Acceleration-increasing skills.",
+    "11170201": "Win 2 G1 races as Chaser.",
+    "10840108": "Win 4 G1 races.",
+    "10840109": "Obtain at least 2 passive skills",
+    "10900201": "Win 4 G1 races.",
+    "10900202": "Reach ≥800 Wit.",
+    "10900203": "Reach ≥600 Guts.",
+    "10900204": "Reach ≥800 Power.",
+    "10900205": "Learn 2 Mile skills.",
+    "10900206": "Learn 2 Medium skills.",
+    "11170202": "Reach ≥800 Power.",
+    "11170203": "Reach ≥600 Guts.",
+    "11170204": "Learn 2 Chaser skills.",
+    "11520101": "Finish a Career while affected by Sharp.",
+    "11520102": "Reach ≥800 Power.",
+    "11520103": "Reach ≥800 Wit.",
+    "11520104": "Learn 4 Mile skills.",
+    "11520105": "Learn 4 Medium skills."
   },
   "301": {
     "1001": "Agnes Tachyon's Sparks for Science",
@@ -84686,7 +85184,8 @@
     "1055": "The summer training camp season has arrived once again! Almond Eye and Kiseki push themselves relentlessly in pursuit of greater heights, only to get swept up into the laid-back days of Fusaichi Pandora and the others. Tossed about by these mundane moments spent together, what will Almond Eye discover this summer—?",
     "1056": "As a member of the Disciplinary Committee, Fenomeno launches an investigation into the archive room after hearing rumors of an intruder. But stakeouts and interrogations yield no results! Recognizing their potential, she scouts Samson Big, Shinko Windy, and others to form an investigative squad. Can Fenomeno and her squad solve the mystery—?",
     "1057": "The Holy Hoof Festival is approaching—this year's main event is a booth contest.\nUpon hearing Duramente's desire to give back to her fans, Air Groove gears up to create the ultimate café, but...\nTo everyone's surprise, Symboli Rudolf is entering the contest as well!\nThe curtain rises on a clash that splits the Student Council: the “Emperor” vs. the “Empress”!",
-    "1058": "This year, students' families are allowed to attend the academy's Christmas party.\nAiming to give her revered mother the finest Christmas, Air Messiah volunteers\nfor the executive committee. As Air Messiah envisions a warm and joyful Christmas\nreminiscent of her childhood, the silhouette of Air Shakur watches over her.\nThe relationship between the two is shaken greatly with the party as the catalyst---"
+    "1058": "This year, students' families are allowed to attend the academy's Christmas party.\nAiming to give her revered mother the finest Christmas, Air Messiah volunteers\nfor the executive committee. As Air Messiah envisions a warm and joyful Christmas\nreminiscent of her childhood, the silhouette of Air Shakur watches over her.\nThe relationship between the two is shaken greatly with the party as the catalyst---",
+    "1059": "\"We're back at the start?!\" Win Variation and the others should have finished the year-end live, but they suddenly find themselves a week in the past! Baffled by the impossible situation, they suspect the live itself is the cause, and so begins a do-over to escape the loop. Can the five of them make it past the year-end live?"
   },
   "327": {
     "50029": "2.5th Anniv. Guaranteed ★3 Group Select Gacha",
@@ -85417,7 +85916,8 @@
     "1015": "<jobs_placename>?\nOf course! The Supreme Overlord's Troupe shall bring a grand... finale... to it all!",
     "1149": "I have returned from <jobs_placename>.\nInteractions like this must not be neglected.",
     "1144": "I have returned. ...<jobs_placename>.\nIt was a truly marvelous occasion.",
-    "1075": "I'm back from <jobs_placename>.\nI made sure to share all the wonderful things about home, too!"
+    "1075": "I'm back from <jobs_placename>.\nI made sure to share all the wonderful things about home, too!",
+    "1152": "I've finished <jobs_placename>.\nI did my best, in my own way... How did I do?"
   },
   "362": {
     "1": "Autograph session and photographs for fans!",
@@ -85622,7 +86122,8 @@
   "372": {
     "1093": "K.S.Miracle",
     "9052": "Azuma",
-    "1153": "Win Marilyn"
+    "1153": "Win Marilyn",
+    "1152": "Maurice"
   },
   "374": {
     "101": "$(scale 90)Speed Facility",
@@ -86010,7 +86511,8 @@
     "1144": "Rose",
     "1145": "Ruler",
     "1101": "Big",
-    "1149": "Phalaeno"
+    "1149": "Phalaeno",
+    "1152": "Maurice"
   },
   "377": {
     "1": "Increased Rewards",
@@ -87705,7 +88207,8 @@
     "1141": "159cm",
     "1143": "161cm",
     "1145": "160cm",
-    "1075": "158 cm"
+    "1075": "158 cm",
+    "1152": "159 cm"
   },
   "161": {
     "1001": "Medium-Long",
@@ -90407,7 +90910,20 @@
     "1770": "Are you doing anything special toward achieving your goals?",
     "1771": "Could you share what Hidaka means to you?",
     "1772": "Are you doing anything special toward achieving your goals?",
-    "1773": "Could you share what Hidaka means to you?"
+    "1773": "Could you share what Hidaka means to you?",
+    "1775": "Social media is overflowing with support for you, too.",
+    "1776": "How do you spend the day before a race?",
+    "1778": "Social media is overflowing with support for you, too.",
+    "1779": "How do you spend the day before a race?",
+    "1781": "Social media is overflowing with support for you, too.",
+    "1782": "How do you spend the day before a race?",
+    "1783": "If you win, who do you want to tell first?",
+    "1784": "Have you decided on a reward for winning?",
+    "1785": "If you win, who do you want to tell first?",
+    "1786": "Have you decided on a reward for winning?",
+    "1774": "Do you have a favorite pre-race meal?",
+    "1777": "Do you have a favorite pre-race meal?",
+    "1780": "Do you have a favorite pre-race meal?"
   },
   "205": {
     "1": "I'll run with everything I have and won't stop until I'm the top Umamusume in all of Japan!",
@@ -92177,7 +92693,20 @@
     "1770": "I write down my goals on paper and post them up.\nAll over where I can see them, like above my desk.",
     "1771": "So my running can bring smiles and energy to Hidaka—\nI will give it everything I have.",
     "1772": "I write down my goals on paper and post them up.\nAll over where I can see them, like above my desk.",
-    "1773": "So my running can bring smiles and energy to Hidaka—\nI will give it everything I have."
+    "1773": "So my running can bring smiles and energy to Hidaka—\nI will give it everything I have.",
+    "1774": "My mom's cooking. She makes me a full-course\nmeal before races... It's so good!",
+    "1775": "Really?! ...Ah, but there might be harsh comments\ntoo... Ugh... But now I'm curious...",
+    "1776": "I do things like flower arranging. When I focus on\nplacing each flower, my heart just settles down.",
+    "1777": "My mom's cooking. She makes me a full-course\nmeal before races... It's so good!",
+    "1778": "Really?! ...Ah, but there might be harsh comments\ntoo... Ugh... But now I'm curious...",
+    "1779": "I do things like flower arranging. When I focus on\nplacing each flower, my heart just settles down.",
+    "1780": "My mom's cooking. She makes me a full-course\nmeal before races... It's so good!",
+    "1781": "Really?! ...Ah, but there might be harsh comments\ntoo... Ugh... But now I'm curious...",
+    "1782": "I do things like flower arranging. When I focus on\nplacing each flower, my heart just settles down.",
+    "1783": "Tore-san, my family, Grass Wonder...\nPicking just one is the hardest part. Ehehe.",
+    "1784": "I want egg tarts! If it's a reward, maybe\nit's okay to eat until I'm full... just maybe.",
+    "1785": "Tore-san, my family, Grass Wonder...\nPicking just one is the hardest part. Ehehe.",
+    "1786": "I want egg tarts! If it's a reward, maybe\nit's okay to eat until I'm full... just maybe."
   },
   "229": {
     "1": "<character_name>\\nwins by a dramatic <bashin>!",
@@ -94660,7 +95189,19 @@
     "1658": "A magnificent victory! Any plans to celebrate?",
     "1659": "That was an incredible run! How are you feeling right now?!",
     "1660": "A magnificent victory! Any plans to celebrate?",
-    "1661": "That was an incredible run! How are you feeling right now?!"
+    "1661": "That was an incredible run! How are you feeling right now?!",
+    "1662": "What an overwhelming late kick!",
+    "1664": "You held off a field of powerhouses. The title is within reach!",
+    "1665": "How will you prepare for the final?",
+    "1666": "You've made it to the final! How do you feel right now?",
+    "1667": "You held off a field of powerhouses. The title is within reach!",
+    "1668": "How will you prepare for the final?",
+    "1669": "You've made it to the final! How do you feel right now?",
+    "1670": "How does the view look as the winner?!",
+    "1671": "A word for the trainer who walked this road with you!",
+    "1672": "How does the view look as the winner?!",
+    "1673": "A word for the trainer who walked this road with you!",
+    "1663": "What's the real secret to victory?"
   },
   "232": {
     "1": "Actually, I dropped my lucky charm during the race... But aside from that, I'd rate my performance 10/10!",
@@ -96294,7 +96835,19 @@
     "1658": "Trainer and I are going out for wild game.\nReservations are terribly hard to get there, you see.",
     "1659": "Thank you very much. Still... I want to bring\neven greater records back home to my town.",
     "1660": "Trainer and I are going out for wild game.\nReservations are terribly hard to get there, you see.",
-    "1661": "Thank you very much. Still... I want to bring\neven greater records back home to my town."
+    "1661": "Thank you very much. Still... I want to bring\neven greater records back home to my town.",
+    "1662": "Really? Ehehe... I was so caught up in it,\nI hardly noticed... I'm so glad.",
+    "1663": "I'm not the type who can do anything special\nmyself, so... I'd have to say Tore-san!",
+    "1664": "Thank you so much...! But first, I'll work\nmy hardest to get ready for the final...!",
+    "1665": "Let's see... I do still get nervous, so maybe\nI'll go forest bathing to loosen up?",
+    "1666": "Um, I'm really, really happy...!\nVery happy! ...Just kidding. Ehehe.",
+    "1667": "Thank you so much...! But first, I'll work\nmy hardest to get ready for the final...!",
+    "1668": "Let's see... I do still get nervous, so maybe\nI'll go forest bathing to loosen up?",
+    "1669": "Um, I'm really, really happy...!\nVery happy! ...Just kidding. Ehehe.",
+    "1670": "Everyone's waving, and it's all sparkling...\nIt's as pretty as a million-dollar night view...!",
+    "1671": "I never imagined I could make it this far...\nThank you so much. I'll do my best next time, too!",
+    "1672": "Everyone's waving, and it's all sparkling...\nIt's as pretty as a million-dollar night view...!",
+    "1673": "I never imagined I could make it this far...\nThank you so much. I'll do my best next time, too!"
   },
   "434": {
     "1": "Oguri Cap",
@@ -97024,7 +97577,9 @@
     "1132": "Folds her letters into hearts before handing them over",
     "1108": "Always attaches anti-loss trackers to valuables",
     "1121": "Uses an armor-like face guard during spring cleaning",
-    "1111": "Puts clear covers on favorite manga"
+    "1111": "Puts clear covers on favorite manga",
+    "1090": "Always warms up with the splits before exercising",
+    "1117": "Always checks where the apples in a product were grown"
   },
   "259": {
     "1001": "A selfie with mom (updated each time she goes home)",
@@ -97131,7 +97686,9 @@
     "1132": "A photo making a hand heart with Marche Lorraine",
     "1108": "Has kept the default device settings",
     "1111": "Photo of horseshoes her mother used in her racing days",
-    "1121": "Royal crest crafted with Tore-dono in mind"
+    "1121": "Royal crest crafted with Tore-dono in mind",
+    "1090": "A photo of all three sisters in front of the school gate",
+    "1117": "The number of her next target time"
   },
   "260": {
     "1001": "Faces the direction of her hometown and quietly says \"Here I go!\"",
@@ -97238,7 +97795,9 @@
     "1132": "Drawing courage from fan art.",
     "1108": "Raises her legs high to test range of motion",
     "1121": "Reapplies protective polish given by her mother onto her toenails",
-    "1111": "Wipes her glasses until they sparkle"
+    "1111": "Wipes her glasses until they sparkle",
+    "1090": "Reviews the center choreography for the Winning Live",
+    "1117": "Fidgets a little, taking her hair ornament on and off"
   },
   "261": {
     "1001": "Anything PE related!",
@@ -97487,7 +98046,8 @@
     "1145": "TP fully restored, motivation at MAX too.\nIf we make a move, now is optimal... Let our game begin.",
     "1149": "It seems your TP is full.\nI need say no more... Make haste.",
     "1144": "—Ah, my apologies. Your TP is fully restored, isn't it?\nI shall head over at once. Please proceed with the preparations.",
-    "1075": "TP is full! Time for training.\nI'll head straight down from the mountain behind the academy, so please wait for me!"
+    "1075": "TP is full! Time for training.\nI'll head straight down from the mountain behind the academy, so please wait for me!",
+    "1152": "It looks like your TP is full.\nOne step at a time... I want to do my best today, too!"
   },
   "185": {
     "1001": "Our RP is full again! I need to get out there and race so I can be the best in all of Japan!",
@@ -97625,7 +98185,8 @@
     "1102": "My RP is overflowing... just like my amore for you.\nLet's unleash this burning passion in the race!",
     "1149": "Your RP has reached its limit.\nI am prepared and waiting.",
     "1144": "With this abundant RP as nourishment, let us make it bloom.\nA beautiful kingdom of roses—that shall never wither.",
-    "1075": "RP has been fully restored.\nWhich crown shall we claim this time?"
+    "1075": "RP has been fully restored.\nWhich crown shall we claim this time?",
+    "1152": "Your RP is back. Um... shall we race?\nIf so, I'd like to show you I've grown, even a little...!"
   },
   "469": {
     "1001": "Hey Trainer, I'm all done with training! C'mon and take a gander at how much I've improved!",
@@ -97763,7 +98324,8 @@
     "1145": "Self-training complete. I can easily manage on my own, but...\nwith your support, wouldn't we gain an even greater tactical advantage?",
     "1149": "I have finished my own training. Now it is your turn.\nShow me your progress, and I shall spar with you as well.",
     "1144": "Independent training complete. ...Hmm, I still have energy to spare.\nI would like to add a bit more load—do you have a moment to talk?",
-    "1075": "Self-training is done, so I was thinking of making\nmountain vegetable hotpot. Would you care to join me, Trainer?"
+    "1075": "Self-training is done, so I was thinking of making\nmountain vegetable hotpot. Would you care to join me, Trainer?",
+    "1152": "I finished my solo training. I think I managed to focus\npretty well...! Um, would you listen to my report?"
   },
   "386": {
     "1": "Rental Deck (All-Round)",
