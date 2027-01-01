@@ -34,4 +34,3 @@ You can switch versions at any time in Hachimi's repo menu.
 ## More
 
 - [Changelog](CHANGELOG.md)
-- [Maintainer guide](MAINTAINING.md): translation rules and update workflow
